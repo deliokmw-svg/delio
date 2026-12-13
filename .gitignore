@@ -1,0 +1,20 @@
+# dépendances
+/node_modules
+
+# build Next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets : ne jamais publier la clé API
+.env
+.env.local
+.env.*.local
+
+# données personnelles : épisodes et continuité
+/data/
+
+# divers
+.DS_Store
+npm-debug.log*

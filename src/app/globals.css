@@ -1,0 +1,447 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Thèmes : sombre (bordeaux très foncé, texte crème) et sépia.
+   Le thème est posé sur <html data-theme="…"> (voir layout.tsx).
+   ------------------------------------------------------------------ */
+:root,
+[data-theme="sombre"] {
+  --fond: #120809;
+  --fond-2: #1c0e10;
+  --surface: #241316;
+  --bordure: #3d2328;
+  --texte: #efe3cf;
+  --texte-doux: #b9a68a;
+  --texte-pale: #8c7a64;
+  --or: #c9a45c;
+  --or-pale: #e2c88f;
+  --rouge: #8e1f2c;
+  --rouge-vif: #b3293a;
+  --bulle: #2c171b;
+  --bulle-moi: #3a1d22;
+  --voile-image: linear-gradient(180deg, rgb(18 8 9 / 0.05) 0%, rgb(18 8 9 / 0.55) 100%);
+  color-scheme: dark;
+}
+
+[data-theme="sepia"] {
+  --fond: #f4ead7;
+  --fond-2: #efe2cb;
+  --surface: #e9dbc0;
+  --bordure: #d3bf9c;
+  --texte: #3a2a1d;
+  --texte-doux: #6d5641;
+  --texte-pale: #8f7860;
+  --or: #8a5d1d;
+  --or-pale: #a87a35;
+  --rouge: #8e1f2c;
+  --rouge-vif: #a42435;
+  --bulle: #ecdfc6;
+  --bulle-moi: #e3cfac;
+  --voile-image: linear-gradient(180deg, rgb(58 42 29 / 0.02) 0%, rgb(58 42 29 / 0.35) 100%);
+  color-scheme: light;
+}
+
+/* Taille du texte réglable (5 crans) */
+:root {
+  --taille-texte: 1.125rem;
+}
+[data-taille="0"] { --taille-texte: 1rem; }
+[data-taille="1"] { --taille-texte: 1.0625rem; }
+[data-taille="2"] { --taille-texte: 1.125rem; }
+[data-taille="3"] { --taille-texte: 1.25rem; }
+[data-taille="4"] { --taille-texte: 1.375rem; }
+
+/* Couleurs et polices utilisables dans les classes Tailwind (bg-fond, text-or, font-titre…) */
+@theme inline {
+  --color-fond: var(--fond);
+  --color-fond-2: var(--fond-2);
+  --color-surface: var(--surface);
+  --color-bordure: var(--bordure);
+  --color-texte: var(--texte);
+  --color-texte-doux: var(--texte-doux);
+  --color-texte-pale: var(--texte-pale);
+  --color-or: var(--or);
+  --color-or-pale: var(--or-pale);
+  --color-rouge: var(--rouge);
+  --color-rouge-vif: var(--rouge-vif);
+  --font-titre: var(--police-titre), "Cormorant Garamond", Georgia, serif;
+  --font-texte: var(--police-texte), Lora, Georgia, serif;
+}
+
+html {
+  background: var(--fond);
+  color: var(--texte);
+  -webkit-text-size-adjust: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  font-family: var(--font-texte);
+  background:
+    radial-gradient(ellipse 120% 60% at 50% -10%, color-mix(in srgb, var(--rouge) 18%, transparent), transparent 70%),
+    var(--fond);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--or) 35%, transparent);
+}
+
+/* Petites capitales élégantes, utilisées partout (légendes, noms, étiquettes) */
+.petites-caps {
+  font-variant: small-caps;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.12em;
+}
+
+.ornement {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: var(--or);
+}
+.ornement::before,
+.ornement::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--or) 55%, transparent), transparent);
+}
+
+/* ------------------------------------------------------------------
+   Le récit (lecteur)
+   ------------------------------------------------------------------ */
+.recit {
+  font-family: var(--font-texte);
+  font-size: var(--taille-texte);
+  line-height: 1.78;
+  max-width: 34em; /* ≈ 65 caractères par ligne */
+  margin-inline: auto;
+  hyphens: auto;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+.recit p {
+  margin: 0 0 1.05em;
+}
+
+.recit em {
+  font-style: italic;
+}
+
+.recit strong {
+  font-weight: 600;
+  color: color-mix(in srgb, var(--texte) 92%, var(--or));
+}
+
+.recit a {
+  color: var(--or-pale);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.recit hr {
+  border: 0;
+  margin: 2.2em auto;
+  text-align: center;
+  height: auto;
+}
+.recit hr::after {
+  content: "✦";
+  color: var(--or);
+  font-size: 0.9em;
+  letter-spacing: 1.2em;
+  padding-left: 1.2em;
+}
+
+.recit ul,
+.recit ol {
+  margin: 0 0 1.05em;
+  padding-left: 1.3em;
+}
+.recit ul { list-style: none; }
+.recit ul li::before {
+  content: "—";
+  color: var(--or);
+  margin-left: -1.3em;
+  display: inline-block;
+  width: 1.3em;
+}
+.recit ol { list-style: decimal; }
+.recit li { margin-bottom: 0.35em; }
+
+.recit h2 {
+  font-family: var(--font-titre);
+  font-size: 1.5em;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 2em 0 0.8em;
+  text-align: center;
+  color: var(--or-pale);
+}
+
+/* Titre de scène : « ### Scène 1 — Mayfair, 8 h 40 » */
+.recit .scene {
+  margin: 2.6em 0 1.3em;
+  text-align: center;
+}
+.recit .scene-numero {
+  font-family: var(--font-titre);
+  color: var(--or);
+  font-size: 0.8em;
+}
+.recit .scene-lieu {
+  display: block;
+  font-family: var(--font-titre);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.45em;
+  line-height: 1.2;
+  margin-top: 0.2em;
+  color: var(--texte);
+}
+
+/* Citation ordinaire */
+.recit blockquote {
+  margin: 1.4em 0;
+  padding-left: 1em;
+  border-left: 2px solid var(--bordure);
+  color: var(--texte-doux);
+}
+
+/* Confessionnal : encadré, italique, nom en petites capitales */
+.recit .confessionnal {
+  position: relative;
+  margin: 1.8em 0;
+  padding: 1.1em 1.2em 0.3em;
+  border: 1px solid color-mix(in srgb, var(--or) 40%, var(--bordure));
+  border-radius: 0.9rem;
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--rouge) 14%, transparent), transparent 60%),
+    var(--fond-2);
+  box-shadow: 0 10px 30px -18px rgb(0 0 0 / 0.6);
+}
+.recit .confessionnal-entete {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+  margin-bottom: 0.6em;
+  font-family: var(--font-titre);
+  font-size: 0.82em;
+  color: var(--or);
+}
+.recit .confessionnal-point {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 999px;
+  background: var(--rouge-vif);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--rouge-vif) 25%, transparent);
+}
+.recit .confessionnal-nom {
+  color: var(--texte);
+  font-weight: 600;
+}
+.recit .confessionnal-texte {
+  font-style: italic;
+  color: color-mix(in srgb, var(--texte) 90%, var(--texte-doux));
+}
+.recit .confessionnal-texte em {
+  font-style: normal;
+}
+
+/* Dialogues au format théâtre : « **DELIO :** « … » » */
+.recit .dialogue {
+  padding-left: 0.9em;
+  border-left: 1px solid color-mix(in srgb, var(--or) 30%, transparent);
+  margin-bottom: 0.7em;
+}
+.recit .locuteur {
+  font-family: var(--font-titre);
+  font-weight: 700;
+  color: var(--or);
+  margin-right: 0.45em;
+  font-size: 1.02em;
+}
+
+/* Groupe WhatsApp « THE USUAL SUSPECTS » : des bulles */
+.recit .chat {
+  margin: 1.8em 0;
+  padding: 0.9em 0.8em 0.7em;
+  border-radius: 1.1rem;
+  background: var(--fond-2);
+  border: 1px solid var(--bordure);
+  font-size: 0.92em;
+  line-height: 1.5;
+}
+.recit .chat-entete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  font-family: var(--font-titre);
+  color: var(--texte-doux);
+  font-size: 0.85em;
+  margin-bottom: 0.8em;
+}
+.recit .bulle {
+  max-width: 85%;
+  width: fit-content;
+  margin-bottom: 0.45em;
+  padding: 0.45em 0.8em 0.5em;
+  border-radius: 1rem 1rem 1rem 0.3rem;
+  background: var(--bulle);
+}
+.recit .bulle-moi {
+  margin-left: auto;
+  border-radius: 1rem 1rem 0.3rem 1rem;
+  background: var(--bulle-moi);
+}
+.recit .bulle-nom {
+  display: block;
+  font-family: var(--font-titre);
+  font-weight: 700;
+  font-size: 0.85em;
+  letter-spacing: 0.04em;
+}
+.recit .bulle p {
+  margin: 0;
+}
+
+/* Ligne d'ambiance sous le titre */
+.recit .ambiance {
+  text-align: center;
+  color: var(--texte-doux);
+  font-style: italic;
+  margin-bottom: 2em;
+}
+
+/* Curseur pendant l'écriture en streaming */
+.curseur-ecriture {
+  display: inline-block;
+  width: 0.5em;
+  height: 1.05em;
+  margin-left: 0.1em;
+  vertical-align: -0.15em;
+  background: var(--or);
+  border-radius: 1px;
+  animation: clignote 1.05s steps(2, start) infinite;
+}
+@keyframes clignote {
+  to { visibility: hidden; }
+}
+
+/* Bandeau d'image de décor */
+.decor {
+  margin: 2.2em 0 0.4em;
+}
+.decor-cadre {
+  position: relative;
+  height: 140px;
+  border-radius: 0.9rem;
+  overflow: hidden;
+  background: var(--surface);
+}
+@media (min-width: 640px) {
+  .decor-cadre { height: 170px; }
+}
+.decor-cadre img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.85) brightness(0.82);
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+.decor-cadre img.charge { opacity: 1; }
+.decor-cadre::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--voile-image);
+  pointer-events: none;
+}
+.decor-attente {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, color-mix(in srgb, var(--or) 8%, transparent) 50%, transparent 80%);
+  background-size: 200% 100%;
+  animation: lueur 1.6s ease-in-out infinite;
+}
+@keyframes lueur {
+  from { background-position: 150% 0; }
+  to { background-position: -50% 0; }
+}
+
+/* Apparition douce */
+.apparition {
+  animation: apparition 0.6s ease both;
+}
+@keyframes apparition {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Champs de formulaire cohérents avec les thèmes */
+.champ {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--bordure);
+  background: var(--fond-2);
+  color: var(--texte);
+  padding: 0.7rem 0.9rem;
+  font-size: 1rem; /* ≥ 16px : évite le zoom automatique sur iPhone */
+  outline: none;
+  transition: border-color 0.2s;
+}
+.champ:focus {
+  border-color: var(--or);
+}
+.champ::placeholder {
+  color: var(--texte-pale);
+}
+
+/* Le livret « Univers » */
+.livret {
+  font-size: var(--taille-texte);
+  line-height: 1.75;
+}
+.livret h3,
+.livret h4 {
+  font-family: var(--font-titre);
+}
+.livret table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0 1.4em;
+  font-size: 0.92em;
+}
+.livret th,
+.livret td {
+  text-align: left;
+  padding: 0.45em 0.6em;
+  border-bottom: 1px solid var(--bordure);
+  vertical-align: top;
+}
+.livret th {
+  font-family: var(--font-titre);
+  color: var(--or);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .decor-cadre img { opacity: 1; }
+}
+
+/* Option « Masquer les images » : on garde seulement la légende en petites capitales */
+[data-images="non"] .decor-cadre,
+[data-images="non"] .decor-credit {
+  display: none;
+}

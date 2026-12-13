@@ -1,0 +1,100 @@
+/**
+ * Construction des messages envoyés au modèle.
+ *
+ *  - System prompt = bible (content/bible.md) + règles d'écriture (content/regles-ecriture.md)
+ *  - Message utilisateur = continuité + 5 derniers résumés + options + « Écris l'épisode suivant. »
+ */
+import "server-only";
+import { CONFIG, LONGUEURS } from "@/config";
+import { lireBible, lireRegles } from "./contenu";
+import type { Episode, OptionsEpisode } from "./types";
+
+export function construireSystemPrompt(): string {
+  return `${lireBible().trim()}\n\n---\n\n${lireRegles().trim()}\n`;
+}
+
+function ligneOption(libelle: string, valeur: string | undefined) {
+  return `- ${libelle} : ${valeur && valeur.trim() ? valeur.trim() : "libre (à toi de choisir)"}`;
+}
+
+export function construireMessageEpisode(params: {
+  numero: number;
+  continuite: string;
+  precedents: Episode[];
+  options: OptionsEpisode;
+}): string {
+  const { numero, continuite, precedents, options } = params;
+
+  const derniers = precedents.slice(-CONFIG.nombreResumesPrecedents);
+  const resumes = derniers.length
+    ? derniers
+        .map((e) => `**Épisode ${e.numero} — « ${e.titre} »**\n${e.resume?.trim() || "(résumé indisponible)"}`)
+        .join("\n\n")
+    : "Aucun épisode précédent : c'est le tout premier épisode de la série.";
+
+  const longueur = LONGUEURS[options.longueur ?? "normale"] ?? LONGUEURS.normale;
+  const minutes = Math.round(longueur.mots / CONFIG.motsParMinute);
+
+  const lignesOptions = [
+    ligneOption("Type de soirée", options.type === "Surprise" ? "surprise : étonne-moi" : options.type),
+    ligneOption(
+      "Personnages à mettre en avant",
+      options.personnages?.length ? options.personnages.join(", ") : undefined,
+    ),
+    ligneOption("Lieu", options.lieu),
+    ligneOption("Humeur", options.humeur),
+    `- Longueur visée : environ ${longueur.mots.toLocaleString("fr-FR")} mots (≈ ${minutes} minutes de lecture)`,
+    options.idee?.trim()
+      ? `- Idée du lecteur (à suivre en priorité, même si elle bouscule la continuité) : « ${options.idee.trim()} »`
+      : "- Idée du lecteur : aucune",
+  ];
+
+  return [
+    "## 1. État de continuité actuel",
+    "",
+    continuite.trim(),
+    "",
+    "## 2. Résumés des derniers épisodes (du plus ancien au plus récent)",
+    "",
+    resumes,
+    "",
+    "## 3. Options choisies pour ce soir",
+    "",
+    ...lignesOptions,
+    "",
+    "## 4. Consigne",
+    "",
+    `Écris l'épisode suivant. C'est l'épisode ${numero}.`,
+    `Commence directement par la ligne \`# Épisode ${numero} — « Titre »\`, puis l'histoire en Markdown, sans aucun commentaire avant ou après.`,
+  ].join("\n");
+}
+
+/* ------------------------------------------------------------------ */
+/* Second appel : résumé + mise à jour de la continuité                */
+/* ------------------------------------------------------------------ */
+
+export const SYSTEM_CONTINUITE = `Tu es le gardien de la continuité d'une série de fiction en français, « Les Soirs de Mayfair » (Delio Kwedi Bilog, sa maison de parfum DEXY, ses dîners privés, son cercle d'amis filmé pour une télé-réalité).
+On te donne l'état de continuité tel qu'il était avant un épisode, puis le texte complet de cet épisode.
+Tu réponds en JSON avec deux champs :
+- "resume" : le résumé de l'épisode, 5 lignes maximum, en français, factuel (ce qui s'est passé, ce qui a changé).
+- "continuite" : l'état de continuité MIS À JOUR, en Markdown, qui remplace entièrement l'ancien.
+
+Pour la continuité :
+- Garde tout ce qui reste vrai de l'ancien état, mets à jour ce que l'épisode a changé, retire ce qui est clos depuis longtemps et n'a plus d'utilité.
+- Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en est DEXY (parfums en cours, lancements, décisions) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités fictifs devenus récurrents.
+- Commence par « # État de continuité », puis des sections courtes en listes à puces. Reste concis : c'est un aide-mémoire pour l'auteur, pas un récit.
+- N'invente rien qui ne soit pas dans l'ancien état ou dans l'épisode.`;
+
+export function construireMessageContinuite(params: { continuiteAvant: string; texteEpisode: string }): string {
+  return [
+    "<continuite_avant_episode>",
+    params.continuiteAvant.trim(),
+    "</continuite_avant_episode>",
+    "",
+    "<episode>",
+    params.texteEpisode.trim(),
+    "</episode>",
+    "",
+    "Produis le résumé de cet épisode et l'état de continuité mis à jour.",
+  ].join("\n");
+}

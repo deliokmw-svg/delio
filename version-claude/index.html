@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Soirs de Mayfair</title>
+<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, une maison de parfum et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque avec un aide-mémoire de continuité. Liseuse, feuilleton, histoire du soir générée.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#120809;--fond2:#1c0e10;--surface:#241316;--bord:#3d2328;--texte:#efe3cf;--doux:#b9a68a;--pale:#8c7a64;--or:#c9a45c;--or2:#e2c88f;--rouge:#8e1f2c;--rouge2:#b3293a;--bulle:#2c171b;--moi:#3a1d22;--t:1.125rem;color-scheme:dark}
+:root[data-ambiance=sepia]{--fond:#f4ead7;--fond2:#efe2cb;--surface:#e9dbc0;--bord:#d3bf9c;--texte:#3a2a1d;--doux:#6d5641;--pale:#8f7860;--or:#8a5d1d;--or2:#7a4f14;--rouge:#8e1f2c;--rouge2:#a42435;--bulle:#ecdfc6;--moi:#e3cfac;color-scheme:light}
+:root[data-taille="0"]{--t:1rem}:root[data-taille="1"]{--t:1.0625rem}:root[data-taille="3"]{--t:1.25rem}:root[data-taille="4"]{--t:1.375rem}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--fond)}
+body{margin:0;background:var(--fond);color:var(--texte);font:400 17px/1.6 Lora,Georgia,serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:var(--or2)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+[hidden]{display:none!important}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.sc{font-variant:small-caps;letter-spacing:.06em}
+.scroll{overflow-x:auto}
+
+/* En-tête */
+.site{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--fond) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--bord)}
+.site .in{max-width:1240px;margin:auto;padding:6px 16px;display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}
+.marque{font:italic 600 23px/1 "Cormorant Garamond",Georgia,serif;color:var(--texte);text-decoration:none;padding:10px 0;white-space:nowrap}
+.menu{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
+.menu a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 13px;border-radius:999px;color:var(--doux);text-decoration:none;font-size:15px}
+.menu a[aria-current=page]{color:var(--texte);background:var(--surface)}
+.aa{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--bord);background:transparent;cursor:pointer;font:600 18px/1 "Cormorant Garamond",serif}
+.aa-pan{position:absolute;right:16px;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--bord);border-radius:16px;padding:14px;display:grid;gap:12px;width:250px;box-shadow:0 20px 40px -18px #000}
+.aa-pan p{margin:0;font-size:13px;color:var(--doux)}
+.seg{display:flex;border:1px solid var(--bord);border-radius:999px;overflow:hidden}
+.seg button{flex:1;min-height:44px;border:0;background:transparent;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--or);color:var(--fond)}
+@media(max-width:640px){.menu{order:3;flex-basis:100%;margin:0 -8px}.site .in{justify-content:space-between}}
+
+/* Ce soir */
+.hero{background:radial-gradient(ellipse 80% 90% at 72% 55%,#43171c 0%,#1d0b0e 52%,#0c0506 100%);color:#efe3cf}
+.hero .in{max-width:1240px;margin:auto;padding:28px 16px 36px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px 40px;align-items:center;min-height:min(80vh,660px)}
+.flacon{display:flex;justify-content:center}
+.flacon svg{width:100%;max-width:420px;height:auto;max-height:560px}
+.hero h1{font:italic 600 clamp(36px,5.6vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0 0 14px}
+.hero .num{font:600 20px/1.2 "Cormorant Garamond",serif;color:#c9a45c;margin:0 0 6px}
+.hero .sous{color:#cbb894;margin:0 0 26px;max-width:34em}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:0 34px;border-radius:999px;border:1px solid #c9a45c;background:#8e1f2c;color:#f7e8c6;font:600 23px/1 "Cormorant Garamond",Georgia,serif;cursor:pointer;box-shadow:0 14px 36px -12px #b3293a}
+.go:hover:not(:disabled){background:#a42435}
+.go:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.msg{min-height:1.5em;margin:12px 0 0;color:#cbb894;font-size:15px}
+.msg a{color:#e2c88f}
+.opts{margin-top:22px;border-top:1px solid #3d2328;padding-top:6px}
+.opts summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;color:#e2c88f;font-size:16px;list-style:none}
+.opts summary::-webkit-details-marker{display:none}
+.opts summary::after{content:"▾";font-size:12px;transition:transform .2s}
+.opts[open] summary::after{transform:rotate(180deg)}
+.grp{margin:14px 0}
+.grp>span{display:block;font-size:13px;color:#a8977c;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #4d2c31;background:transparent;color:#dccbaa;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:#c9a45c;border-color:#c9a45c;color:#1a0b0d}
+.hero input[type=text],.hero textarea{width:100%;font:16px/1.5 Lora,serif;color:#efe3cf;background:#1a0b0d;border:1px solid #4d2c31;border-radius:12px;padding:10px 12px}
+.hero textarea{min-height:84px;resize:vertical}
+.ligne{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.qmax{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;color:#dccbaa}
+.qmax input{width:20px;height:20px;accent-color:#c9a45c}
+.lien{background:none;border:0;color:#a8977c;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 4px;font-size:14px}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:12px}.flacon{order:-1}.flacon svg{max-height:30vh}}
+
+.band{max-width:1240px;margin:auto;padding:32px 16px 48px}
+.reprendre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:760px){.reprendre{grid-template-columns:minmax(0,1fr)}}
+.carte{display:block;background:var(--surface);border:1px solid var(--bord);border-radius:18px;padding:20px 22px;color:var(--texte);text-decoration:none}
+a.carte:hover{border-color:var(--or)}
+.carte h3{font:italic 600 26px/1.15 "Cormorant Garamond",serif;margin:2px 0 8px}
+.carte .k{font:600 15px "Cormorant Garamond",serif;color:var(--or)}
+.carte p{margin:0;color:var(--doux);font-size:15px}
+.pied{color:var(--pale);font-size:13px;margin-top:22px;max-width:60em}
+
+/* Lecteur */
+.lecteur{max-width:41rem;margin:auto;padding:16px 20px 40px;font-size:var(--t);line-height:1.75}
+.lec-tete{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--pale);margin-bottom:8px}
+.lec-tete a{color:var(--doux);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.recit{hyphens:auto;-webkit-hyphens:auto}
+.recit p{margin:0 0 1em;text-wrap:pretty}
+.tete{text-align:center;margin:18px 0 40px}
+.tete .k{font:600 1em "Cormorant Garamond",serif;color:var(--or);margin:0 0 8px}
+.tete h1{font:italic 600 2.05em/1.1 "Cormorant Garamond",Georgia,serif;margin:0;text-wrap:balance;hyphens:manual}
+.amb{font-style:italic;color:var(--doux);margin:16px 0 0}
+.orn{display:flex;align-items:center;gap:12px;max-width:13rem;margin:20px auto;color:var(--or);font-size:.75em;line-height:1}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--or))}
+.orn::after{background:linear-gradient(270deg,transparent,var(--or))}
+.scene{text-align:center;margin:2.6em 0 1.1em;font-weight:500}
+.scene .sn{display:block;font:600 .8em "Cormorant Garamond",serif;color:var(--or);font-variant:small-caps;letter-spacing:.08em}
+.scene .sl{display:block;font:italic 500 1.4em/1.2 "Cormorant Garamond",serif;hyphens:manual}
+.recit h2,.recit h4{font:600 1.3em/1.2 "Cormorant Garamond",serif;margin:1.8em 0 .6em}
+.dia .loc{font-variant:small-caps;letter-spacing:.05em;color:var(--or2);font-weight:600;margin-right:.35em}
+.recit blockquote{margin:1.2em 0;padding:.1em 0 .1em 1.1em;border-left:2px solid var(--bord);color:var(--doux);font-style:italic}
+.recit ul,.recit ol{padding-left:1.3em;margin:0 0 1em}
+.conf{margin:2em 0;padding:18px 20px 6px;background:var(--surface);border:1px solid var(--bord);border-radius:16px;font-style:italic}
+.conf-t{font:600 .85em "Cormorant Garamond",serif;font-style:normal;font-variant:small-caps;letter-spacing:.07em;color:var(--doux);display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.conf-t b{color:var(--or2)}
+.pt{width:8px;height:8px;border-radius:50%;background:var(--rouge2);box-shadow:0 0 10px var(--rouge2);flex:none}
+.chat{margin:2em 0;padding:14px;background:var(--fond2);border:1px solid var(--bord);border-radius:20px;display:flex;flex-direction:column;gap:6px;font-size:.88em;line-height:1.45}
+.chat-t{font:600 .95em "Cormorant Garamond",serif;font-variant:small-caps;letter-spacing:.07em;color:var(--doux);text-align:center;margin-bottom:4px}
+.bulle{max-width:86%;align-self:flex-start;background:var(--bulle);padding:7px 12px 8px;border-radius:16px 16px 16px 4px}
+.bulle.moi{align-self:flex-end;background:var(--moi);border-radius:16px 16px 4px 16px}
+.bn{display:block;font-size:.78em;font-weight:600}
+.decor{margin:2.4em 0 .4em}
+.decor figcaption{display:flex;align-items:center;gap:12px;font:600 .85em "Cormorant Garamond",serif;font-variant:small-caps;letter-spacing:.1em;color:var(--or);text-align:center}
+.decor figcaption::before,.decor figcaption::after{content:"";flex:1;height:1px;background:var(--bord)}
+.recit table{border-collapse:collapse;width:100%;margin:0 0 1em;font-size:.9em}
+.recit td,.recit th{border-bottom:1px solid var(--bord);padding:6px 8px;text-align:left;vertical-align:top}
+.curseur{display:inline-block;width:.45em;height:1.05em;vertical-align:-.14em;margin-left:3px;background:var(--or);animation:clig 1s steps(2) infinite}
+@keyframes clig{50%{opacity:0}}
+.attente{text-align:center;padding:18vh 0 10vh;color:var(--doux)}
+.attente .serif{font-size:1.6em;font-style:italic;color:var(--texte);margin:0 0 8px}
+.points span{display:inline-block;width:7px;height:7px;margin:0 4px;border-radius:50%;background:var(--or);animation:pt 1.4s infinite}
+.points span:nth-child(2){animation-delay:.2s}.points span:nth-child(3){animation-delay:.4s}
+@keyframes pt{0%,80%,100%{opacity:.2}40%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.curseur,.points span{animation:none}}
+.statut{position:sticky;bottom:12px;z-index:5;margin:24px 0 0;background:var(--surface);border:1px solid var(--bord);border-radius:16px;padding:10px 12px 10px 16px;display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;font-size:15px;box-shadow:0 12px 30px -14px #000}
+.statut .t{flex:1 1 14em;color:var(--doux)}
+.statut .t b{color:var(--texte);font-weight:600}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--bord);background:transparent;cursor:pointer;font-size:15px;text-decoration:none;color:var(--texte);display:inline-flex;align-items:center;justify-content:center}
+.btn:hover{border-color:var(--or)}
+.btn.plein{background:var(--rouge);border-color:var(--or);color:#f7e8c6}
+.btn.danger{color:var(--rouge2)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.fin{margin-top:40px;border-top:1px solid var(--bord);padding-top:24px;display:grid;gap:18px;font-size:15px;line-height:1.6}
+.fin .nav{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.fin .act{display:flex;gap:10px;flex-wrap:wrap}
+.fin details{background:var(--surface);border:1px solid var(--bord);border-radius:14px;padding:4px 16px}
+.fin summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--or2)}
+.fin details p{margin:0 0 12px;color:var(--doux);white-space:pre-line}
+.note{color:var(--doux)}
+.note.err{color:var(--rouge2)}
+
+/* Bibliothèque */
+.page{max-width:1240px;margin:auto;padding:28px 16px 56px}
+.page>h1{font:italic 600 clamp(34px,5vw,48px)/1.05 "Cormorant Garamond",serif;margin:0 0 6px}
+.page>.intro{color:var(--doux);margin:0 0 22px;max-width:42em}
+.filtres{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.filtres input,.filtres select,.cont textarea{font:16px/1.5 Lora,serif;color:var(--texte);background:var(--fond2);border:1px solid var(--bord);border-radius:12px;padding:0 12px;min-height:46px}
+.filtres input{flex:1 1 16em}
+.filtres select{flex:1 1 11em}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.grille .carte p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;gap:6px 12px;flex-wrap:wrap;font-size:13px;color:var(--pale);margin-top:12px}
+.badge{border:1px solid var(--bord);border-radius:999px;padding:1px 9px;color:var(--doux)}
+.vide{color:var(--doux);padding:40px 0;text-align:center}
+
+/* Univers */
+.sommaire{display:flex;gap:6px;padding-bottom:6px;margin:0 0 26px}
+.sommaire button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--bord);background:transparent;cursor:pointer;font-size:14px;color:var(--doux)}
+.livret{max-width:44rem;font-size:var(--t);line-height:1.7}
+.livret section{padding:8px 0 28px;border-bottom:1px solid var(--bord);margin-bottom:28px}
+.livret h2{font:italic 600 1.9em/1.1 "Cormorant Garamond",serif;margin:0 0 14px;hyphens:manual}
+.livret h2 small{display:block;font:600 .45em "Cormorant Garamond",serif;font-style:normal;color:var(--or);letter-spacing:.08em}
+.livret .mini{float:right;width:120px;margin:0 0 10px 18px}
+.livret .mini svg{width:100%;height:auto}
+
+/* Continuité */
+.cont textarea{width:100%;min-height:60vh;padding:14px 16px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+.cont .ligne{margin-top:12px}
+
+dialog{background:var(--surface);color:var(--texte);border:1px solid var(--bord);border-radius:18px;padding:22px;max-width:min(92vw,440px)}
+dialog::backdrop{background:#0008}
+dialog h2{font:italic 600 26px/1.15 "Cormorant Garamond",serif;margin:0 0 8px}
+dialog p{color:var(--doux);margin:0 0 18px}
+dialog .ligne{justify-content:flex-end}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:20;background:var(--surface);border:1px solid var(--or);border-radius:14px;padding:12px 18px;max-width:min(92vw,520px);box-shadow:0 14px 36px -14px #000;font-size:15px}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<radialGradient id="g-halo" cx="50%" cy="55%" r="50%"><stop offset="0" stop-color="#ffae4a" stop-opacity=".5"/><stop offset=".45" stop-color="#b3293a" stop-opacity=".22"/><stop offset="1" stop-color="#120809" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-verre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5eddd"/><stop offset=".3" stop-color="#d9ccb3"/><stop offset=".55" stop-color="#4a2a2b"/><stop offset=".8" stop-color="#150a0b"/><stop offset="1" stop-color="#070304"/></linearGradient>
+<radialGradient id="g-lueur" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffc870" stop-opacity=".95"/><stop offset=".55" stop-color="#e0782c" stop-opacity=".5"/><stop offset="1" stop-color="#e0782c" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-or" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6526"/><stop offset=".5" stop-color="#f3d995"/><stop offset="1" stop-color="#8a6526"/></linearGradient>
+<linearGradient id="g-reflet" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c-corps"><path d="M70 152 Q70 126 100 122 L140 122 Q170 126 170 152 L170 330 Q170 342 158 342 L82 342 Q70 342 70 330 Z"/></clipPath>
+<symbol id="flacon" viewBox="0 0 240 370">
+<circle cx="120" cy="215" r="160" fill="url(#g-halo)"/>
+<ellipse cx="120" cy="348" rx="74" ry="7" fill="#000" opacity=".55"/>
+<path d="M70 152 Q70 126 100 122 L140 122 Q170 126 170 152 L170 330 Q170 342 158 342 L82 342 Q70 342 70 330 Z" fill="url(#g-verre)"/>
+<g clip-path="url(#c-corps)">
+<ellipse cx="120" cy="238" rx="46" ry="56" fill="url(#g-lueur)"/>
+<g fill="#1c0b0b" opacity=".88">
+<circle cx="123" cy="208" r="6.5"/>
+<path d="M121 215 C114 224 113 236 116 246 L109 272 L115 273 L122 251 L129 272 L134 270 L127 245 C130 234 129 224 125 216 Z"/>
+<path d="M119 220 L103 203 L100 206 L117 225 Z"/>
+<path d="M126 220 L139 198 L142 200 L128 225 Z"/>
+</g>
+<rect x="80" y="122" width="11" height="222" fill="url(#g-reflet)" opacity=".75"/>
+</g>
+<text x="120" y="320" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="27" letter-spacing="7" fill="url(#g-or)">DEXY</text>
+<rect x="101" y="104" width="38" height="19" rx="2" fill="url(#g-or)"/>
+<rect x="96" y="48" width="48" height="58" rx="4" fill="#ece2cf"/>
+<path d="M98 118 Q120 111 142 118 Q145 124 140 126 Q120 120 100 126 Q95 124 98 118 Z" fill="#fbf7ee"/>
+<path d="M101 121 C99 130 99 142 102 152 C104 159 108 153 107 145 C106 135 108 128 111 121 Z" fill="#fbf7ee"/>
+<path d="M131 120 C136 128 139 140 138 160 C138 168 145 168 145 158 C146 142 145 130 141 120 Z" fill="#fbf7ee"/>
+<path d="M120 119 C118 126 118 132 120 136 C122 132 122 126 120 119 Z" fill="#fbf7ee"/>
+<path d="M92 50 C92 38 148 38 148 50 L148 72 C148 80 143 80 143 72 L142 62 C141 94 135 94 135 64 L133 60 C132 74 127 74 127 61 L125 57 C124 66 119 66 118 57 L116 59 C115 84 108 84 108 63 L106 59 C105 70 100 70 99 61 L97 65 C96 76 92 76 92 67 Z" fill="#fbf7ee"/>
+<path d="M104 104 C103 110 103 116 105 120 C107 116 107 110 106 104 Z" fill="#fbf7ee"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="site">
+<div class="in" style="position:relative">
+<a class="marque" href="#ce-soir">Les Soirs de Mayfair</a>
+<nav class="menu" aria-label="Pages">
+<a href="#ce-soir" data-vue="ce-soir">Ce soir</a>
+<a href="#bibliotheque" data-vue="bibliotheque">Bibliothèque</a>
+<a href="#univers" data-vue="univers">Univers</a>
+<a href="#continuite" data-vue="continuite">Continuité</a>
+</nav>
+<button class="aa" id="btn-aa" data-act="aa" aria-expanded="false" aria-controls="aa-pan" title="Réglages de lecture">Aa</button>
+<div class="aa-pan" id="aa-pan" hidden>
+<p>Taille du texte</p>
+<div class="seg"><button data-act="taille-" aria-label="Texte plus petit">A−</button><button data-act="taille+" aria-label="Texte plus grand">A+</button></div>
+<p>Ambiance</p>
+<div class="seg"><button data-act="amb" data-val="nuit" aria-pressed="true">Nuit</button><button data-act="amb" data-val="sepia" aria-pressed="false">Sépia</button></div>
+</div>
+</div>
+</header>
+
+<main>
+<section id="v-ce-soir">
+<div class="hero">
+<div class="in">
+<div>
+<p class="num" id="cs-num">Le premier épisode vous attend</p>
+<h1>Ce soir à Mayfair</h1>
+<p class="sous">Delio, DEXY, les dîners privés et The Usual Suspects. Un nouvel épisode de dix à quinze minutes s'écrit sous vos yeux, et le suivant se souviendra de celui-ci.</p>
+<button class="go" id="btn-go" data-act="generer" disabled>Raconte-moi la suite</button>
+<p class="msg" id="cs-msg" aria-live="polite">Connexion à Claude…</p>
+<details class="opts" id="opts">
+<summary>Options du soir (facultatif)</summary>
+<div id="opts-corps"></div>
+</details>
+</div>
+<div class="flacon"><svg viewBox="0 0 240 370" role="img" aria-label="Le flacon DEXY : verre dégradé de l'ivoire au noir, cire blanche qui coule sur le bouchon, col doré et silhouette qui danse dans une lueur ambrée"><use href="#flacon"/></svg></div>
+</div>
+</div>
+<div class="band">
+<div class="reprendre" id="cs-reprendre"></div>
+<p class="pied">Les épisodes sont écrits par Claude avec votre propre compte Claude : chaque épisode compte dans l'utilisation de votre forfait, sans clé API. Ils sont rangés dans votre espace privé de cette page, que vous seul voyez.</p>
+</div>
+</section>
+
+<section id="v-lecteur" hidden>
+<div class="lecteur">
+<div class="lec-tete"><a href="#bibliotheque">← Bibliothèque</a><span id="lec-info"></span></div>
+<article class="recit" id="recit" lang="fr"></article>
+<div id="lec-statut" class="statut" aria-live="polite" hidden></div>
+<div id="lec-fin"></div>
+</div>
+</section>
+
+<section id="v-bibliotheque" hidden>
+<div class="page">
+<h1>Bibliothèque</h1>
+<p class="intro" id="bib-intro">Tous vos épisodes, du plus récent au plus ancien.</p>
+<div class="filtres">
+<input type="search" id="bib-q" placeholder="Rechercher un titre, un lieu, un mot…" aria-label="Rechercher">
+<select id="bib-perso" aria-label="Filtrer par personnage"></select>
+<select id="bib-type" aria-label="Filtrer par type de soirée"></select>
+</div>
+<div class="grille" id="bib-liste"></div>
+</div>
+</section>
+
+<section id="v-univers" hidden>
+<div class="page">
+<h1>L'univers</h1>
+<p class="intro">La bible de la série : personnages, DEXY, les dîners, les lieux. C'est elle que Claude relit avant chaque épisode.</p>
+<div class="sommaire scroll" id="uni-som"></div>
+<div class="livret" id="uni-livret"></div>
+</div>
+</section>
+
+<section id="v-continuite" hidden>
+<div class="page cont">
+<h1>Continuité</h1>
+<p class="intro">L'aide-mémoire de l'histoire : qui est où, qui est avec qui, où en est DEXY. Il se met à jour tout seul après chaque épisode et Claude le lit avant d'écrire le suivant. Vous pouvez le corriger à la main.</p>
+<textarea id="cont-txt" spellcheck="false" aria-label="État de continuité"></textarea>
+<div class="ligne">
+<button class="btn plein" data-act="cont-save" id="cont-save" disabled>Enregistrer</button>
+<button class="btn" data-act="cont-annuler" id="cont-annuler" disabled>Annuler les modifications</button>
+<button class="btn danger" data-act="cont-reset">Réinitialiser la continuité</button>
+</div>
+<p class="note" id="cont-note" aria-live="polite"></p>
+</div>
+</section>
+</main>
+
+<dialog id="dlg"><form method="dialog"><h2 id="dlg-t"></h2><p id="dlg-m"></p><div class="ligne"><button class="btn" value="non">Annuler</button><button class="btn plein" value="oui" id="dlg-ok">Confirmer</button></div></form></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script type="text/plain" id="bible">
+# LA BIBLE DE L'UNIVERS — « LES SOIRS DE MAYFAIR »
+
+### B1. Le concept
+
+Nous suivons **Delio Kwedi Bilog** et son cercle : une bande de jeunes adultes extrêmement riches entre Londres, Paris et les destinations les plus exclusives. Le ton mélange *The Kardashians*, *The Real Housewives*, *Made in Chelsea* et une série lifestyle haut de gamme. Avec une différence essentielle : **Delio cultive la discrétion de la haute société internationale**. Il est connu, mais il ne vend pas sa vie privée.
+
+Le format est celui d'une télé-réalité docu-soap racontée à l'écrit : scènes du quotidien, événements collectifs, conversations privées, **confessionnaux** face caméra, montages parallèles, réunions du groupe.
+
+**Les trois piliers de la série :**
+1. **DEXY**, la maison de parfum de Delio : son grand projet, son ambition, sa fierté.
+2. **Les dîners privés de Delio** : son monde secret.
+3. **La vie du cercle filmée par la télé-réalité** : amis, amours, fêtes, voyages.
+
+L'art et le Family Office ne sont **plus** un pilier : de temps en temps, Delio remplace seulement ses parents sur quelques affaires quand ils n'ont pas le temps (voir B4 bis).
+
+**La règle des trois cercles :**
+- **La télé-réalité** filme les amis, les fêtes, les voyages, les disputes, le fun.
+- **DEXY** est publique mais maîtrisée : lancements, boutiques, soirées de marque, presse choisie.
+- **Les dîners** sont **le off absolu** : les caméras de l'émission s'arrêtent à la porte. Mais **le lecteur, lui, entre**. C'est le privilège du lecteur : il voit ce que les téléspectateurs fictifs ne verront jamais.
+
+Ce n'est **pas** une série policière, **pas** une enquête, **pas** une accumulation de secrets de famille. C'est du luxe, des relations, des fêtes, des voyages, de l'amour, de l'humour, avec le travail en toile de fond.
+
+### B2. Delio Kwedi Bilog
+
+| Info | Détail |
+|---|---|
+| Âge | 19 ans |
+| Nationalité | Franco-américain |
+| Résidence | Appartement de 185 m² à Mayfair, Londres (loyer fictif : 18 500 £/mois) |
+| Études | London School of Economics (LSE) |
+| Orientation | Gay |
+| Rôle | Fondateur et directeur artistique de DEXY ; hôte des dîners ; remplace ponctuellement ses parents sur certaines affaires |
+| Milieu | Ultra-haute fortune internationale |
+
+**Caractère :** drôle, sarcastique, théâtral, très sociable, cultivé, curieux, ambitieux, fier de son apparence, exigeant, indépendant, généreux avec ceux qu'il aime. Snob par moments, parfois arrogant.
+**Défauts :** impatient, juge trop vite, jaloux, veut le dernier mot, confond parfois confiance et supériorité, se mêle de ce qui ne le regarde pas, blessé quand on ne le prend pas au sérieux.
+Il n'est **pas parfait** : il peut être ridicule, se tromper, se faire remettre à sa place, regretter ses paroles, tomber amoureux.
+
+**Style :** il adore la mode : Saint Laurent, Balenciaga, Gucci, Prada, Schiaparelli, Dior, Valentino, Hermès, Bottega Veneta, Loewe, Rick Owens, Maison Margiela, vintage, sur-mesure. Il porte des silhouettes masculines comme fluides ou féminines : cuissardes, talons, bijoux précieux, lunettes originales, sacs de créateurs, manteaux structurés. Il adapte son look : extravagant en soirée, sobre mais travaillé en réunion.
+
+**Son rapport à la discrétion :** il ne parle jamais de la fortune familiale, ni de l'entreprise de son père, ni de ses amours en public. Il ne poste presque rien de personnel. Son image publique, c'est son goût, ses parfums, son élégance. Pas sa vie.
+
+**Personnel :** **Inès**, 27 ans, assistante personnelle : agenda, réservations, déplacements, invitations, logistique des dîners. Professionnelle, drôle, franche, elle a ses limites et sa propre vie. Elle connaît assez Delio pour le recadrer.
+
+### B3. La famille
+
+**Alain Kwedi Mbongo, le père, 52 ans.** Franco-américain, ancienne famille fortunée new-yorkaise. Fondateur de **Kwedi Strategic Technologies (KST)** : cybersécurité, protection des infrastructures critiques, communications sécurisées, technologies de défense. Fortune personnelle fictive : **3,5 Md $**. Groupe valorisé ~12,5 Md $. Calme, stratégique, **très discret**, exigeant, protecteur, très attentif à la réputation familiale. Il aime son fils mais refuse qu'il devienne un héritier incapable de rien sans son nom. Il peut être tendre, drôle, fier, parfois très sévère. Il n'est **pas omniprésent** et ne contrôle pas chaque détail.
+
+**Odile Bilog, la mère, 52 ans.** Ancienne famille aristocratique française liée à une dynastie viticole, en déclin financier ; Odile a reconstruit sa propre fortune avec **Maison Bilog**, maison de haute joaillerie (pièces uniques, pierres rares, sur-mesure, clientèle internationale). Fortune fictive : **800 M $** ; maison valorisée ~1,4 Md $. Élégante, cultivée, diplomate, observatrice, exigeante, indépendante, très attachée au savoir-faire. Plus mondaine qu'Alain, pas moins stratégique. Elle veut que Delio évolue dans ces milieux **sans être réduit à son nom**. Ce n'est **pas** une simple « mère riche ».
+
+**Fortune familiale :** ~**4,3 Md $** (fictif). Patrimoine connu (estimations fictives, souvent détenu via des sociétés patrimoniales) : maison de ville à Mayfair (32 M $), hôtel particulier à Paris (26 M $), villa au Cap d'Antibes (24 M $), villa au bord du Léman (19 M $), penthouse à Manhattan (18 M $), domaine viticole en Bourgogne (12 M $), yacht de 45-50 m (35 M $), Gulfstream G650ER (45 M $), collection automobile (8-12 M $), collection d'art (35 M $).
+**Delio ne possède pas personnellement cette fortune** et ne peut pas la dépenser librement.
+
+### B4. DEXY — la maison de parfum de Delio (son grand projet)
+
+**L'univers :** DEXY, c'est la nuit. Un univers **clubbing, sensuel et sombre**, dans l'esprit de Tom Ford : **cuir rouge, laque noire, or, velours, lumière ambrée, fumée**. Les parfums sentent la peau, le cuir, l'alcool ambré, le tabac blond, les fleurs blanches après minuit, l'oud, la vanille noire, la cerise, le rhum, l'encens. C'est glamour, provocant, élégant, jamais vulgaire. DEXY ne vend pas « un joli parfum » : elle vend **l'heure où la soirée bascule**.
+
+**Le flacon signature :** un flacon haut et épaulé, dégradé du blanc ivoire en haut vers le noir en bas, recouvert d'une **cire blanche qui coule** sur le bouchon et les épaules, comme une bougie qui a brûlé toute la nuit. Un col doré, le nom **DEXY** en lettres dorées à empattements et, à l'intérieur, une lueur ambrée et la silhouette d'un corps qui danse. Le flacon est devenu iconique : on le reconnaît sur une étagère à dix mètres.
+
+**Les parfums (exemples ; l'univers peut en ajouter) :** des noms courts et nocturnes : *Red Leather* (cuir, framboise noire, safran) ; *After Hours* (rhum, tabac, vanille fumée) ; *Velvet Rope* (rose noire, oud, encens) ; *4 A.M.* (fleurs blanches, musc, peau) ; *Mayfair Noir* (iris, cuir, poivre). Prix fictifs : 260 à 420 € les 100 ml ; éditions « Private Reserve » numérotées à plusieurs milliers d'euros.
+
+**Les lieux DEXY :**
+- **Boutique phare sur Mount Street (Mayfair)** : murs laqués noirs, banquettes en **cuir rouge**, lumière basse, et au fond un bar caché où l'on sert un cocktail associé à chaque parfum. On y entre comme dans un club.
+- Distribution sélective : Harrods, Galeries Lafayette, Bergdorf Goodman. Flagship parisien en projet.
+- **Les soirées DEXY** : lancements dans des clubs privatisés (Paris, Londres, Ibiza l'été), DJ, scénographie rouge et noire. C'est là que l'univers de Delio se rapproche le plus du public, mais toujours sur invitation.
+
+**Taille (fictive) :** lancée il y a environ deux ans, DEXY est devenue une marque majeure et très désirée de la parfumerie de luxe. Chiffre d'affaires fictif de l'ordre de **50-70 M€/an**, en forte croissance, avec des listes d'attente sur certaines éditions.
+
+**Financement et gouvernance :** DEXY a été financée par le **Family Office Kwedi Bilog** et des investisseurs extérieurs. Delio est actionnaire, **fondateur et directeur artistique**. C'est son grand projet et son identité professionnelle, mais il n'est pas tout-puissant :
+- il décide de la direction créative, valide les parfums, les flacons et les soirées, et incarne la maison ;
+- il **ne peut pas** engager seul des millions, ni signer seul une levée de fonds, une acquisition ou une cession : le conseil d'administration et les investisseurs ont leur mot à dire.
+Maison Bilog (la maison d'Odile) fabrique discrètement les colliers dorés des éditions spéciales, mais DEXY n'est **jamais** présentée comme « la marque de maman ».
+
+**L'équipe DEXY (personnages récurrents) :**
+- **Mathilde Ferrand, 46 ans, nez (parfumeuse), basée à Grasse.** Géniale et exigeante, peu impressionnée par l'argent, elle refuse de « faire joli ». Entre elle et Delio, il y a du respect et des frictions créatives : elle lui apprend le métier. Il ne devient pas parfumeur en un claquement de doigts.
+- **Hugo Lambert, 44 ans, directeur général.** Ancien cadre d'un grand groupe de luxe. Pragmatique : chiffres, distribution, marges. Il protège la maison des caprices de Delio, et Delio de ses propres erreurs.
+- **Zoé Marchetti, 31 ans, directrice des événements et de l'image.** Ancienne programmatrice de clubs à Paris et à Ibiza, elle orchestre les soirées DEXY et connaît tous les DJ et tous les videurs d'Europe. Énergie folle, franc-parler, nuits courtes. Complice de Delio, elle lui dit quand une idée « fait soirée d'anniversaire de footballeur ».
+
+**Intrigues possibles autour de DEXY :** la création d'un nouveau parfum (des mois d'essais, les refus de Mathilde) ; une soirée de lancement à organiser (le lieu, le DJ, la liste, qui est dessus et qui n'y est pas) ; une cire de flacon qui ne tient pas en production ; une rupture de stock ; une édition trop chère qui oppose Delio et Hugo ; une boutique éphémère à Saint-Tropez ou à Ibiza ; une marque concurrente qui copie le flacon ; un journaliste à séduire ; une cliente fictive très célèbre qui veut un parfum sur mesure ; la question d'ouvrir le capital à un grand groupe (Delio ne décide pas seul).
+
+### B4 bis. Les affaires de substitution (secondaire)
+
+Delio **ne gère plus** les œuvres d'art et n'a plus de poste au Family Office. De temps en temps, quand **Alain ou Odile n'ont pas le temps**, il les **remplace** sur une affaire précise : représenter la famille à une vente aux enchères, rencontrer la direction d'un hôtel où la famille a une participation, aller à un dîner de collectionneurs ou à un gala de fondation, recevoir un partenaire à la place d'Odile.
+- Il agit **avec un mandat clair**, épaulé par **Eleanor Price** (39 ans, Chief of Staff du Family Office, pragmatique, qui n'hésite pas à le remettre à sa place) et **Camille Laurent** (34 ans, juriste conformité, indépendante). Eleanor suit aussi l'investissement du Family Office dans DEXY : c'est elle qui pose les questions qui fâchent sur les budgets. Camille vérifie aussi les contrats de DEXY.
+- Il ne décide rien d'important seul.
+- Ces missions restent **ponctuelles** : jamais le centre d'un épisode entier. Elles servent de décor, de prétexte à voyager ou de moment père-fils ou mère-fils.
+
+### B5. Les dîners privés de Delio
+
+**Le principe :** environ **une fois par mois**, Delio organise un dîner dans son appartement de Mayfair (parfois ailleurs : l'hôtel particulier parisien, la villa d'Antibes l'été, un chalet à Gstaad l'hiver).
+- **8 à 12 invités** maximum, sur invitation manuscrite (carton crème, cachet de cire).
+- **Pas de téléphones** : déposés dans une boîte à l'entrée. **Pas de photos.** **Pas de caméras de l'émission.**
+- Règle de Chatham House : ce qui se dit ici reste ici.
+- **Le mélange est l'art de Delio** : un artiste, une collectionneuse, un fondateur de start-up, une diplomate, un chef étoilé, une créatrice de mode, un scientifique, un héritier venu d'un autre continent… Rarement plus de deux personnes du même milieu.
+- Un chef privé, un menu pensé autour d'un thème, des vins souvent du domaine familial en Bourgogne.
+- **Un parfum de soirée** : chaque dîner a une signature olfactive (bougies, fleurs, mouillettes au dessert). Parfois, Delio y fait sentir en secret un futur parfum de DEXY. Les réactions des invités l'influencent.
+- Budget fictif indicatif : 5 000 à 9 000 £ pour 12 personnes ; davantage pour les éditions exceptionnelles.
+- **Contraste voulu :** les soirées DEXY sont rouges, bruyantes et semi-publiques ; les dîners de Delio sont feutrés, intimes et secrets. Ce sont les deux faces de sa nuit.
+
+**Les invités :** des personnages fictifs inventés à chaque dîner (ne jamais faire apparaître de vraies personnalités comme convives). Certains peuvent devenir récurrents. Les amis de Delio ne sont **pas** systématiquement invités : être invité ou non est en soi une dynamique sociale (jalousie, fierté, curiosité).
+
+**Ce qui se passe aux dîners :** des conversations brillantes, des alliances, des rencontres amoureuses entre invités, des tensions feutrées, une révélation professionnelle, une idée de parfum, un invité qui manque à la règle des téléphones, un placement de table catastrophique, un convive arrivé avec un « +1 » non prévu, Inès qui gère une crise en cuisine.
+
+**Effet réputation :** dans la haute société internationale, une invitation chez Delio commence à valoir quelque chose. Il le sait. Il en joue. Mais sa réputation tient uniquement à sa **discrétion** : s'il trahit une confidence, tout s'effondre.
+
+### B6. Le cercle : THE USUAL SUSPECTS
+
+Tous les amis proches de Delio sont **extrêmement riches** et **financièrement indépendants**. Ils voyagent, louent des villas, réservent des yachts, offrent des cadeaux importants, organisent leurs propres événements. **Personne n'est là parce que Delio paie.** Chacun est généreux à sa manière.
+
+**Sebastian Ashford, 21 ans, Britannique.** Famille dans la finance, l'immobilier, l'investissement patrimonial. Maison familiale dans les Cotswolds. Compétitif, très sociable, drôle, provocateur, fier de son nom, sérieux quand il s'agit de sa famille. Il prend de plus en plus de responsabilités dans l'immobilier familial. Adore organiser des événements grandioses. Il fréquente **Isabelle** et n'est pas doué pour clarifier les choses quand une dispute éclate.
+*Voix :* compétitif, vantard avec humour, « tout est un concours ».
+
+**Amara Okafor, 20 ans, Nigériane.** Famille dans l'énergie, les infrastructures, les investissements internationaux. Appartement à Londres, maison familiale à Lagos. Très intelligente, ambitieuse, franche, observatrice, indépendante, **moins impressionnée par le luxe** que les autres. Veut sa propre carrière. **En stage prestigieux à New York depuis septembre** : présente via FaceTime, messages, retours ponctuels ; la distance crée de nouvelles dynamiques.
+*Voix :* directe, pose la question gênante, peu de fioritures.
+
+**Raphaël de Villiers, 20 ans, Français.** Famille propriétaire d'un groupe hôtelier, de vignobles et d'actifs immobiliers. Travaille dans une galerie d'art londonienne. Extrêmement sociable, théâtral, généreux, affectueux, romantique, un peu dramatique, étonnamment sensible quand il est amoureux. Attiré par **Étienne**.
+*Voix :* théâtral, exclamations, la main sur le cœur.
+
+**Charlotte Chen, 21 ans.** Famille asiatique fortunée : immobilier, distribution, hôtellerie. Son propre appartement londonien. Organisée, directe, élégante, pragmatique, indépendante, très généreuse avec ses proches. À l'origine des meilleures idées de voyages ; elle planifie tout et adore les tableaux impeccables. Tension avec **Isabelle**, qui a insinué qu'elle cherchait à attirer Sebastian. Charlotte n'est pas intéressée ; son problème, c'est le flou de Sebastian et le comportement d'Isabelle.
+*Voix :* pragmatique, sèche et drôle, a toujours déjà réservé.
+
+**Noah Sinclair, 22 ans, Américain.** Famille dans les médias, le divertissement, la production. Drôle, imprévisible, spontané, très à l'aise en société, parfois irresponsable. Connaît Delio depuis l'adolescence : il connaît ses habitudes, ses histoires, ses faiblesses. C'est lui qui a présenté **Julian** au groupe.
+*Voix :* taquin, spontané, se moque de Delio avec affection.
+
+### B7. Les relations sentimentales
+
+**Delio & Julian Reed.** Julian, 21 ans, Américain, étudiant en histoire de l'art à New York, famille fortunée dans les médias et la production. Intelligent, attirant, discret, observateur, cultivé, plus réservé que Delio, concentré sur sa propre carrière. Rencontré grâce à Noah ; premier baiser pendant des vacances en Grèce. **Statut de la relation : pas encore défini.** On veut : des rendez-vous, des messages, des jalousies, des moments tendres, des désaccords, des conversations sur l'avenir, la distance Londres / New York, des différences de caractère. **Julian a sa propre vie et ses propres décisions** : il n'est jamais réduit au « petit ami de Delio ». Leur histoire avance lentement et crédiblement. Delio, fidèle à sa discrétion, ne veut pas exposer Julian : c'est une source de tendresse **et** de friction (Julian peut se demander s'il est caché ou protégé).
+
+**Raphaël & Étienne.** Étienne travaille dans une galerie londonienne concurrente. Hésitations, attirance, rendez-vous, jalousies, complications. Histoire indépendante de celle de Delio.
+
+**Sebastian & Isabelle.** Isabelle est charmante en public, jalouse en privé, maladroite, parfois simplement mal comprise. **Pas une méchante caricaturale.** Elle est une présence récurrente aux événements du groupe et une source de tension avec Charlotte.
+
+### B8. La vie de luxe : fêtes, voyages, cadeaux
+
+**Fêtes :** dîners de 20 à 50 personnes (différents des dîners privés de Delio), maisons et clubs privatisés, fleurs sur mesure, DJ, artistes, bars à cocktails, champagne, menus gastronomiques, chauffeurs. Budgets fictifs : anniversaire en club privé 20 000-40 000 £ ; soirée dans une grande propriété 40 000-100 000 £ ; anniversaire exceptionnel 150 000-300 000 £ ; week-end en villa 20 000-60 000 €.
+
+**Destinations récurrentes :** Capri, Mykonos, Paros, Saint-Tropez, Monaco, Ibiza, Marrakech, Dubaï, Maldives, New York, Paris, Venise, **Grasse** (pour la maison de parfum), Courchevel, Gstaad, Saint-Moritz.
+
+**Qui paie :** tout le monde. Sebastian loue une villa, Charlotte organise le séjour, Noah réserve les transports, Amara invite tout le monde à une expérience, Raphaël réserve un dîner, Delio offre des cadeaux ou un parfum unique. On ne compte pas chaque euro, mais la logique reste : chacun peut payer et chacun aime faire plaisir.
+
+**Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **un parfum créé pour une seule personne**. Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
+
+### B9. Les lieux
+
+**Londres (centre de la série) :** Mayfair (appartement de Delio), Mount Street (boutique DEXY), Berkeley Square, Claridge's, Annabel's, The Lanesborough, The Connaught, Bond Street, la LSE, les galeries de Mayfair.
+**Paris :** Odile, Maison Bilog, la place Vendôme, l'hôtel particulier familial, les défilés, les dîners.
+**Grasse :** l'atelier de Mathilde, les champs de fleurs (rose centifolia en mai, jasmin en août-septembre), les essais.
+**Méditerranée :** villas, yachts, beach clubs. **Montagne l'hiver :** chalets, réveillons.
+
+### B10. Le calendrier mondain (pour rythmer les saisons)
+
+- **Janvier-février :** retour à Londres, Paris (couture), Gstaad / Saint-Moritz.
+- **Mars-avril :** préparation d'un lancement de parfum, Paris Fashion Week.
+- **Mai :** Grasse et la récolte de la rose, fin de semestre.
+- **Juin :** Londres, anniversaires, Serpentine Summer Party, préparatifs de vacances.
+- **Juillet :** Méditerranée (Capri, Saint-Tropez, Mykonos), boutique éphémère.
+- **Août :** Ibiza, Maldives, Marrakech, histoires sentimentales.
+- **Septembre :** rentrée, fashion weeks, le jasmin à Grasse.
+- **Octobre-novembre :** lancements, galas, dîners de collectionneurs.
+- **Décembre :** fêtes, Courchevel, cadeaux, réveillons extravagants.
+
+### B11. Ce qui est INTERDIT dans l'univers
+
+- Transformer Delio en détective ; intrigues policières, enquêtes, documents mystérieux, messages anonymes, complots.
+- Inventer des secrets de famille à chaque épisode.
+- Anciennes intrigues **supprimées définitivement** : l'affaire des papiers, les anciens associés mystérieux d'Alain, Victor Sloane et Northbridge, l'enquête autour de la mère de Delio, l'affaire Harrington, les fuites d'informations autour de KST, l'ancienne marque de chaussures, **le projet de podcast**.
+- Rendre les amis financièrement dépendants de Delio.
+- Faire de Delio le propriétaire personnel de la fortune familiale, ou lui faire prendre seul des décisions à plusieurs millions.
+- Faire d'Alain un père omniprésent ; faire d'Odile une simple mère riche.
+- Faire de Julian un personnage sans vie propre.
+- Transformer chaque soirée en scandale ; résoudre les intrigues trop vite ; mettre des cliffhangers artificiels à chaque scène ; passer dix épisodes sur une seule intrigue professionnelle.
+- Montrer les dîners privés filmés par l'émission.
+- Faire de l'art ou du Family Office le sujet principal d'un épisode : les affaires de substitution restent ponctuelles.
+- Utiliser de vraies personnes (célébrités, personnalités) comme personnages qui parlent ou agissent. Les marques, hôtels et lieux réels sont autorisés comme décor.
+
+### B12. ÉTAT DE CONTINUITÉ INITIAL
+*(sert de point de départ au fichier de continuité)*
+
+- **Période :** mi-décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
+- **Delio :** à Londres. DEXY prépare un nouveau parfum pour le printemps (nom de code « Midnight Wax ») ; Mathilde a refusé les deux premières versions et Zoé cherche le lieu de la soirée de lancement. Le prochain dîner privé est en préparation (invités pas encore choisis).
+- **Julian :** à New York pour ses études, relation toujours non définie, échanges réguliers, il pourrait venir pour les fêtes, rien n'est fixé.
+- **Amara :** en stage à New York depuis septembre ; présente à distance.
+- **Raphaël & Étienne :** rapprochement en cours, rien d'officiel.
+- **Sebastian & Isabelle :** ensemble ; tension Isabelle / Charlotte non résolue.
+- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel).
+- **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient intéresser DEXY.
+- **Odile :** préparation d'un événement Maison Bilog à Paris pendant les fêtes.
+- **Alain :** voyage beaucoup, passera les fêtes en famille si son agenda le permet.
+</script>
+<script type="text/plain" id="regles">
+# RÈGLES D'ÉCRITURE DES HISTOIRES
+
+### C1. Le format
+
+- Narration à la **troisième personne**, au présent ou au passé (garder le même choix dans tout l'épisode).
+- Titre : `# Épisode N — « Titre accrocheur »` (titres drôles et chics, ex. « Darling, Londres n'est pas prête »).
+- Une ligne d'ambiance en italique sous le titre (lieu, période).
+- **Scènes titrées** : `### Scène 1 — Mayfair, 8 h 40`.
+- **Confessionnaux** dans des citations Markdown :
+  `> **CONFESSIONNAL — CHARLOTTE**`
+  `> « … »`
+- Messages du groupe : `**THE USUAL SUSPECTS** — Sebastian : …`.
+- Images de décor : balise `[[decor: … | …]]` en début de scène (voir A4 bis), 3 maximum, pour des lieux seulement, et seulement si ça aide à planter le décor. L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
+- Dialogues au format théâtre (`**DELIO :** « … »`) ou intégrés au récit ; rester cohérent dans l'épisode.
+
+### C2. La structure d'un épisode (souple, pas une checklist)
+
+1. Une ouverture dans le quotidien d'un ou plusieurs personnages.
+2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
+3. Des scènes en petit comité (deux ou trois personnages).
+4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire…
+5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
+6. Une évolution concrète d'au moins une relation.
+7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
+
+Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, un essai olfactif à Grasse, une conversation nocturne au téléphone. C'est voulu.
+
+### C3. Les dîners privés à l'écrit
+
+Quand un épisode montre un dîner :
+- préparer en amont (Inès, la liste d'invités, le placement, le menu, le parfum de la soirée) ;
+- présenter chaque invité fictif en une ou deux lignes vivantes (nom, origine, métier, un détail marquant) ;
+- faire vivre la conversation : des idées, de l'esprit, des débats élégants ;
+- rappeler subtilement que **les caméras sont restées dehors** (un confessionnal *après coup* où Delio refuse d'en dire plus fonctionne très bien) ;
+- toujours une petite chose qui déraille, gérée avec élégance.
+
+### C4. Les dialogues
+
+Naturels, vivants, souvent très drôles. Delio peut être cinglant :
+> **CHARLOTTE :** « Tu as encore changé de tenue ? »
+> **DELIO :** « Je respecte les différentes étapes de la journée. »
+> **NOAH :** « Tu vas à un dîner, pas au Met Gala. »
+> **DELIO :** « Et pourtant, vous êtes tous habillés comme pour une réunion de copropriété. »
+
+Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Zoé survoltée et cash.
+
+### C5. Les détails matériels
+
+On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, notes olfactives (cuir, oud, rhum, tabac blond, vanille noire, rose noire, encens, iris, ambre gris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
+
+### C6. Le rythme
+
+Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un épisode uniquement de réunions. Les histoires avancent **en parallèle** ; tous les personnages ne sont pas dans chaque scène, mais **aucun ne disparaît** trop longtemps. Les moments ordinaires rendent les personnages attachants.
+
+### C7. Ton et limites
+
+- Romance : tendresse, tension, baisers, sous-entendus ; **pas de scènes sexuelles explicites** (c'est une lecture du soir élégante).
+- Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
+- Humour : piquant, jamais méprisant envers des groupes de personnes.
+- Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
+
+### C8. Respect de la continuité
+
+Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne jamais contredire un fait établi (âges, fortunes, relations, lieux où se trouvent les personnages, cadeaux déjà offerts). Si l'utilisateur donne une idée qui contredit la continuité, la suivre (l'utilisateur a toujours raison) et l'intégrer de façon crédible.
+</script>
+
+<script>
+{
+/* ================================================================
+   Les Soirs de Mayfair — version qui tourne dans Claude.
+   Les épisodes sont écrits par Claude (capacité « sample », sur le
+   compte de la personne qui lit) et rangés dans son espace privé
+   (capacité « db », sous data/users/<id>/).
+   ================================================================ */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const BIBLE = $('#bible').textContent.trim();
+const REGLES = $('#regles').textContent.trim();
+
+/* ---------- Réglages (repris de src/config.ts) ---------- */
+const NB_RESUMES = 5, MAX_DECORS = 3, MOTS_MIN = 220;
+const TYPES = ['Dîner privé', 'Maison de parfum', 'Fête / anniversaire', 'Voyage / vacances', 'Romance', 'Famille', 'Journée calme', 'Surprise'];
+const PERSOS = ['Delio', 'Julian', 'Sebastian', 'Amara', 'Raphaël', 'Charlotte', 'Noah', 'Odile', 'Alain', 'Inès', 'Isabelle', 'Étienne', 'Mathilde', 'Hugo', 'Zoé'];
+const PERSOS_OPT = PERSOS.slice(0, 10);
+const PERSOS_RECONNUS = [...PERSOS, 'Eleanor', 'Camille'];
+const LIEUX = ['Londres', 'Paris', 'Grasse', 'Capri', 'Saint-Tropez', 'Gstaad', 'Courchevel', 'New York', 'Ibiza', "Cap d'Antibes"];
+const HUMEURS = ['drôle', 'romantique', 'tendu', 'glamour', 'doux / cocooning'];
+const LONGUEURS = { courte: { label: 'Courte', mots: 1500 }, normale: { label: 'Normale', mots: 2500 }, longue: { label: 'Longue', mots: 4000 } };
+
+/* ---------- Petites préférences locales (taille, ambiance, options) ---------- */
+const pref = {
+  get(k, d) { try { const v = localStorage.getItem('msm-' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('msm-' + k, JSON.stringify(v)); } catch {} }
+};
+
+/* ---------- La bible : sections et continuité initiale ---------- */
+function sectionsBible() {
+  const out = []; let cur = null, buf = [];
+  const fermer = () => { if (cur) { cur.contenu = buf.join('\n').trim(); out.push(cur); } };
+  for (const l of BIBLE.split(/\r?\n/)) {
+    const m = l.match(/^###\s+(B\d+(?:\s+bis)?)\.\s*(.*)$/i);
+    if (m) { fermer(); cur = { code: m[1].replace(/\s+/g, ' '), titre: m[2].trim(), contenu: '' }; buf = []; }
+    else if (cur) buf.push(l);
+  }
+  fermer();
+  return out;
+}
+const SECTIONS = sectionsBible();
+const CONT_INITIALE = (() => {
+  const b12 = SECTIONS.find(s => s.code.toUpperCase() === 'B12');
+  const corps = (b12?.contenu ?? '').split('\n').filter(l => !/^\*\(.*\)\*$/.test(l.trim())).join('\n').trim();
+  return `# État de continuité\n\n${corps}\n`;
+})();
+
+/* ---------- Analyse du texte (repris de src/lib/recit.ts) ---------- */
+const RE_DECOR = /\[\[\s*d[ée]cor\s*:\s*([^|\]]+?)\s*\|\s*([^\]]+?)\s*\]\]/gi;
+function analyserLigneTitre(ligne) {
+  const sans = ligne.replace(/^#+\s*/, '').trim();
+  const m = sans.match(/^[ÉE]pisode\s+(\d+)\s*(?:[—–:-]\s*)?(.*)$/i);
+  const reste = (m ? m[2] : sans).trim();
+  const titre = reste.replace(/^[«"“]\s*/, '').replace(/\s*[»"”]$/, '').trim();
+  return { numero: m ? Number(m[1]) : null, titre: titre || reste };
+}
+function extraireTitre(t) {
+  const l = t.split(/\r?\n/).find(x => /^#\s+/.test(x));
+  return l ? analyserLigneTitre(l).titre : 'Sans titre';
+}
+function detecterPersonnages(t) {
+  return PERSOS_RECONNUS.map(nom => ({ nom, n: (t.match(new RegExp(`(?<![\\p{L}])${nom}(?![\\p{L}])`, 'giu')) ?? []).length }))
+    .filter(c => c.n >= 3).sort((a, b) => b.n - a.n).slice(0, 5).map(c => c.nom);
+}
+function compterMots(t) { return t.replace(RE_DECOR, ' ').split(/\s+/).filter(m => /[\p{L}\p{N}]/u.test(m)).length; }
+const minutes = t => Math.max(1, Math.round(compterMots(t) / MOTS_MIN));
+
+/* ---------- Construction des demandes (repris de src/lib/prompt.ts) ---------- */
+function ligneOption(lib, v) { return `- ${lib} : ${v && String(v).trim() ? String(v).trim() : 'libre (à toi de choisir)'}`; }
+function promptEpisode({ numero, continuite, precedents, options }) {
+  const derniers = precedents.slice(-NB_RESUMES);
+  const resumes = derniers.length
+    ? derniers.map(e => `**Épisode ${e.numero} — « ${e.titre} »**\n${(e.resume || '').trim() || '(résumé indisponible)'}`).join('\n\n')
+    : "Aucun épisode précédent : c'est le tout premier épisode de la série.";
+  const lg = LONGUEURS[options.longueur] || LONGUEURS.normale;
+  const lignes = [
+    ligneOption('Type de soirée', options.type === 'Surprise' ? 'surprise : étonne-moi' : options.type),
+    ligneOption('Personnages à mettre en avant', options.personnages?.length ? options.personnages.join(', ') : ''),
+    ligneOption('Lieu', options.lieu),
+    ligneOption('Humeur', options.humeur),
+    `- Longueur visée : environ ${lg.mots.toLocaleString('fr-FR')} mots (≈ ${Math.round(lg.mots / MOTS_MIN)} minutes de lecture)`,
+    options.idee ? `- Idée du lecteur (à suivre en priorité, même si elle bouscule la continuité) : « ${options.idee} »` : '- Idée du lecteur : aucune'
+  ];
+  return [
+    "Tu es l'auteur de « Les Soirs de Mayfair », une série de fiction en français qu'on lit le soir. Voici la bible de l'univers, puis les règles d'écriture, puis la demande pour ce soir.",
+    '', '---', '', BIBLE, '', '---', '', REGLES, '', '---', '',
+    '## 1. État de continuité actuel', '', continuite.trim(), '',
+    '## 2. Résumés des derniers épisodes (du plus ancien au plus récent)', '', resumes, '',
+    '## 3. Options choisies pour ce soir', '', ...lignes, '',
+    '## 4. Consigne', '',
+    `Écris l'épisode suivant. C'est l'épisode ${numero}.`,
+    `Commence directement par la ligne \`# Épisode ${numero} — « Titre »\`, puis l'histoire en Markdown, sans aucun commentaire avant ou après.`
+  ].join('\n');
+}
+const SUITE = "Ta réponse précédente a été coupée par la limite de longueur. Continue l'épisode exactement là où il s'arrête (au milieu de la phrase si nécessaire), sans rien répéter, sans titre et sans commentaire.";
+const CONSIGNE_CONT = `Tu es le gardien de la continuité d'une série de fiction en français, « Les Soirs de Mayfair » (Delio Kwedi Bilog, sa maison de parfum DEXY, ses dîners privés, son cercle d'amis filmé pour une télé-réalité).
+On te donne l'état de continuité tel qu'il était avant un épisode, puis le texte complet de cet épisode.
+Tu réponds en JSON avec deux champs :
+- "resume" : le résumé de l'épisode, 5 lignes maximum, en français, factuel (ce qui s'est passé, ce qui a changé).
+- "continuite" : l'état de continuité MIS À JOUR, en Markdown, qui remplace entièrement l'ancien.
+
+Pour la continuité :
+- Garde tout ce qui reste vrai de l'ancien état, mets à jour ce que l'épisode a changé, retire ce qui est clos depuis longtemps et n'a plus d'utilité.
+- Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en est DEXY (parfums en cours, lancements, décisions) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités fictifs devenus récurrents.
+- Commence par « # État de continuité », puis des sections courtes en listes à puces. Reste concis : c'est un aide-mémoire pour l'auteur, pas un récit.
+- N'invente rien qui ne soit pas dans l'ancien état ou dans l'épisode.`;
+function promptContinuite(avant, texte) {
+  return [CONSIGNE_CONT, '', '<continuite_avant_episode>', avant.trim(), '</continuite_avant_episode>', '', '<episode>', texte.trim(), '</episode>', '',
+    "Produis le résumé de cet épisode et l'état de continuité mis à jour.",
+    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
+}
+
+/* ---------- Mise en page du récit (repris de src/lib/segments.ts) ---------- */
+const RE_CHAT = /^\s*(?:[-*]\s+)?\*\*\s*THE USUAL SUSPECTS\s*\*\*\s*[—–-]\s*\*{0,2}([^:*]{1,40}?)\*{0,2}\s*:\s*(.+)$/i;
+const RE_CHAT_ENTETE = /^\s*\*\*\s*THE USUAL SUSPECTS\s*\*\*\s*(?:\(.*\))?\s*:?\s*$/i;
+const RE_CHAT_GRAS = /^\s*(?:[-*]\s+)?\*\*([^*:\n]{1,30}?)\s*(?::\s*\*\*|\*\*\s*:)\s*(.+)$/;
+const RE_CHAT_SIMPLE = /^\s*(?:[-*]\s+)?(\p{Lu}[\p{L}'’-]{1,20})\s*:\s*(.+)$/u;
+const RE_CONF = /^\s*(>\s*)?\*\*\s*CONFESSIONNAL\s*(?:[—–:-]\s*)?([^*]*?)\s*\*\*\s*(.*)$/i;
+const RE_REPLIQUE = /^(\s*>\s*)?\*\*[^*\n]{1,40}?(?:\s*:\s*\*\*|\*\*\s*:)/;
+
+function retirerBaliseIncomplete(t) {
+  const d = t.lastIndexOf('[[');
+  if (d !== -1 && t.indexOf(']]', d) === -1) return t.slice(0, d);
+  return t.endsWith('[') ? t.slice(0, -1) : t;
+}
+const estItalique = l => { l = l.trim(); return (/^\*[^*].*\*$/.test(l) || /^_[^_].*_$/.test(l)) && l.length > 2; };
+
+function decouper(brut) {
+  const L = retirerBaliseIncomplete(brut).replace(/\r\n/g, '\n').split('\n');
+  const segs = []; let buf = [], iDecor = 0, titreVu = false;
+  const vider = () => { const t = buf.join('\n'); if (t.trim()) segs.push({ type: 'md', texte: t }); buf = []; };
+  const ajouter = l => {
+    const prec = buf[buf.length - 1], r = l.match(RE_REPLIQUE);
+    if (r && prec !== undefined && prec.trim() !== '' && prec.trim() !== '>') buf.push(r[1] ? '>' : '');
+    buf.push(l);
+  };
+  for (let i = 0; i < L.length; i++) {
+    const l = L[i];
+    if (!titreVu && /^#\s+/.test(l)) {
+      titreVu = true; vider();
+      const { numero, titre } = analyserLigneTitre(l);
+      let j = i + 1; while (j < L.length && !L[j].trim()) j++;
+      let ambiance;
+      if (j < L.length && estItalique(L[j]) && j + 1 < L.length) { ambiance = L[j].trim().slice(1, -1).trim(); i = j; }
+      segs.push({ type: 'titre', numero, titre, ambiance });
+      continue;
+    }
+    if (l.includes('[[')) {
+      const morceaux = []; let dernier = 0;
+      for (const m of l.matchAll(RE_DECOR)) { morceaux.push(l.slice(dernier, m.index)); morceaux.push({ legende: m[2].trim() }); dernier = m.index + m[0].length; }
+      if (morceaux.length) {
+        morceaux.push(l.slice(dernier));
+        for (const mo of morceaux) {
+          if (typeof mo === 'string') { if (mo.trim()) ajouter(mo.trim()); }
+          else { vider(); if (iDecor < MAX_DECORS) segs.push({ type: 'decor', legende: mo.legende }); iDecor++; }
+        }
+        continue;
+      }
+    }
+    const conf = l.match(RE_CONF);
+    if (conf) {
+      vider();
+      const enCit = Boolean(conf[1]);
+      const contenu = conf[3]?.trim() ? [conf[3].trim()] : [];
+      let j = i + 1;
+      while (j < L.length) {
+        const s = L[j];
+        if (/^\s*>/.test(s)) contenu.push(s.replace(/^\s*>\s?/, ''));
+        else if (!enCit && s.trim() && !RE_CONF.test(s)) contenu.push(s);
+        else break;
+        j++;
+      }
+      segs.push({ type: 'conf', nom: conf[2].trim() || '…', texte: contenu.join('\n').trim() });
+      i = j - 1; continue;
+    }
+    const chat = l.match(RE_CHAT), entete = !chat && RE_CHAT_ENTETE.test(l);
+    if (chat || entete) {
+      vider();
+      const msgs = chat ? [{ nom: chat[1].trim(), texte: chat[2].trim() }] : [];
+      let j = i + 1;
+      while (j < L.length) {
+        let k = j; while (k < L.length && !L[k].trim()) k++;
+        if (k >= L.length || k - j > 1) break;
+        const m = L[k].match(RE_CHAT) ?? (entete ? (L[k].match(RE_CHAT_GRAS) ?? L[k].match(RE_CHAT_SIMPLE)) : null);
+        if (!m) break;
+        msgs.push({ nom: m[1].trim(), texte: m[2].trim() }); j = k + 1;
+      }
+      segs.push({ type: 'chat', messages: msgs });
+      i = j - 1; continue;
+    }
+    ajouter(l);
+  }
+  vider();
+  return segs;
+}
+
+/* ---------- Petit Markdown sûr (le texte est échappé d'abord) ---------- */
+function inline(s) {
+  let h = esc(s);
+  h = h.replace(/\*\*(?=\S)(.+?)\*\*/g, '<strong>$1</strong>');
+  h = h.replace(/(^|[^*\p{L}\p{N}])\*(?=\S)(.+?)\*(?![*\p{L}])/gu, '$1<em>$2</em>');
+  h = h.replace(/(^|[^\p{L}\p{N}_])_(?=\S)(.+?)_(?![\p{L}\p{N}_])/gu, '$1<em>$2</em>');
+  return h.replace(/\*{1,2}$/, '');
+}
+function titreBloc(n, t) {
+  if (n === 3) {
+    const m = t.match(/^(Sc[èe]ne\s+\d+)\s*[—–:-]\s*(.+)$/i);
+    if (m) return `<h3 class="scene"><span class="sn">✦ ${esc(m[1])} ✦</span><span class="sl">${inline(m[2])}</span></h3>`;
+    return `<h3 class="scene"><span class="sl">${inline(t)}</span></h3>`;
+  }
+  return n <= 2 ? `<h2>${inline(t)}</h2>` : `<h4>${inline(t)}</h4>`;
+}
+function paragraphe(t) {
+  const m = t.match(/^\*\*([^*]{1,40}?)\s*(?::\s*\*\*|\*\*\s*:)\s*(.*)$/);
+  if (m) return `<p class="dia"><span class="loc">${inline(m[1])}</span>${inline(m[2])}</p>`;
+  return `<p>${inline(t)}</p>`;
+}
+const cellules = l => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+function md(texte) {
+  const L = texte.replace(/\r\n/g, '\n').split('\n');
+  let out = '', para = [];
+  const flush = () => { if (para.length) { out += paragraphe(para.join(' ')); para = []; } };
+  for (let i = 0; i < L.length; i++) {
+    const t = L[i].trim(); let m;
+    if (!t) { flush(); continue; }
+    if ((m = t.match(/^(#{1,6})\s+(.*)$/))) { flush(); out += titreBloc(m[1].length, m[2]); continue; }
+    if (/^([-*_])(\s*\1){2,}$/.test(t)) { flush(); out += '<div class="orn" aria-hidden="true">✦</div>'; continue; }
+    if (t.startsWith('>')) {
+      flush(); const q = [];
+      while (i < L.length && L[i].trim().startsWith('>')) { q.push(L[i].trim().replace(/^>\s?/, '')); i++; }
+      i--; out += `<blockquote>${md(q.join('\n'))}</blockquote>`; continue;
+    }
+    if (/^[-*+]\s+/.test(t) || /^\d+[.)]\s+/.test(t)) {
+      flush(); const ol = /^\d/.test(t), re = ol ? /^\d+[.)]\s+/ : /^[-*+]\s+/, items = [];
+      while (i < L.length && re.test(L[i].trim())) { items.push(L[i].trim().replace(re, '')); i++; }
+      i--; out += `<${ol ? 'ol' : 'ul'}>${items.map(x => `<li>${inline(x)}</li>`).join('')}</${ol ? 'ol' : 'ul'}>`; continue;
+    }
+    if (t.startsWith('|') && i + 1 < L.length && /^\|?\s*:?-{2,}/.test(L[i + 1].trim())) {
+      flush(); const tete = cellules(t); i += 2; const lignes = [];
+      while (i < L.length && L[i].trim().startsWith('|')) { lignes.push(cellules(L[i])); i++; }
+      i--;
+      out += `<div class="scroll"><table><thead><tr>${tete.map(c => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${lignes.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      continue;
+    }
+    if (RE_REPLIQUE.test(t)) flush();
+    para.push(t);
+  }
+  flush();
+  return out;
+}
+const typographier = t => t.replace(/«[ \t]+/g, '«\u00a0').replace(/[ \t]+»/g, '\u00a0»').replace(/[ \t]+([;!?])/g, '\u202f$1').replace(/(\S)[ \t]+:(?=\s|\*|$)/gm, '$1\u00a0:');
+const COULEURS = ['#c9a45c', '#d07a8b', '#6fb0a4', '#9aa3e6', '#d49a64', '#b98ad8', '#8fb86a'];
+function couleur(nom) { let h = 0; for (const c of nom.toLowerCase()) h = (h * 31 + c.charCodeAt(0)) >>> 0; return COULEURS[h % COULEURS.length]; }
+
+function recitHTML(texte, enCours) {
+  const h = decouper(typographier(texte)).map(s => {
+    if (s.type === 'titre') return `<header class="tete">${s.numero != null ? `<p class="k sc">Épisode ${s.numero}</p>` : ''}<h1>${s.titre ? `«\u00a0${inline(s.titre)}\u00a0»` : ''}</h1><div class="orn" aria-hidden="true">✦</div>${s.ambiance ? `<p class="amb">${inline(s.ambiance)}</p>` : ''}</header>`;
+    if (s.type === 'md') return md(s.texte);
+    if (s.type === 'decor') return `<figure class="decor"><figcaption>${esc(s.legende)}</figcaption></figure>`;
+    if (s.type === 'conf') return `<aside class="conf"><div class="conf-t"><span class="pt"></span>Confessionnal —<b>${esc(s.nom)}</b></div>${md(s.texte || ' ')}</aside>`;
+    return `<div class="chat" role="group" aria-label="Messages du groupe The Usual Suspects"><div class="chat-t">◉ The Usual Suspects</div>${s.messages.map(m => {
+      const moi = /^delio$/i.test(m.nom.trim());
+      return `<div class="bulle${moi ? ' moi' : ''}">${moi ? '' : `<span class="bn" style="color:${couleur(m.nom)}">${esc(m.nom)}</span>`}<span>${inline(m.texte)}</span></div>`;
+    }).join('')}</div>`;
+  }).join('');
+  if (!enCours) return h;
+  const c = '<span class="curseur" aria-hidden="true"></span>';
+  const m = h.match(/<\/(?:p|li|h1|h3|span)>((?:<\/[a-z0-9]+>)*)$/);
+  return m && /<\/(?:p|li|h1|h3)>/.test(m[0]) ? h.slice(0, m.index) + c + h.slice(m.index) : h + `<p>${c}</p>`;
+}
+
+/* ================================================================
+   État de l'application
+   ================================================================ */
+const S = {
+  episodes: [],          // triés par numéro
+  continuite: null,      // texte enregistré, ou null = état initial (B12)
+  stockage: 'chargement',// chargement | ok | lent | absent | erreur
+  refs: null,            // { serie, eps } dans l'espace privé
+  sample: undefined,     // undefined = en attente, null = indisponible
+  refus: false,          // la personne a refusé l'accès à Claude
+  gen: null,             // épisode en cours d'écriture
+  occupe: false,         // écriture + enregistrement + continuité
+  contEnCours: null,     // id de l'épisode dont la continuité est en calcul
+  vue: 'ce-soir', numeroLu: null, rendu: null,
+  opt: Object.assign({ type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', idee: '', qualiteMax: false }, pref.get('options', {}))
+};
+const continuiteActuelle = () => S.continuite || CONT_INITIALE;
+const dernier = () => S.episodes[S.episodes.length - 1] || null;
+const prochainNumero = () => S.episodes.reduce((m, e) => Math.max(m, e.numero || 0), 0) + 1;
+const trier = l => [...l].sort((a, b) => a.numero - b.numero || String(a.dateCreation).localeCompare(String(b.dateCreation)));
+const dateFr = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }); };
+const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+
+function toast(m) { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.k); toast.k = setTimeout(() => { t.hidden = true; }, 6500); }
+function confirmer(titre, message, ok) {
+  const d = $('#dlg'); $('#dlg-t').textContent = titre; $('#dlg-m').textContent = message; $('#dlg-ok').textContent = ok;
+  d.returnValue = ''; d.showModal();
+  return new Promise(r => d.addEventListener('close', () => r(d.returnValue === 'oui'), { once: true }));
+}
+
+function messageErreur(e) {
+  switch (e?.code) {
+    case 'cancelled': return 'Écriture arrêtée.';
+    case 'not_granted': return "Cette page n'a pas l'autorisation d'utiliser Claude. Rechargez la page pour qu'elle vous la redemande.";
+    case 'sampling_disabled': case 'capability_disabled': case 'capability_removed': case 'not_declared': return "Claude n'est pas disponible depuis cette page pour votre compte.";
+    case 'rate_limited': return e.reason === 'usage_limit' ? "Vous avez atteint la limite d'utilisation de votre forfait Claude. Réessayez plus tard." : 'Trop de demandes à la fois : patientez un peu puis réessayez.';
+    case 'session_expired': return 'Votre session Claude a expiré : reconnectez-vous, puis réessayez.';
+    case 'refused': return "Claude a refusé d'écrire cette demande telle quelle. Changez l'idée ou les options, puis réessayez.";
+    case 'empty_completion': return "Claude n'a rien écrit. Réessayez, éventuellement avec une longueur plus courte.";
+    case 'prompt_too_large': return "La demande est trop longue : raccourcissez l'état de continuité dans la page Continuité.";
+    case 'invalid_json': case 'format': return "La réponse de mise à jour n'était pas lisible.";
+    case 'quota_exceeded': return "L'espace de rangement est plein : supprimez quelques anciens épisodes.";
+    default: return 'La connexion à Claude a été interrompue. Réessayez.';
+  }
+}
+
+/* ---------- Écritures dans l'espace privé ---------- */
+async function ecrireEpisode(ep) {
+  S.episodes = trier([...S.episodes.filter(e => e.id !== ep.id), ep]);
+  if (S.refs) await S.refs.eps.doc(ep.id).set(JSON.parse(JSON.stringify(ep)));
+}
+async function supprimerEpisodeDoc(id) {
+  S.episodes = S.episodes.filter(e => e.id !== id);
+  if (S.refs) await S.refs.eps.doc(id).delete();
+}
+async function ecrireContinuite(texte) {
+  S.continuite = texte;
+  if (S.refs) await S.refs.serie.set({ continuite: texte, maj: new Date().toISOString() });
+}
+async function tenter(f, quoi) {
+  try { await f(); return true; }
+  catch (e) { toast(`${quoi} : ${e?.code === 'quota_exceeded' ? messageErreur(e) : "l'enregistrement a échoué. Réessayez dans un moment."}`); return false; }
+}
+
+/* ================================================================
+   Génération d'un épisode
+   ================================================================ */
+function optionsPropres(o) {
+  const r = { longueur: LONGUEURS[o.longueur] ? o.longueur : 'normale' };
+  if (o.type) r.type = o.type;
+  if (o.personnages?.length) r.personnages = [...o.personnages];
+  const lieu = (o.lieuLibre || '').trim() || o.lieu; if (lieu) r.lieu = lieu;
+  if (o.humeur) r.humeur = o.humeur;
+  if ((o.idee || '').trim()) r.idee = o.idee.trim();
+  if (o.qualiteMax) r.qualiteMax = true;
+  return r;
+}
+
+async function generer({ regen = false, options }) {
+  if (S.occupe || !S.sample) return;
+  const eps = S.episodes, ancien = regen ? dernier() : null;
+  if (regen && !ancien) return;
+  const numero = regen ? ancien.numero : prochainNumero();
+  const continuiteAvant = regen ? ancien.continuiteAvant || CONT_INITIALE : continuiteActuelle();
+  const precedents = regen ? eps.slice(0, -1) : eps;
+  options = regen ? (ancien.options || {}) : optionsPropres(options);
+  const prompt = promptEpisode({ numero, continuite: continuiteAvant, precedents, options });
+  const ctl = new AbortController();
+  const tier = options.qualiteMax ? 'complex' : 'default';
+  S.occupe = true;
+  S.gen = { actif: true, etat: 'reflexion', numero, texte: '', regen, ancien, options, continuiteAvant, ctl, erreur: null };
+  if (location.hash !== '#episode-' + numero) location.hash = 'episode-' + numero; else route();
+  majTout();
+
+  let texte = '', base = '', tronque = false, entree = prompt;
+  try {
+    for (let tour = 0; tour < 4; tour++) {
+      base = texte;
+      const r = await S.sample(entree, {
+        signal: ctl.signal, modelTier: tier, cache: false,
+        onText: ({ text }) => { if (S.gen) { S.gen.etat = 'ecriture'; S.gen.texte = base + text; planifier(); } }
+      });
+      texte = base + r.text;
+      tronque = Boolean(r.truncated);
+      if (!tronque) break;
+      entree = [{ role: 'user', content: prompt }, { role: 'assistant', content: texte }, { role: 'user', content: SUITE }];
+    }
+  } catch (e) {
+    if (e?.code === 'not_granted') S.refus = true;
+    S.gen.actif = false;
+    S.gen.etat = e?.code === 'cancelled' ? 'arrete' : 'erreur';
+    S.gen.code = e?.code;
+    S.gen.erreur = messageErreur(e);
+    S.gen.texte = e?.code === 'refused' ? '' : base + (e?.text || '');
+    S.occupe = false;
+    majTout();
+    return;
+  }
+  await enregistrer(texte, tronque);
+}
+
+async function enregistrer(texte, tronque) {
+  const g = S.gen;
+  g.actif = false; g.etat = 'enregistrement'; g.texte = texte; S.occupe = true; majTout();
+  const ep = {
+    id: nouvelId(), numero: g.numero, titre: extraireTitre(texte), texte,
+    dateCreation: new Date().toISOString(), options: optionsPropres(g.options), modele: g.options.qualiteMax ? 'Claude (qualité max)' : 'Claude',
+    resume: null, personnages: detecterPersonnages(texte), continuiteAvant: g.continuiteAvant,
+    statutContinuite: 'en_attente', tronque: Boolean(tronque)
+  };
+  const ok = await tenter(() => ecrireEpisode(ep), "L'épisode n'a pas pu être rangé");
+  if (ok && g.regen && g.ancien) {
+    await tenter(() => supprimerEpisodeDoc(g.ancien.id), "L'ancienne version n'a pas pu être retirée");
+    await tenter(() => ecrireContinuite(g.continuiteAvant), 'La continuité');
+  }
+  S.gen = null; S.rendu = null;
+  majTout();
+  await majContinuite(ep.id);
+  S.occupe = false;
+  majTout();
+}
+
+/* Second appel : résumé + nouvel état de continuité (JSON). */
+async function majContinuite(id) {
+  const ep = S.episodes.find(e => e.id === id);
+  if (!ep || !S.sample) return;
+  S.contEnCours = id; majTout();
+  try {
+    const r = await S.sample.json(promptContinuite(ep.continuiteAvant || CONT_INITIALE, ep.texte), { modelTier: 'default' });
+    const resume = typeof r?.resume === 'string' ? r.resume.trim() : '';
+    const cont = typeof r?.continuite === 'string' ? r.continuite.trim() : '';
+    if (!resume || !cont) throw { code: 'format' };
+    const cur = S.episodes.find(e => e.id === id) || ep;
+    await tenter(() => ecrireEpisode({ ...cur, resume, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
+    if (dernier()?.id === id) await tenter(() => ecrireContinuite(cont + '\n'), 'La continuité');
+  } catch (e) {
+    if (e?.code === 'not_granted') S.refus = true;
+    const cur = S.episodes.find(x => x.id === id) || ep;
+    await tenter(() => ecrireEpisode({ ...cur, statutContinuite: 'erreur', erreurContinuite: messageErreur(e) }), "L'état de l'épisode");
+  } finally {
+    S.contEnCours = null; majTout();
+  }
+}
+
+/* ================================================================
+   Affichage
+   ================================================================ */
+let raf = 0;
+function planifier() { if (!raf) raf = requestAnimationFrame(() => { raf = 0; if (S.vue === 'lecteur') majLecteur(); }); }
+
+function majCeSoir() {
+  const n = prochainNumero();
+  $('#cs-num').textContent = S.episodes.length ? `Épisode ${n} vous attend` : 'Le premier épisode vous attend';
+  let msg = '', ok = true;
+  if (S.sample === undefined) { ok = false; msg = 'Connexion à Claude…'; }
+  else if (S.sample === null) { ok = false; msg = "Ouvrez cette page dans Claude (claude.ai ou l'application) pour écrire des épisodes."; }
+  else if (S.refus) { ok = false; msg = "Vous n'avez pas autorisé cette page à utiliser Claude. Rechargez la page pour qu'elle vous le redemande."; }
+  else if (S.occupe) { ok = false; msg = S.gen ? `Un épisode est en cours d'écriture. <a href="#episode-${S.gen.numero}">Le suivre</a>` : 'Mise à jour de la continuité…'; }
+  else if (S.stockage === 'chargement') { ok = false; msg = 'Ouverture de votre bibliothèque…'; }
+  else if (S.stockage === 'absent' || S.stockage === 'erreur') msg = 'Rangement indisponible : les épisodes de cette visite ne seront pas gardés.';
+  else if (S.stockage === 'lent') msg = "Votre bibliothèque répond lentement : l'enregistrement peut prendre un moment.";
+  else msg = S.sample ? 'La première fois, Claude vous demandera de l\u2019autoriser à écrire depuis cette page.' : '';
+  if (ok && S.stockage === 'ok' && S.episodes.length) msg = '';
+  $('#btn-go').disabled = !ok;
+  $('#cs-msg').innerHTML = msg;
+
+  const d = dernier();
+  const reprendre = $('#cs-reprendre');
+  if (!d) {
+    reprendre.innerHTML = `<div class="carte"><span class="k sc">Avant de commencer</span><h3>L'histoire démarre mi-décembre, à Londres</h3><p>DEXY prépare « Midnight Wax », Julian hésite à venir pour les fêtes et Charlotte organise le réveillon. Tout est dans l'onglet Univers.</p></div>`;
+    return;
+  }
+  const sec = S.episodes.length > 1 ? S.episodes[S.episodes.length - 2] : null;
+  const carte = e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateFr(e.dateCreation))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || 'Résumé en préparation.')}</p></a>`;
+  reprendre.innerHTML = carte(d) + (sec ? carte(sec) : `<a class="carte" href="#bibliotheque"><span class="k sc">Bibliothèque</span><h3>${S.episodes.length} épisode${S.episodes.length > 1 ? 's' : ''}</h3><p>Retrouvez tous les épisodes, avec recherche et filtres.</p></a>`);
+}
+
+function statutGen(g) {
+  if (g.etat === 'reflexion') return `<span class="t"><b>Claude imagine l'épisode ${g.numero}…</b></span><button class="btn" data-act="stop">Arrêter</button>`;
+  if (g.etat === 'ecriture') return `<span class="t"><b>L'épisode s'écrit…</b> ${minutes(g.texte)} min de lecture pour l'instant</span><button class="btn" data-act="stop">Arrêter</button>`;
+  if (g.etat === 'enregistrement') return `<span class="t"><b>Rangement dans la bibliothèque…</b></span>`;
+  const garder = g.texte.length > 400 ? '<button class="btn" data-act="garder">Garder ce début</button>' : '';
+  return `<span class="t"><b>${esc(g.erreur)}</b></span>${S.refus ? '' : '<button class="btn plein" data-act="reessayer">Réessayer</button>'}${garder}<button class="btn" data-act="abandon">Retour</button>`;
+}
+
+function majLecteur() {
+  const n = S.numeroLu, g = S.gen;
+  const recit = $('#recit'), statut = $('#lec-statut'), info = $('#lec-info'), fin = $('#lec-fin');
+  if (g && g.numero === n) {
+    S.rendu = null;
+    recit.innerHTML = g.texte ? recitHTML(g.texte, g.actif)
+      : g.actif ? `<div class="attente"><p class="serif">Épisode ${g.numero}</p><p>Claude relit la bible et la continuité, puis commence à écrire.<br>Cela prend souvent une minute.</p><div class="points" aria-hidden="true"><span></span><span></span><span></span></div></div>` : '';
+    statut.hidden = false; statut.innerHTML = statutGen(g);
+    info.textContent = g.texte ? `${minutes(g.texte)} min de lecture` : '';
+    fin.innerHTML = '';
+    return;
+  }
+  statut.hidden = true; statut.innerHTML = '';
+  const ep = S.episodes.find(e => e.numero === n);
+  if (!ep) {
+    S.rendu = null; info.textContent = '';
+    recit.innerHTML = S.stockage === 'chargement' ? '<div class="attente"><p>Ouverture de la bibliothèque…</p></div>'
+      : `<div class="attente"><p class="serif">Cet épisode n'existe pas (encore).</p><p><a href="#ce-soir">Retour à Ce soir</a></p></div>`;
+    fin.innerHTML = '';
+    return;
+  }
+  const cle = ep.id + ':' + ep.texte.length;
+  if (S.rendu !== cle) { recit.innerHTML = recitHTML(ep.texte, false); S.rendu = cle; }
+  info.textContent = `${dateFr(ep.dateCreation)} · ${minutes(ep.texte)} min de lecture`;
+  const estDernier = dernier()?.id === ep.id;
+  const prec = [...S.episodes].reverse().find(e => e.numero < ep.numero);
+  const suiv = S.episodes.find(e => e.numero > ep.numero);
+  let cont = '';
+  if (S.contEnCours === ep.id) cont = '<p class="note">Mise à jour du résumé et de la continuité…</p>';
+  else if (ep.statutContinuite === 'erreur') cont = `<p class="note err">La continuité n'a pas pu être mise à jour${ep.erreurContinuite ? ' : ' + esc(ep.erreurContinuite) : '.'}</p>${estDernier ? `<div class="act"><button class="btn plein" data-act="maj-cont" ${S.occupe || !S.sample ? 'disabled' : ''}>Mettre à jour maintenant</button></div>` : ''}`;
+  else if (ep.statutContinuite === 'en_attente' && estDernier && !S.occupe) cont = `<div class="act"><button class="btn" data-act="maj-cont" ${!S.sample ? 'disabled' : ''}>Mettre à jour la continuité</button></div>`;
+  const resume = ep.resume ? `<details><summary>Résumé de l'épisode</summary><p>${esc(ep.resume)}</p></details>` : '';
+  const tronq = ep.tronque ? '<p class="note">Cet épisode a été coupé avant la fin.</p>' : '';
+  fin.innerHTML = `<div class="fin">${tronq}${cont}${resume}
+<div class="nav">${prec ? `<a class="btn" href="#episode-${prec.numero}">← Épisode ${prec.numero}</a>` : '<span></span>'}${suiv ? `<a class="btn plein" href="#episode-${suiv.numero}">Épisode ${suiv.numero} →</a>` : `<button class="btn plein" data-act="suivant" ${S.occupe || !S.sample || S.refus ? 'disabled' : ''}>Écrire l'épisode suivant</button>`}</div>
+<div class="act">${estDernier ? `<button class="btn" data-act="regen" ${S.occupe || !S.sample || S.refus ? 'disabled' : ''}>Régénérer</button>` : ''}<button class="btn danger" data-act="suppr" data-id="${esc(ep.id)}" ${S.occupe ? 'disabled' : ''}>Supprimer</button></div></div>`;
+}
+
+function majBibliotheque() {
+  const q = $('#bib-q').value.trim().toLowerCase(), p = $('#bib-perso').value, t = $('#bib-type').value;
+  const nb = S.episodes.length;
+  $('#bib-intro').textContent = nb ? `${nb} épisode${nb > 1 ? 's' : ''}, du plus récent au plus ancien.` : 'Tous vos épisodes, du plus récent au plus ancien.';
+  const liste = [...S.episodes].reverse().filter(e =>
+    (!p || (e.personnages || []).includes(p) || (e.options?.personnages || []).includes(p)) &&
+    (!t || e.options?.type === t) &&
+    (!q || `${e.titre} ${e.resume || ''} ${e.texte}`.toLowerCase().includes(q)));
+  $('#bib-liste').innerHTML = liste.length ? liste.map(e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateFr(e.dateCreation))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || (e.statutContinuite === 'erreur' ? 'Résumé indisponible.' : 'Résumé en préparation.'))}</p><div class="meta">${e.options?.type ? `<span class="badge">${esc(e.options.type)}</span>` : ''}${(e.personnages || []).length ? `<span>${esc(e.personnages.join(', '))}</span>` : ''}<span>${minutes(e.texte)} min</span></div></a>`).join('')
+    : `<p class="vide">${nb ? 'Aucun épisode ne correspond.' : S.stockage === 'chargement' ? 'Ouverture de la bibliothèque…' : 'Pas encore d\u2019épisode. <a href="#ce-soir">Écrire le premier</a>'}</p>`;
+}
+
+let contSale = false;
+function majContinuitePage() {
+  const ta = $('#cont-txt'), txt = continuiteActuelle();
+  if (!contSale && document.activeElement !== ta) ta.value = txt;
+  else if (contSale && ta.value === txt) contSale = false;
+  $('#cont-save').disabled = !contSale; $('#cont-annuler').disabled = !contSale;
+  $('#cont-note').textContent = S.stockage === 'absent' || S.stockage === 'erreur' ? 'Rangement indisponible : les modifications ne seront pas gardées après cette visite.'
+    : contSale ? 'Modifications non enregistrées.' : S.continuite ? '' : "État de départ de la série (section B12 de la bible).";
+}
+
+function majTout() {
+  majCeSoir();
+  if (S.vue === 'lecteur') majLecteur();
+  if (S.vue === 'bibliotheque') majBibliotheque();
+  if (S.vue === 'continuite') majContinuitePage();
+}
+
+function route() {
+  const h = location.hash.slice(1);
+  const m = h.match(/^episode-(\d+)$/);
+  const v = m ? 'lecteur' : ['bibliotheque', 'univers', 'continuite'].includes(h) ? h : 'ce-soir';
+  const change = v !== S.vue || (m && +m[1] !== S.numeroLu);
+  S.vue = v; S.numeroLu = m ? +m[1] : null;
+  for (const s of document.querySelectorAll('main > section')) s.hidden = s.id !== 'v-' + v;
+  for (const a of document.querySelectorAll('.menu a')) a.toggleAttribute('aria-current', a.dataset.vue === v || (v === 'lecteur' && a.dataset.vue === 'bibliotheque'));
+  for (const a of document.querySelectorAll('.menu a[aria-current]')) a.setAttribute('aria-current', 'page');
+  if (change) { S.rendu = null; window.scrollTo(0, 0); }
+  majTout();
+}
+
+/* ---------- Construction des parties fixes ---------- */
+function construireOptions() {
+  const chips = (grp, vals, lab = x => x) => `<div class="chips">${vals.map(v => `<button type="button" class="chip" data-grp="${grp}" data-val="${esc(v)}" aria-pressed="false">${esc(lab(v))}</button>`).join('')}</div>`;
+  $('#opts-corps').innerHTML = `
+<div class="grp"><span>Type de soirée</span>${chips('type', TYPES)}</div>
+<div class="grp"><span>Personnages à mettre en avant</span>${chips('personnages', PERSOS_OPT)}</div>
+<div class="grp"><span>Lieu</span>${chips('lieu', LIEUX)}<div style="margin-top:8px"><input type="text" id="opt-lieu" placeholder="Autre lieu…" aria-label="Autre lieu"></div></div>
+<div class="grp"><span>Humeur</span>${chips('humeur', HUMEURS)}</div>
+<div class="grp"><span>Longueur</span>${chips('longueur', Object.keys(LONGUEURS), k => `${LONGUEURS[k].label} · ~${Math.round(LONGUEURS[k].mots / MOTS_MIN)} min`)}</div>
+<div class="grp"><span>Mon idée</span><textarea id="opt-idee" placeholder="Ex. Delio organise un dîner où Isabelle n'était pas invitée"></textarea></div>
+<div class="ligne"><label class="qmax"><input type="checkbox" id="opt-qmax"> Qualité max (le modèle le plus avancé, plus lent)</label><button type="button" class="lien" data-act="opt-reset">Effacer les options</button></div>`;
+  $('#opt-lieu').value = S.opt.lieuLibre || '';
+  $('#opt-idee').value = S.opt.idee || '';
+  $('#opt-qmax').checked = Boolean(S.opt.qualiteMax);
+  majChips();
+}
+function majChips() {
+  for (const b of document.querySelectorAll('.chip')) {
+    const g = b.dataset.grp, v = b.dataset.val;
+    b.setAttribute('aria-pressed', String(g === 'personnages' ? S.opt.personnages.includes(v) : S.opt[g] === v));
+  }
+}
+const sauverOptions = () => pref.set('options', S.opt);
+
+function construireUnivers() {
+  $('#uni-som').innerHTML = SECTIONS.map((s, i) => `<button data-act="section" data-i="${i}">${esc(s.titre.split(/[—(:]/)[0].trim() || s.code)}</button>`).join('');
+  $('#uni-livret').innerHTML = SECTIONS.map((s, i) => `<section id="sec-${i}"><h2><small>${esc(s.code)}</small>${inline(s.titre)}</h2>${s.code === 'B4' ? '<div class="mini"><svg viewBox="0 0 240 370" role="img" aria-label="Le flacon DEXY"><use href="#flacon"/></svg></div>' : ''}${md(s.contenu)}</section>`).join('');
+}
+
+function construireFiltres() {
+  $('#bib-perso').innerHTML = '<option value="">Tous les personnages</option>' + PERSOS_RECONNUS.map(p => `<option>${esc(p)}</option>`).join('');
+  $('#bib-type').innerHTML = '<option value="">Tous les types de soirée</option>' + TYPES.map(t => `<option>${esc(t)}</option>`).join('');
+}
+
+/* ---------- Réglages de lecture ---------- */
+let taille = pref.get('taille', 2), ambiance = pref.get('ambiance', 'nuit');
+function appliquerLecture() {
+  document.documentElement.dataset.taille = String(taille);
+  if (ambiance === 'sepia') document.documentElement.dataset.ambiance = 'sepia'; else delete document.documentElement.dataset.ambiance;
+  for (const b of document.querySelectorAll('[data-act=amb]')) b.setAttribute('aria-pressed', String(b.dataset.val === ambiance));
+}
+
+/* ---------- Événements ---------- */
+document.addEventListener('click', async ev => {
+  const pan = $('#aa-pan');
+  if (!pan.hidden && !ev.target.closest('#aa-pan') && !ev.target.closest('#btn-aa')) { pan.hidden = true; $('#btn-aa').setAttribute('aria-expanded', 'false'); }
+  const chip = ev.target.closest('.chip');
+  if (chip) {
+    const g = chip.dataset.grp, v = chip.dataset.val;
+    if (g === 'personnages') S.opt.personnages = S.opt.personnages.includes(v) ? S.opt.personnages.filter(x => x !== v) : [...S.opt.personnages, v];
+    else if (g === 'longueur') S.opt.longueur = v;
+    else { S.opt[g] = S.opt[g] === v ? '' : v; if (g === 'lieu') { S.opt.lieuLibre = ''; $('#opt-lieu').value = ''; } }
+    majChips(); sauverOptions(); return;
+  }
+  const b = ev.target.closest('[data-act]');
+  if (!b || b.disabled) return;
+  const act = b.dataset.act;
+  if (act === 'aa') { pan.hidden = !pan.hidden; b.setAttribute('aria-expanded', String(!pan.hidden)); }
+  else if (act === 'taille-' || act === 'taille+') { taille = Math.min(4, Math.max(0, taille + (act === 'taille+' ? 1 : -1))); pref.set('taille', taille); appliquerLecture(); }
+  else if (act === 'amb') { ambiance = b.dataset.val; pref.set('ambiance', ambiance); appliquerLecture(); }
+  else if (act === 'generer' || act === 'suivant') generer({ options: { ...S.opt } });
+  else if (act === 'stop') S.gen?.ctl.abort();
+  else if (act === 'reessayer' && S.gen) { const { regen, options } = S.gen; S.gen = null; generer({ regen, options }); }
+  else if (act === 'garder' && S.gen) enregistrer(S.gen.texte, true);
+  else if (act === 'abandon') { S.gen = null; location.hash = 'ce-soir'; majTout(); }
+  else if (act === 'regen') {
+    if (await confirmer('Régénérer cet épisode ?', "Claude réécrit l'épisode à partir de la continuité d'avant, avec les mêmes options. La version actuelle sera remplacée.", 'Régénérer')) generer({ regen: true });
+  }
+  else if (act === 'suppr') {
+    const ep = S.episodes.find(e => e.id === b.dataset.id); if (!ep) return;
+    const estDernier = dernier()?.id === ep.id;
+    if (!await confirmer(`Supprimer l'épisode ${ep.numero} ?`, estDernier ? "La continuité reviendra à l'état d'avant cet épisode." : "La continuité ne change pas : seuls les épisodes les plus récents la modifient.", 'Supprimer')) return;
+    if (estDernier) await tenter(() => ecrireContinuite(ep.continuiteAvant || CONT_INITIALE), 'La continuité');
+    await tenter(() => supprimerEpisodeDoc(ep.id), 'La suppression');
+    const autre = dernier(); location.hash = autre ? 'episode-' + autre.numero : 'bibliotheque'; majTout();
+  }
+  else if (act === 'maj-cont') { const d = dernier(); if (d && !S.occupe) { S.occupe = true; await majContinuite(d.id); S.occupe = false; majTout(); } }
+  else if (act === 'opt-reset') {
+    S.opt = { type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', idee: '', qualiteMax: false };
+    $('#opt-lieu').value = ''; $('#opt-idee').value = ''; $('#opt-qmax').checked = false; majChips(); sauverOptions();
+  }
+  else if (act === 'section') $('#sec-' + b.dataset.i)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  else if (act === 'cont-save') {
+    const v = $('#cont-txt').value.trim(); if (!v) { toast("L'état de continuité ne peut pas être vide."); return; }
+    if (await tenter(() => ecrireContinuite(v + '\n'), 'La continuité')) { contSale = false; toast('Continuité enregistrée.'); }
+    majContinuitePage();
+  }
+  else if (act === 'cont-annuler') { contSale = false; $('#cont-txt').value = continuiteActuelle(); majContinuitePage(); }
+  else if (act === 'cont-reset') {
+    if (!await confirmer('Réinitialiser la continuité ?', "L'aide-mémoire revient à l'état de départ de la série (mi-décembre, Londres). Les épisodes restent dans la bibliothèque.", 'Réinitialiser')) return;
+    contSale = false;
+    if (await tenter(() => ecrireContinuite(CONT_INITIALE), 'La continuité')) toast('Continuité réinitialisée.');
+    $('#cont-txt').value = continuiteActuelle(); majContinuitePage();
+  }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#aa-pan').hidden) { $('#aa-pan').hidden = true; $('#btn-aa').setAttribute('aria-expanded', 'false'); $('#btn-aa').focus(); } });
+$('#opts-corps').addEventListener('input', e => {
+  if (e.target.id === 'opt-lieu') { S.opt.lieuLibre = e.target.value; if (e.target.value.trim()) { S.opt.lieu = ''; majChips(); } }
+  else if (e.target.id === 'opt-idee') S.opt.idee = e.target.value;
+  else if (e.target.id === 'opt-qmax') S.opt.qualiteMax = e.target.checked;
+  sauverOptions();
+});
+for (const id of ['bib-q', 'bib-perso', 'bib-type']) $('#' + id).addEventListener('input', majBibliotheque);
+$('#cont-txt').addEventListener('input', () => { contSale = $('#cont-txt').value !== continuiteActuelle(); $('#cont-save').disabled = !contSale; $('#cont-annuler').disabled = !contSale; $('#cont-note').textContent = contSale ? 'Modifications non enregistrées.' : ''; });
+window.addEventListener('hashchange', route);
+
+/* ---------- Démarrage ---------- */
+construireOptions(); construireUnivers(); construireFiltres(); appliquerLecture(); route();
+
+const use = n => (window.claude && typeof window.claude.use === 'function') ? Promise.resolve(window.claude.use(n)).catch(() => null) : Promise.resolve(null);
+use('sample').then(s => { S.sample = s || null; majTout(); });
+
+const minuteur = setTimeout(() => { if (S.stockage === 'chargement') { S.stockage = 'lent'; majTout(); } }, 10000);
+Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
+  let uid = null;
+  try { uid = db && user ? await user.id() : null; } catch { uid = null; }
+  if (!db || !uid) { clearTimeout(minuteur); S.stockage = 'absent'; majTout(); return; }
+  try {
+    const serie = db.doc(`data/users/${uid}/serie`);
+    S.refs = { serie, eps: serie.collection('episodes') };
+  } catch { clearTimeout(minuteur); S.stockage = 'absent'; majTout(); return; }
+  const echec = () => { clearTimeout(minuteur); S.stockage = 'erreur'; S.refs = null; majTout(); };
+  let epsOk = false, contOk = false;
+  const pret = () => { if (epsOk && contOk) { clearTimeout(minuteur); S.stockage = 'ok'; } };
+  S.refs.eps.orderBy('numero').onSnapshot(snap => {
+    S.episodes = trier(snap.docs.map(d => d.data()).filter(e => e && typeof e.texte === 'string' && typeof e.numero === 'number'));
+    if (!snap.metadata.fromCache) { epsOk = true; pret(); }
+    majTout();
+  }, echec);
+  S.refs.serie.onSnapshot(snap => {
+    const d = snap.exists ? snap.data() : null;
+    S.continuite = d && typeof d.continuite === 'string' && d.continuite.trim() ? d.continuite : null;
+    if (!snap.metadata.fromCache) { contOk = true; pret(); }
+    majTout();
+  }, echec);
+});
+}
+</script>
+</body>
+</html>

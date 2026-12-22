@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Les Soirs de Mayfair</title>
-<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, une maison de parfum et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque avec un aide-mémoire de continuité. Liseuse, feuilleton, histoire du soir générée.">
+<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, une maison de parfum et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque avec un aide-mémoire de continuité et un calendrier qui avance d'épisode en épisode. Liseuse, feuilleton, histoire du soir générée.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -143,7 +143,7 @@ a.carte:hover{border-color:var(--or)}
 .page>h1{font:italic 600 clamp(34px,5vw,48px)/1.05 "Cormorant Garamond",serif;margin:0 0 6px}
 .page>.intro{color:var(--doux);margin:0 0 22px;max-width:42em}
 .filtres{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
-.filtres input,.filtres select,.cont textarea{font:16px/1.5 Lora,serif;color:var(--texte);background:var(--fond2);border:1px solid var(--bord);border-radius:12px;padding:0 12px;min-height:46px}
+.filtres input,.filtres select,.cont textarea,.cont input{font:16px/1.5 Lora,serif;color:var(--texte);background:var(--fond2);border:1px solid var(--bord);border-radius:12px;padding:0 12px;min-height:46px}
 .filtres input{flex:1 1 16em}
 .filtres select{flex:1 1 11em}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
@@ -165,6 +165,7 @@ a.carte:hover{border-color:var(--or)}
 /* Continuité */
 .cont textarea{width:100%;min-height:60vh;padding:14px 16px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
 .cont .ligne{margin-top:12px}
+.cont label.date{display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap;margin:0 0 14px;color:var(--doux)}
 
 dialog{background:var(--surface);color:var(--texte);border:1px solid var(--bord);border-radius:18px;padding:22px;max-width:min(92vw,440px)}
 dialog::backdrop{background:#0008}
@@ -287,7 +288,8 @@ dialog .ligne{justify-content:flex-end}
 <section id="v-continuite" hidden>
 <div class="page cont">
 <h1>Continuité</h1>
-<p class="intro">L'aide-mémoire de l'histoire : qui est où, qui est avec qui, où en est DEXY. Il se met à jour tout seul après chaque épisode et Claude le lit avant d'écrire le suivant. Vous pouvez le corriger à la main.</p>
+<p class="intro">L'aide-mémoire de l'histoire : la date, qui est où, qui est avec qui, où en est DEXY, ce qui est prévu. Il se met à jour tout seul après chaque épisode et Claude le lit avant d'écrire le suivant. Vous pouvez le corriger à la main.</p>
+<label class="date">Date de l'histoire (dernier jour raconté) <input type="date" id="cont-date"></label>
 <textarea id="cont-txt" spellcheck="false" aria-label="État de continuité"></textarea>
 <div class="ligne">
 <button class="btn plein" data-act="cont-save" id="cont-save" disabled>Enregistrer</button>
@@ -445,6 +447,8 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 **Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **un parfum créé pour une seule personne**. Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
 
+**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
+
 ### B9. Les lieux
 
 **Londres (centre de la série) :** Mayfair (appartement de Delio), Mount Street (boutique DEXY), Berkeley Square, Claridge's, Annabel's, The Lanesborough, The Connaught, Bond Street, la LSE, les galeries de Mayfair.
@@ -481,16 +485,17 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 ### B12. ÉTAT DE CONTINUITÉ INITIAL
 *(sert de point de départ au fichier de continuité)*
 
-- **Période :** mi-décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
+- **Date :** lundi 14 décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
 - **Delio :** à Londres. DEXY prépare un nouveau parfum pour le printemps (nom de code « Midnight Wax ») ; Mathilde a refusé les deux premières versions et Zoé cherche le lieu de la soirée de lancement. Le prochain dîner privé est en préparation (invités pas encore choisis).
 - **Julian :** à New York pour ses études, relation toujours non définie, échanges réguliers, il pourrait venir pour les fêtes, rien n'est fixé.
 - **Amara :** en stage à New York depuis septembre ; présente à distance.
 - **Raphaël & Étienne :** rapprochement en cours, rien d'officiel.
 - **Sebastian & Isabelle :** ensemble ; tension Isabelle / Charlotte non résolue.
-- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel).
+- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel ; elle veut trancher avant le 20 décembre).
 - **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient intéresser DEXY.
 - **Odile :** préparation d'un événement Maison Bilog à Paris pendant les fêtes.
 - **Alain :** voyage beaucoup, passera les fêtes en famille si son agenda le permet.
+- **Calendrier à venir :** fin du semestre à la LSE le samedi 19 décembre ; Noël les 24 et 25 décembre ; réveillon du cercle du mercredi 30 décembre au samedi 2 janvier (Gstaad ou Courchevel).
 </script>
 <script type="text/plain" id="regles">
 # RÈGLES D'ÉCRITURE DES HISTOIRES
@@ -499,7 +504,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 - Narration à la **troisième personne**, au présent ou au passé (garder le même choix dans tout l'épisode).
 - Titre : `# Épisode N — « Titre accrocheur »` (titres drôles et chics, ex. « Darling, Londres n'est pas prête »).
-- Une ligne d'ambiance en italique sous le titre (lieu, période).
+- Une ligne d'ambiance en italique sous le titre : le lieu et la date exacte du jour où l'épisode commence (ex. *Mayfair, mardi 22 décembre*).
 - **Scènes titrées** : `### Scène 1 — Mayfair, 8 h 40`.
 - **Confessionnaux** dans des citations Markdown :
   `> **CONFESSIONNAL — CHARLOTTE**`
@@ -513,7 +518,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 1. Une ouverture dans le quotidien d'un ou plusieurs personnages.
 2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
 3. Des scènes en petit comité (deux ou trois personnages).
-4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire…
+4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation.
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
@@ -547,9 +552,15 @@ On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, r
 
 Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un épisode uniquement de réunions. Les histoires avancent **en parallèle** ; tous les personnages ne sont pas dans chaque scène, mais **aucun ne disparaît** trop longtemps. Les moments ordinaires rendent les personnages attachants.
 
+**Un récit animé, jamais plat :**
+- Montrer plutôt que résumer : des scènes jouées, avec des répliques, des gestes et des réactions, plutôt que des paragraphes qui racontent ce qui s'est passé.
+- Chaque scène a un enjeu ou un retournement : une pique, une surprise, un plan qui déraille, une décision prise sur un coup de tête.
+- Des dialogues qui fusent : interruptions, répliques qui se répondent, running gags d'un épisode à l'autre.
+- Varier les tempos : une scène courte et nerveuse, puis une scène qui prend son temps.
+
 ### C7. Ton et limites
 
-- Romance : tendresse, tension, baisers, sous-entendus ; **pas de scènes sexuelles explicites** (c'est une lecture du soir élégante).
+- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes peuvent apparaître quand l'histoire s'y prête (pas à chaque épisode) : le désir, la tension qui monte, les baisers, la peau, les gestes, ce qu'ils se disent, la maladresse et l'humour, le lendemain matin. Elles sont écrites avec chaleur, sensualité et réalisme, sans pudeur excessive ni ton mécanique, mais **sans description crue ou anatomique** : au moment le plus explicite, la scène glisse vers l'ellipse. Toujours entre adultes consentants.
 - Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
 - Humour : piquant, jamais méprisant envers des groupes de personnes.
 - Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
@@ -557,6 +568,13 @@ Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un
 ### C8. Respect de la continuité
 
 Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne jamais contredire un fait établi (âges, fortunes, relations, lieux où se trouvent les personnages, cadeaux déjà offerts). Si l'utilisateur donne une idée qui contredit la continuité, la suivre (l'utilisateur a toujours raison) et l'intégrer de façon crédible.
+
+### C9. Le temps qui passe
+
+- **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
+- La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
+- **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et le lancement du parfum, et ainsi de suite.
 </script>
 
 <script>
@@ -582,6 +600,21 @@ const PERSOS_RECONNUS = [...PERSOS, 'Eleanor', 'Camille'];
 const LIEUX = ['Londres', 'Paris', 'Grasse', 'Capri', 'Saint-Tropez', 'Gstaad', 'Courchevel', 'New York', 'Ibiza', "Cap d'Antibes"];
 const HUMEURS = ['drôle', 'romantique', 'tendu', 'glamour', 'doux / cocooning'];
 const LONGUEURS = { courte: { label: 'Courte', mots: 1500 }, normale: { label: 'Normale', mots: 2500 }, longue: { label: 'Longue', mots: 4000 } };
+
+/* ---------- Le calendrier de l'histoire ----------
+   Chaque épisode commence dans une « fenêtre » de dates après la fin du précédent :
+   le temps avance toujours, et ce qui est prévu finit par arriver. */
+const SAUTS = { jours: { label: 'Quelques jours', min: 1, max: 4 }, semaine: { label: 'Une semaine', min: 5, max: 9 }, mois: { label: 'Un mois', min: 25, max: 35 }, saison: { label: 'Une saison', min: 80, max: 100 } };
+const DATE_DEPART = '2026-12-14';   // lundi 14 décembre : début de la série (B12)
+const DATE_ESTIMEE = '2026-12-20';  // pour une série commencée avant le suivi des dates
+const jourUTC = s => { const [y, m, d] = s.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)); };
+const dateValide = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(jourUTC(s));
+const ajouterJours = (s, n) => { const d = jourUTC(s); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const dateLongue = s => jourUTC(s).toLocaleDateString('fr-FR', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' });
+function fenetre(d, saut, premier) {
+  const sa = SAUTS[saut] || SAUTS.jours;
+  return { d, a: ajouterJours(d, premier ? 0 : sa.min), b: ajouterJours(d, sa.max) };
+}
 
 /* ---------- Petites préférences locales (taille, ambiance, options) ---------- */
 const pref = {
@@ -630,7 +663,7 @@ const minutes = t => Math.max(1, Math.round(compterMots(t) / MOTS_MIN));
 
 /* ---------- Construction des demandes (repris de src/lib/prompt.ts) ---------- */
 function ligneOption(lib, v) { return `- ${lib} : ${v && String(v).trim() ? String(v).trim() : 'libre (à toi de choisir)'}`; }
-function promptEpisode({ numero, continuite, precedents, options }) {
+function promptEpisode({ numero, continuite, precedents, options, f, premier }) {
   const derniers = precedents.slice(-NB_RESUMES);
   const resumes = derniers.length
     ? derniers.map(e => `**Épisode ${e.numero} — « ${e.titre} »**\n${(e.resume || '').trim() || '(résumé indisponible)'}`).join('\n\n')
@@ -649,8 +682,15 @@ function promptEpisode({ numero, continuite, precedents, options }) {
     '', '---', '', BIBLE, '', '---', '', REGLES, '', '---', '',
     '## 1. État de continuité actuel', '', continuite.trim(), '',
     '## 2. Résumés des derniers épisodes (du plus ancien au plus récent)', '', resumes, '',
-    '## 3. Options choisies pour ce soir', '', ...lignes, '',
-    '## 4. Consigne', '',
+    '## 3. Où en est le calendrier', '',
+    premier ? `- La série commence le ${dateLongue(f.d)}.` : `- L'épisode précédent s'est terminé le ${dateLongue(f.d)}.`,
+    `- Cet épisode commence entre le ${dateLongue(f.a)} et le ${dateLongue(f.b)} : choisis le jour qui sert le mieux l'histoire. Il peut couvrir de quelques heures à quelques jours.`,
+    "- Écris le lieu et la date de départ dans la ligne d'ambiance sous le titre.",
+    "- Si l'état de continuité indique une date ou une période plus ancienne, c'est le calendrier ci-dessus qui fait foi : le temps a passé.",
+    "- Tout événement prévu dont la date tombe dans la période de l'épisode a lieu dans cet épisode (Noël, réveillon, voyage, lancement, dîner…), comme le veut la règle C9.",
+    '- Et au moins une folie de riche (B8).', '',
+    '## 4. Options choisies pour ce soir', '', ...lignes, '',
+    '## 5. Consigne', '',
     `Écris l'épisode suivant. C'est l'épisode ${numero}.`,
     `Commence directement par la ligne \`# Épisode ${numero} — « Titre »\`, puis l'histoire en Markdown, sans aucun commentaire avant ou après.`
   ].join('\n');
@@ -661,16 +701,20 @@ On te donne l'état de continuité tel qu'il était avant un épisode, puis le t
 Tu réponds en JSON avec deux champs :
 - "resume" : le résumé de l'épisode, 5 lignes maximum, en français, factuel (ce qui s'est passé, ce qui a changé).
 - "continuite" : l'état de continuité MIS À JOUR, en Markdown, qui remplace entièrement l'ancien.
+- "dateFin" : la date du dernier jour raconté dans l'épisode, au format AAAA-MM-JJ.
 
 Pour la continuité :
 - Garde tout ce qui reste vrai de l'ancien état, mets à jour ce que l'épisode a changé, retire ce qui est clos depuis longtemps et n'a plus d'utilité.
 - Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en est DEXY (parfums en cours, lancements, décisions) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités fictifs devenus récurrents.
 - Commence par « # État de continuité », puis des sections courtes en listes à puces. Reste concis : c'est un aide-mémoire pour l'auteur, pas un récit.
-- N'invente rien qui ne soit pas dans l'ancien état ou dans l'épisode.`;
-function promptContinuite(avant, texte) {
+- Juste après le titre, une ligne « - **Date :** … » avec le dernier jour raconté (jour de la semaine, jour, mois).
+- Une section « Calendrier à venir » : les événements prévus, chacun avec sa date (exacte, ou approximative si l'histoire ne l'a pas fixée : choisis alors une date plausible, cohérente avec la saison). Retire ceux qui ont eu lieu. Un événement dont la date est passée sans avoir été raconté reçoit une nouvelle date, ou disparaît s'il a été annulé.
+- N'invente rien d'autre qui ne soit pas dans l'ancien état ou dans l'épisode.`;
+function promptContinuite(avant, texte, f) {
   return [CONSIGNE_CONT, '', '<continuite_avant_episode>', avant.trim(), '</continuite_avant_episode>', '', '<episode>', texte.trim(), '</episode>', '',
-    "Produis le résumé de cet épisode et l'état de continuité mis à jour.",
-    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
+    `L'épisode commençait entre le ${dateLongue(f.a)} (${f.a}) et le ${dateLongue(f.b)} (${f.b}).`,
+    "Produis le résumé de cet épisode, l'état de continuité mis à jour et la date du dernier jour raconté.",
+    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…", "dateFin": "AAAA-MM-JJ"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
 }
 
 /* ---------- Mise en page du récit (repris de src/lib/segments.ts) ---------- */
@@ -838,6 +882,7 @@ function recitHTML(texte, enCours) {
 const S = {
   episodes: [],          // triés par numéro
   continuite: null,      // texte enregistré, ou null = état initial (B12)
+  dateHistoire: null,    // dernier jour raconté (AAAA-MM-JJ), ou null = inconnu
   stockage: 'chargement',// chargement | ok | lent | absent | erreur
   refs: null,            // { serie, eps } dans l'espace privé
   sample: undefined,     // undefined = en attente, null = indisponible
@@ -846,13 +891,15 @@ const S = {
   occupe: false,         // écriture + enregistrement + continuité
   contEnCours: null,     // id de l'épisode dont la continuité est en calcul
   vue: 'ce-soir', numeroLu: null, rendu: null,
-  opt: Object.assign({ type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', idee: '', qualiteMax: false }, pref.get('options', {}))
+  opt: Object.assign({ type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', saut: 'jours', idee: '', qualiteMax: false }, pref.get('options', {}))
 };
 const continuiteActuelle = () => S.continuite || CONT_INITIALE;
+const dateActuelle = () => S.dateHistoire || (S.episodes.length ? DATE_ESTIMEE : DATE_DEPART);
 const dernier = () => S.episodes[S.episodes.length - 1] || null;
 const prochainNumero = () => S.episodes.reduce((m, e) => Math.max(m, e.numero || 0), 0) + 1;
 const trier = l => [...l].sort((a, b) => a.numero - b.numero || String(a.dateCreation).localeCompare(String(b.dateCreation)));
 const dateFr = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }); };
+const dateEp = e => dateValide(e.dateFin) ? dateLongue(e.dateFin) : dateFr(e.dateCreation);
 const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 
 function toast(m) { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.k); toast.k = setTimeout(() => { t.hidden = true; }, 6500); }
@@ -887,9 +934,12 @@ async function supprimerEpisodeDoc(id) {
   S.episodes = S.episodes.filter(e => e.id !== id);
   if (S.refs) await S.refs.eps.doc(id).delete();
 }
-async function ecrireContinuite(texte) {
+async function ecrireContinuite(texte, date) {
   S.continuite = texte;
-  if (S.refs) await S.refs.serie.set({ continuite: texte, maj: new Date().toISOString() });
+  if (dateValide(date)) S.dateHistoire = date;
+  const doc = { continuite: texte, maj: new Date().toISOString() };
+  if (dateValide(S.dateHistoire)) doc.dateHistoire = S.dateHistoire;
+  if (S.refs) await S.refs.serie.set(doc);
 }
 async function tenter(f, quoi) {
   try { await f(); return true; }
@@ -900,7 +950,7 @@ async function tenter(f, quoi) {
    Génération d'un épisode
    ================================================================ */
 function optionsPropres(o) {
-  const r = { longueur: LONGUEURS[o.longueur] ? o.longueur : 'normale' };
+  const r = { longueur: LONGUEURS[o.longueur] ? o.longueur : 'normale', saut: SAUTS[o.saut] ? o.saut : 'jours' };
   if (o.type) r.type = o.type;
   if (o.personnages?.length) r.personnages = [...o.personnages];
   const lieu = (o.lieuLibre || '').trim() || o.lieu; if (lieu) r.lieu = lieu;
@@ -918,11 +968,14 @@ async function generer({ regen = false, options }) {
   const continuiteAvant = regen ? ancien.continuiteAvant || CONT_INITIALE : continuiteActuelle();
   const precedents = regen ? eps.slice(0, -1) : eps;
   options = regen ? (ancien.options || {}) : optionsPropres(options);
-  const prompt = promptEpisode({ numero, continuite: continuiteAvant, precedents, options });
+  const dateAvant = regen && dateValide(ancien.dateAvant) ? ancien.dateAvant : dateActuelle();
+  const premier = precedents.length === 0;
+  const f = fenetre(dateAvant, options.saut, premier);
+  const prompt = promptEpisode({ numero, continuite: continuiteAvant, precedents, options, f, premier });
   const ctl = new AbortController();
   const tier = options.qualiteMax ? 'complex' : 'default';
   S.occupe = true;
-  S.gen = { actif: true, etat: 'reflexion', numero, texte: '', regen, ancien, options, continuiteAvant, ctl, erreur: null };
+  S.gen = { actif: true, etat: 'reflexion', numero, texte: '', regen, ancien, options, continuiteAvant, dateAvant, f, ctl, erreur: null };
   if (location.hash !== '#episode-' + numero) location.hash = 'episode-' + numero; else route();
   majTout();
 
@@ -960,12 +1013,13 @@ async function enregistrer(texte, tronque) {
     id: nouvelId(), numero: g.numero, titre: extraireTitre(texte), texte,
     dateCreation: new Date().toISOString(), options: optionsPropres(g.options), modele: g.options.qualiteMax ? 'Claude (qualité max)' : 'Claude',
     resume: null, personnages: detecterPersonnages(texte), continuiteAvant: g.continuiteAvant,
-    statutContinuite: 'en_attente', tronque: Boolean(tronque)
+    statutContinuite: 'en_attente', tronque: Boolean(tronque),
+    dateAvant: g.dateAvant, dateDebutMin: g.f.a, dateDebutMax: g.f.b
   };
   const ok = await tenter(() => ecrireEpisode(ep), "L'épisode n'a pas pu être rangé");
   if (ok && g.regen && g.ancien) {
     await tenter(() => supprimerEpisodeDoc(g.ancien.id), "L'ancienne version n'a pas pu être retirée");
-    await tenter(() => ecrireContinuite(g.continuiteAvant), 'La continuité');
+    await tenter(() => ecrireContinuite(g.continuiteAvant, g.dateAvant), 'La continuité');
   }
   S.gen = null; S.rendu = null;
   majTout();
@@ -979,18 +1033,23 @@ async function majContinuite(id) {
   const ep = S.episodes.find(e => e.id === id);
   if (!ep || !S.sample) return;
   S.contEnCours = id; majTout();
+  const f = dateValide(ep.dateDebutMin) && dateValide(ep.dateDebutMax) ? { a: ep.dateDebutMin, b: ep.dateDebutMax } : fenetre(dateActuelle(), 'jours', false);
   try {
-    const r = await S.sample.json(promptContinuite(ep.continuiteAvant || CONT_INITIALE, ep.texte), { modelTier: 'default' });
+    const r = await S.sample.json(promptContinuite(ep.continuiteAvant || CONT_INITIALE, ep.texte, f), { modelTier: 'default' });
     const resume = typeof r?.resume === 'string' ? r.resume.trim() : '';
     const cont = typeof r?.continuite === 'string' ? r.continuite.trim() : '';
     if (!resume || !cont) throw { code: 'format' };
+    // La date de fin doit rester dans la fenêtre de l'épisode (avec un peu de marge), sinon on prend son début.
+    const dateFin = dateValide(r?.dateFin) && r.dateFin >= f.a && r.dateFin <= ajouterJours(f.b, 30) ? r.dateFin : f.a;
     const cur = S.episodes.find(e => e.id === id) || ep;
-    await tenter(() => ecrireEpisode({ ...cur, resume, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
-    if (dernier()?.id === id) await tenter(() => ecrireContinuite(cont + '\n'), 'La continuité');
+    await tenter(() => ecrireEpisode({ ...cur, resume, dateFin, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
+    if (dernier()?.id === id) await tenter(() => ecrireContinuite(cont + '\n', dateFin), 'La continuité');
   } catch (e) {
     if (e?.code === 'not_granted') S.refus = true;
     const cur = S.episodes.find(x => x.id === id) || ep;
     await tenter(() => ecrireEpisode({ ...cur, statutContinuite: 'erreur', erreurContinuite: messageErreur(e) }), "L'état de l'épisode");
+    // Même sans continuité à jour, le temps avance : la prochaine fois, on repart au moins du début de cet épisode.
+    if (dernier()?.id === id && dateValide(ep.dateDebutMin)) await tenter(() => ecrireContinuite(continuiteActuelle(), ep.dateDebutMin), 'La date');
   } finally {
     S.contEnCours = null; majTout();
   }
@@ -1004,7 +1063,7 @@ function planifier() { if (!raf) raf = requestAnimationFrame(() => { raf = 0; if
 
 function majCeSoir() {
   const n = prochainNumero();
-  $('#cs-num').textContent = S.episodes.length ? `Épisode ${n} vous attend` : 'Le premier épisode vous attend';
+  $('#cs-num').textContent = (S.episodes.length ? `Épisode ${n} vous attend` : 'Le premier épisode vous attend') + ` · dans l'histoire, on est le ${dateLongue(dateActuelle())}` + (!S.dateHistoire && S.episodes.length ? ' (date estimée, à corriger dans Continuité)' : '');
   let msg = '', ok = true;
   if (S.sample === undefined) { ok = false; msg = 'Connexion à Claude…'; }
   else if (S.sample === null) { ok = false; msg = "Ouvrez cette page dans Claude (claude.ai ou l'application) pour écrire des épisodes."; }
@@ -1021,11 +1080,11 @@ function majCeSoir() {
   const d = dernier();
   const reprendre = $('#cs-reprendre');
   if (!d) {
-    reprendre.innerHTML = `<div class="carte"><span class="k sc">Avant de commencer</span><h3>L'histoire démarre mi-décembre, à Londres</h3><p>DEXY prépare « Midnight Wax », Julian hésite à venir pour les fêtes et Charlotte organise le réveillon. Tout est dans l'onglet Univers.</p></div>`;
+    reprendre.innerHTML = `<div class="carte"><span class="k sc">Avant de commencer</span><h3>L'histoire démarre le lundi 14 décembre, à Londres</h3><p>DEXY prépare « Midnight Wax », Julian hésite à venir pour les fêtes et Charlotte organise le réveillon. Tout est dans l'onglet Univers.</p></div>`;
     return;
   }
   const sec = S.episodes.length > 1 ? S.episodes[S.episodes.length - 2] : null;
-  const carte = e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateFr(e.dateCreation))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || 'Résumé en préparation.')}</p></a>`;
+  const carte = e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateEp(e))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || 'Résumé en préparation.')}</p></a>`;
   reprendre.innerHTML = carte(d) + (sec ? carte(sec) : `<a class="carte" href="#bibliotheque"><span class="k sc">Bibliothèque</span><h3>${S.episodes.length} épisode${S.episodes.length > 1 ? 's' : ''}</h3><p>Retrouvez tous les épisodes, avec recherche et filtres.</p></a>`);
 }
 
@@ -1060,7 +1119,7 @@ function majLecteur() {
   }
   const cle = ep.id + ':' + ep.texte.length;
   if (S.rendu !== cle) { recit.innerHTML = recitHTML(ep.texte, false); S.rendu = cle; }
-  info.textContent = `${dateFr(ep.dateCreation)} · ${minutes(ep.texte)} min de lecture`;
+  info.textContent = `${dateEp(ep)} · ${minutes(ep.texte)} min de lecture`;
   const estDernier = dernier()?.id === ep.id;
   const prec = [...S.episodes].reverse().find(e => e.numero < ep.numero);
   const suiv = S.episodes.find(e => e.numero > ep.numero);
@@ -1083,18 +1142,18 @@ function majBibliotheque() {
     (!p || (e.personnages || []).includes(p) || (e.options?.personnages || []).includes(p)) &&
     (!t || e.options?.type === t) &&
     (!q || `${e.titre} ${e.resume || ''} ${e.texte}`.toLowerCase().includes(q)));
-  $('#bib-liste').innerHTML = liste.length ? liste.map(e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateFr(e.dateCreation))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || (e.statutContinuite === 'erreur' ? 'Résumé indisponible.' : 'Résumé en préparation.'))}</p><div class="meta">${e.options?.type ? `<span class="badge">${esc(e.options.type)}</span>` : ''}${(e.personnages || []).length ? `<span>${esc(e.personnages.join(', '))}</span>` : ''}<span>${minutes(e.texte)} min</span></div></a>`).join('')
+  $('#bib-liste').innerHTML = liste.length ? liste.map(e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateEp(e))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || (e.statutContinuite === 'erreur' ? 'Résumé indisponible.' : 'Résumé en préparation.'))}</p><div class="meta">${e.options?.type ? `<span class="badge">${esc(e.options.type)}</span>` : ''}${(e.personnages || []).length ? `<span>${esc(e.personnages.join(', '))}</span>` : ''}<span>${minutes(e.texte)} min</span></div></a>`).join('')
     : `<p class="vide">${nb ? 'Aucun épisode ne correspond.' : S.stockage === 'chargement' ? 'Ouverture de la bibliothèque…' : 'Pas encore d\u2019épisode. <a href="#ce-soir">Écrire le premier</a>'}</p>`;
 }
 
 let contSale = false;
 function majContinuitePage() {
-  const ta = $('#cont-txt'), txt = continuiteActuelle();
-  if (!contSale && document.activeElement !== ta) ta.value = txt;
-  else if (contSale && ta.value === txt) contSale = false;
+  const ta = $('#cont-txt'), txt = continuiteActuelle(), di = $('#cont-date'), dt = dateActuelle();
+  if (!contSale && document.activeElement !== ta && document.activeElement !== di) { ta.value = txt; di.value = dt; }
+  else if (contSale && ta.value === txt && di.value === dt) contSale = false;
   $('#cont-save').disabled = !contSale; $('#cont-annuler').disabled = !contSale;
   $('#cont-note').textContent = S.stockage === 'absent' || S.stockage === 'erreur' ? 'Rangement indisponible : les modifications ne seront pas gardées après cette visite.'
-    : contSale ? 'Modifications non enregistrées.' : S.continuite ? '' : "État de départ de la série (section B12 de la bible).";
+    : contSale ? 'Modifications non enregistrées.' : !S.dateHistoire && S.episodes.length ? 'La date est estimée : corrigez-la si besoin, le prochain épisode partira de là.' : S.continuite ? '' : "État de départ de la série (section B12 de la bible).";
 }
 
 function majTout() {
@@ -1125,6 +1184,7 @@ function construireOptions() {
 <div class="grp"><span>Personnages à mettre en avant</span>${chips('personnages', PERSOS_OPT)}</div>
 <div class="grp"><span>Lieu</span>${chips('lieu', LIEUX)}<div style="margin-top:8px"><input type="text" id="opt-lieu" placeholder="Autre lieu…" aria-label="Autre lieu"></div></div>
 <div class="grp"><span>Humeur</span>${chips('humeur', HUMEURS)}</div>
+<div class="grp"><span>Avancer le temps</span>${chips('saut', Object.keys(SAUTS), k => SAUTS[k].label)}</div>
 <div class="grp"><span>Longueur</span>${chips('longueur', Object.keys(LONGUEURS), k => `${LONGUEURS[k].label} · ~${Math.round(LONGUEURS[k].mots / MOTS_MIN)} min`)}</div>
 <div class="grp"><span>Mon idée</span><textarea id="opt-idee" placeholder="Ex. Delio organise un dîner où Isabelle n'était pas invitée"></textarea></div>
 <div class="ligne"><label class="qmax"><input type="checkbox" id="opt-qmax"> Qualité max (le modèle le plus avancé, plus lent)</label><button type="button" class="lien" data-act="opt-reset">Effacer les options</button></div>`;
@@ -1167,7 +1227,7 @@ document.addEventListener('click', async ev => {
   if (chip) {
     const g = chip.dataset.grp, v = chip.dataset.val;
     if (g === 'personnages') S.opt.personnages = S.opt.personnages.includes(v) ? S.opt.personnages.filter(x => x !== v) : [...S.opt.personnages, v];
-    else if (g === 'longueur') S.opt.longueur = v;
+    else if (g === 'longueur' || g === 'saut') S.opt[g] = v;
     else { S.opt[g] = S.opt[g] === v ? '' : v; if (g === 'lieu') { S.opt.lieuLibre = ''; $('#opt-lieu').value = ''; } }
     majChips(); sauverOptions(); return;
   }
@@ -1188,28 +1248,29 @@ document.addEventListener('click', async ev => {
   else if (act === 'suppr') {
     const ep = S.episodes.find(e => e.id === b.dataset.id); if (!ep) return;
     const estDernier = dernier()?.id === ep.id;
-    if (!await confirmer(`Supprimer l'épisode ${ep.numero} ?`, estDernier ? "La continuité reviendra à l'état d'avant cet épisode." : "La continuité ne change pas : seuls les épisodes les plus récents la modifient.", 'Supprimer')) return;
-    if (estDernier) await tenter(() => ecrireContinuite(ep.continuiteAvant || CONT_INITIALE), 'La continuité');
+    if (!await confirmer(`Supprimer l'épisode ${ep.numero} ?`, estDernier ? "La continuité et la date reviendront à l'état d'avant cet épisode." : "La continuité ne change pas : seuls les épisodes les plus récents la modifient.", 'Supprimer')) return;
+    if (estDernier) await tenter(() => ecrireContinuite(ep.continuiteAvant || CONT_INITIALE, ep.dateAvant), 'La continuité');
     await tenter(() => supprimerEpisodeDoc(ep.id), 'La suppression');
     const autre = dernier(); location.hash = autre ? 'episode-' + autre.numero : 'bibliotheque'; majTout();
   }
   else if (act === 'maj-cont') { const d = dernier(); if (d && !S.occupe) { S.occupe = true; await majContinuite(d.id); S.occupe = false; majTout(); } }
   else if (act === 'opt-reset') {
-    S.opt = { type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', idee: '', qualiteMax: false };
+    S.opt = { type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', saut: 'jours', idee: '', qualiteMax: false };
     $('#opt-lieu').value = ''; $('#opt-idee').value = ''; $('#opt-qmax').checked = false; majChips(); sauverOptions();
   }
   else if (act === 'section') $('#sec-' + b.dataset.i)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   else if (act === 'cont-save') {
     const v = $('#cont-txt').value.trim(); if (!v) { toast("L'état de continuité ne peut pas être vide."); return; }
-    if (await tenter(() => ecrireContinuite(v + '\n'), 'La continuité')) { contSale = false; toast('Continuité enregistrée.'); }
+    const dv = $('#cont-date').value; if (!dateValide(dv)) { toast("Choisissez une date valide."); return; }
+    if (await tenter(() => ecrireContinuite(v + '\n', dv), 'La continuité')) { contSale = false; toast('Continuité enregistrée.'); }
     majContinuitePage();
   }
-  else if (act === 'cont-annuler') { contSale = false; $('#cont-txt').value = continuiteActuelle(); majContinuitePage(); }
+  else if (act === 'cont-annuler') { contSale = false; $('#cont-txt').value = continuiteActuelle(); $('#cont-date').value = dateActuelle(); majContinuitePage(); }
   else if (act === 'cont-reset') {
-    if (!await confirmer('Réinitialiser la continuité ?', "L'aide-mémoire revient à l'état de départ de la série (mi-décembre, Londres). Les épisodes restent dans la bibliothèque.", 'Réinitialiser')) return;
+    if (!await confirmer('Réinitialiser la continuité ?', "L'aide-mémoire et la date reviennent à l'état de départ de la série (lundi 14 décembre, Londres). Les épisodes restent dans la bibliothèque.", 'Réinitialiser')) return;
     contSale = false;
-    if (await tenter(() => ecrireContinuite(CONT_INITIALE), 'La continuité')) toast('Continuité réinitialisée.');
-    $('#cont-txt').value = continuiteActuelle(); majContinuitePage();
+    if (await tenter(() => ecrireContinuite(CONT_INITIALE, DATE_DEPART), 'La continuité')) toast('Continuité réinitialisée.');
+    $('#cont-txt').value = continuiteActuelle(); $('#cont-date').value = dateActuelle(); majContinuitePage();
   }
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#aa-pan').hidden) { $('#aa-pan').hidden = true; $('#btn-aa').setAttribute('aria-expanded', 'false'); $('#btn-aa').focus(); } });
@@ -1220,7 +1281,7 @@ $('#opts-corps').addEventListener('input', e => {
   sauverOptions();
 });
 for (const id of ['bib-q', 'bib-perso', 'bib-type']) $('#' + id).addEventListener('input', majBibliotheque);
-$('#cont-txt').addEventListener('input', () => { contSale = $('#cont-txt').value !== continuiteActuelle(); $('#cont-save').disabled = !contSale; $('#cont-annuler').disabled = !contSale; $('#cont-note').textContent = contSale ? 'Modifications non enregistrées.' : ''; });
+for (const id of ['cont-txt', 'cont-date']) $('#' + id).addEventListener('input', () => { contSale = $('#cont-txt').value !== continuiteActuelle() || $('#cont-date').value !== dateActuelle(); $('#cont-save').disabled = !contSale; $('#cont-annuler').disabled = !contSale; $('#cont-note').textContent = contSale ? 'Modifications non enregistrées.' : ''; });
 window.addEventListener('hashchange', route);
 
 /* ---------- Démarrage ---------- */
@@ -1249,6 +1310,7 @@ Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
   S.refs.serie.onSnapshot(snap => {
     const d = snap.exists ? snap.data() : null;
     S.continuite = d && typeof d.continuite === 'string' && d.continuite.trim() ? d.continuite : null;
+    S.dateHistoire = d && dateValide(d.dateHistoire) ? d.dateHistoire : null;
     if (!snap.metadata.fromCache) { contOk = true; pret(); }
     majTout();
   }, echec);

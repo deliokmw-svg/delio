@@ -4,7 +4,7 @@
 
 - Narration à la **troisième personne**, au présent ou au passé (garder le même choix dans tout l'épisode).
 - Titre : `# Épisode N — « Titre accrocheur »` (titres drôles et chics, ex. « Darling, Londres n'est pas prête »).
-- Une ligne d'ambiance en italique sous le titre (lieu, période).
+- Une ligne d'ambiance en italique sous le titre : le lieu et la date exacte du jour où l'épisode commence (ex. *Mayfair, mardi 22 décembre*).
 - **Scènes titrées** : `### Scène 1 — Mayfair, 8 h 40`.
 - **Confessionnaux** dans des citations Markdown :
   `> **CONFESSIONNAL — CHARLOTTE**`
@@ -18,7 +18,7 @@
 1. Une ouverture dans le quotidien d'un ou plusieurs personnages.
 2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
 3. Des scènes en petit comité (deux ou trois personnages).
-4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire…
+4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation.
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
@@ -52,9 +52,15 @@ On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, r
 
 Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un épisode uniquement de réunions. Les histoires avancent **en parallèle** ; tous les personnages ne sont pas dans chaque scène, mais **aucun ne disparaît** trop longtemps. Les moments ordinaires rendent les personnages attachants.
 
+**Un récit animé, jamais plat :**
+- Montrer plutôt que résumer : des scènes jouées, avec des répliques, des gestes et des réactions, plutôt que des paragraphes qui racontent ce qui s'est passé.
+- Chaque scène a un enjeu ou un retournement : une pique, une surprise, un plan qui déraille, une décision prise sur un coup de tête.
+- Des dialogues qui fusent : interruptions, répliques qui se répondent, running gags d'un épisode à l'autre.
+- Varier les tempos : une scène courte et nerveuse, puis une scène qui prend son temps.
+
 ### C7. Ton et limites
 
-- Romance : tendresse, tension, baisers, sous-entendus ; **pas de scènes sexuelles explicites** (c'est une lecture du soir élégante).
+- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes peuvent apparaître quand l'histoire s'y prête (pas à chaque épisode) : le désir, la tension qui monte, les baisers, la peau, les gestes, ce qu'ils se disent, la maladresse et l'humour, le lendemain matin. Elles sont écrites avec chaleur, sensualité et réalisme, sans pudeur excessive ni ton mécanique, mais **sans description crue ou anatomique** : au moment le plus explicite, la scène glisse vers l'ellipse. Toujours entre adultes consentants.
 - Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
 - Humour : piquant, jamais méprisant envers des groupes de personnes.
 - Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
@@ -62,3 +68,10 @@ Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un
 ### C8. Respect de la continuité
 
 Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne jamais contredire un fait établi (âges, fortunes, relations, lieux où se trouvent les personnages, cadeaux déjà offerts). Si l'utilisateur donne une idée qui contredit la continuité, la suivre (l'utilisateur a toujours raison) et l'intégrer de façon crédible.
+
+### C9. Le temps qui passe
+
+- **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
+- La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
+- **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et le lancement du parfum, et ainsi de suite.

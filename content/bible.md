@@ -140,6 +140,8 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 **Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **un parfum créé pour une seule personne**. Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
 
+**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
+
 ### B9. Les lieux
 
 **Londres (centre de la série) :** Mayfair (appartement de Delio), Mount Street (boutique DEXY), Berkeley Square, Claridge's, Annabel's, The Lanesborough, The Connaught, Bond Street, la LSE, les galeries de Mayfair.
@@ -176,13 +178,14 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 ### B12. ÉTAT DE CONTINUITÉ INITIAL
 *(sert de point de départ au fichier de continuité)*
 
-- **Période :** mi-décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
+- **Date :** lundi 14 décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
 - **Delio :** à Londres. DEXY prépare un nouveau parfum pour le printemps (nom de code « Midnight Wax ») ; Mathilde a refusé les deux premières versions et Zoé cherche le lieu de la soirée de lancement. Le prochain dîner privé est en préparation (invités pas encore choisis).
 - **Julian :** à New York pour ses études, relation toujours non définie, échanges réguliers, il pourrait venir pour les fêtes, rien n'est fixé.
 - **Amara :** en stage à New York depuis septembre ; présente à distance.
 - **Raphaël & Étienne :** rapprochement en cours, rien d'officiel.
 - **Sebastian & Isabelle :** ensemble ; tension Isabelle / Charlotte non résolue.
-- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel).
+- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel ; elle veut trancher avant le 20 décembre).
 - **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient intéresser DEXY.
 - **Odile :** préparation d'un événement Maison Bilog à Paris pendant les fêtes.
 - **Alain :** voyage beaucoup, passera les fêtes en famille si son agenda le permet.
+- **Calendrier à venir :** fin du semestre à la LSE le samedi 19 décembre ; Noël les 24 et 25 décembre ; réveillon du cercle du mercredi 30 décembre au samedi 2 janvier (Gstaad ou Courchevel).

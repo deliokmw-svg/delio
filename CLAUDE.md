@@ -235,6 +235,8 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 **Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **un parfum créé pour une seule personne**. Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
 
+**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
+
 ### B9. Les lieux
 
 **Londres (centre de la série) :** Mayfair (appartement de Delio), Mount Street (boutique DEXY), Berkeley Square, Claridge's, Annabel's, The Lanesborough, The Connaught, Bond Street, la LSE, les galeries de Mayfair.
@@ -271,16 +273,17 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 ### B12. ÉTAT DE CONTINUITÉ INITIAL
 *(sert de point de départ au fichier de continuité)*
 
-- **Période :** mi-décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
+- **Date :** lundi 14 décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
 - **Delio :** à Londres. DEXY prépare un nouveau parfum pour le printemps (nom de code « Midnight Wax ») ; Mathilde a refusé les deux premières versions et Zoé cherche le lieu de la soirée de lancement. Le prochain dîner privé est en préparation (invités pas encore choisis).
 - **Julian :** à New York pour ses études, relation toujours non définie, échanges réguliers, il pourrait venir pour les fêtes, rien n'est fixé.
 - **Amara :** en stage à New York depuis septembre ; présente à distance.
 - **Raphaël & Étienne :** rapprochement en cours, rien d'officiel.
 - **Sebastian & Isabelle :** ensemble ; tension Isabelle / Charlotte non résolue.
-- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel).
+- **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel ; elle veut trancher avant le 20 décembre).
 - **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient intéresser DEXY.
 - **Odile :** préparation d'un événement Maison Bilog à Paris pendant les fêtes.
 - **Alain :** voyage beaucoup, passera les fêtes en famille si son agenda le permet.
+- **Calendrier à venir :** fin du semestre à la LSE le samedi 19 décembre ; Noël les 24 et 25 décembre ; réveillon du cercle du mercredi 30 décembre au samedi 2 janvier (Gstaad ou Courchevel).
 
 ---
 
@@ -291,7 +294,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 - Narration à la **troisième personne**, au présent ou au passé (garder le même choix dans tout l'épisode).
 - Titre : `# Épisode N — « Titre accrocheur »` (titres drôles et chics, ex. « Darling, Londres n'est pas prête »).
-- Une ligne d'ambiance en italique sous le titre (lieu, période).
+- Une ligne d'ambiance en italique sous le titre : le lieu et la date exacte du jour où l'épisode commence (ex. *Mayfair, mardi 22 décembre*).
 - **Scènes titrées** : `### Scène 1 — Mayfair, 8 h 40`.
 - **Confessionnaux** dans des citations Markdown :
   `> **CONFESSIONNAL — CHARLOTTE**`
@@ -305,7 +308,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 1. Une ouverture dans le quotidien d'un ou plusieurs personnages.
 2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
 3. Des scènes en petit comité (deux ou trois personnages).
-4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire…
+4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation.
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
@@ -339,9 +342,15 @@ On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, r
 
 Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un épisode uniquement de réunions. Les histoires avancent **en parallèle** ; tous les personnages ne sont pas dans chaque scène, mais **aucun ne disparaît** trop longtemps. Les moments ordinaires rendent les personnages attachants.
 
+**Un récit animé, jamais plat :**
+- Montrer plutôt que résumer : des scènes jouées, avec des répliques, des gestes et des réactions, plutôt que des paragraphes qui racontent ce qui s'est passé.
+- Chaque scène a un enjeu ou un retournement : une pique, une surprise, un plan qui déraille, une décision prise sur un coup de tête.
+- Des dialogues qui fusent : interruptions, répliques qui se répondent, running gags d'un épisode à l'autre.
+- Varier les tempos : une scène courte et nerveuse, puis une scène qui prend son temps.
+
 ### C7. Ton et limites
 
-- Romance : tendresse, tension, baisers, sous-entendus ; **pas de scènes sexuelles explicites** (c'est une lecture du soir élégante).
+- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes peuvent apparaître quand l'histoire s'y prête (pas à chaque épisode) : le désir, la tension qui monte, les baisers, la peau, les gestes, ce qu'ils se disent, la maladresse et l'humour, le lendemain matin. Elles sont écrites avec chaleur, sensualité et réalisme, sans pudeur excessive ni ton mécanique, mais **sans description crue ou anatomique** : au moment le plus explicite, la scène glisse vers l'ellipse. Toujours entre adultes consentants.
 - Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
 - Humour : piquant, jamais méprisant envers des groupes de personnes.
 - Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
@@ -349,6 +358,13 @@ Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un
 ### C8. Respect de la continuité
 
 Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne jamais contredire un fait établi (âges, fortunes, relations, lieux où se trouvent les personnages, cadeaux déjà offerts). Si l'utilisateur donne une idée qui contredit la continuité, la suivre (l'utilisateur a toujours raison) et l'intégrer de façon crédible.
+
+### C9. Le temps qui passe
+
+- **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
+- La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
+- **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et le lancement du parfum, et ainsi de suite.
 
 ---
 

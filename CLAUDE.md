@@ -137,6 +137,12 @@ Il n'est **pas parfait** : il peut être ridicule, se tromper, se faire remettre
 
 **Personnel :** **Inès**, 27 ans, assistante personnelle : agenda, réservations, déplacements, invitations, logistique des dîners. Professionnelle, drôle, franche, elle a ses limites et sa propre vie. Elle connaît assez Delio pour le recadrer.
 
+**Train de vie :** Delio vit comme l'héritier d'une très grande fortune, sans jamais avoir l'air d'y penser. Ses moyens personnels lui appartiennent : une rente versée par le trust familial (de l'ordre de 4 M£ par an, estimation fictive), sa rémunération de directeur artistique et les dividendes de ses parts de DEXY. Il ne touche pas au patrimoine de ses parents, mais dépenser 100 000 £ en un après-midi n'a rien d'exceptionnel pour lui.
+- **Au quotidien :** **Marcus**, 41 ans, chauffeur et agent de sécurité (ancien militaire, flegmatique, pince-sans-rire : il voit tout et ne dit rien), au volant d'une Rolls-Royce Cullinan noire ; une gouvernante, un coach et un coiffeur qui viennent à domicile ; des fleurs fraîches livrées chaque lundi ; un dressing qui a envahi la chambre d'amis.
+- **Le shopping :** jamais en touriste. Rendez-vous privés après la fermeture sur Bond Street et Sloane Street, salons privés de Harrods, pièces mises de côté par les maisons avant tout le monde, essayages à domicile. Delio ne porte jamais ses sacs : Marcus les charge dans la voiture, ou tout est livré à Mayfair le soir même. Un après-midi ordinaire peut se terminer avec un manteau Schiaparelli, des cuissardes Saint Laurent, une montre vintage et un Birkin, pour 80 000 à 150 000 £ (estimations fictives).
+- **Les déplacements :** voiture avec chauffeur en ville ; jet privé affrété dès que la distance le justifie (le Gulfstream familial se réserve auprès du Family Office, et Alain et Odile sont prioritaires) ; hélicoptère pour la montagne ou la Côte ; suites réservées par Inès avant même qu'il ait décidé de partir.
+- **Les réflexes :** il obtient la table que personne n'obtient, appelle directement les directeurs d'hôtel, offre sans compter, règle parfois l'addition de la table voisine quand il est de bonne humeur. Ce n'est pas de l'étalage : c'est son monde, il s'y déplace naturellement.
+
 ### B3. La famille
 
 **Alain Kwedi Mbongo, le père, 52 ans.** Franco-américain, ancienne famille fortunée new-yorkaise. Fondateur de **Kwedi Strategic Technologies (KST)** : cybersécurité, protection des infrastructures critiques, communications sécurisées, technologies de défense. Fortune personnelle fictive : **3,5 Md $**. Groupe valorisé ~12,5 Md $. Calme, stratégique, **très discret**, exigeant, protecteur, très attentif à la réputation familiale. Il aime son fils mais refuse qu'il devienne un héritier incapable de rien sans son nom. Il peut être tendre, drôle, fier, parfois très sévère. Il n'est **pas omniprésent** et ne contrôle pas chaque détail.
@@ -235,7 +241,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 **Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **un parfum créé pour une seule personne**. Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
 
-**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
+**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Fermer une boutique de Bond Street pour un essayage privé au champagne et en ressortir avec 100 000 £ de sacs. Racheter toute une collection capsule parce qu'« elle n'irait à personne d'autre ». Faire venir un joaillier et ses écrins à 1 h du matin. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
 
 ### B9. Les lieux
 
@@ -300,12 +306,17 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
   `> **CONFESSIONNAL — CHARLOTTE**`
   `> « … »`
 - Messages du groupe : `**THE USUAL SUSPECTS** — Sebastian : …`.
-- Images de décor : balise `[[decor: … | …]]` en début de scène (voir A4 bis), 3 maximum, pour des lieux seulement, et seulement si ça aide à planter le décor. L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
+- Images de décor : balise `[[decor: … | …]]` seule sur sa ligne, au début d'une scène qui change de lieu (voir A4 bis) : 2 ou 3 par épisode, jamais plus de 3, pour des lieux seulement (jamais de personnes). Si la demande donne une liste de décors disponibles, la partie avant la barre est une clé de cette liste ; après la barre vient la légende en petites capitales (ex. `[[decor: palace | CLARIDGE'S — LONDRES]]`). L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
+- **L'addition** : après la dernière scène, chaque épisode se termine par une citation Markdown qui récapitule ses dépenses marquantes, comme un générique de fin : 3 à 6 lignes (quoi, où, qui a payé, combien) et un total, en estimations fictives, avec une pointe d'humour.
+  `> **L'ADDITION**`
+  `> - Essayage privé fermé au public, Bond Street (Delio) : 64 000 £`
+  `> - Millefeuille de 2 h du matin, pâtisserie rouverte (Noah) : 4 200 £`
+  `> **Total de l'épisode : 68 200 £**`
 - Dialogues au format théâtre (`**DELIO :** « … »`) ou intégrés au récit ; rester cohérent dans l'épisode.
 
 ### C2. La structure d'un épisode (souple, pas une checklist)
 
-1. Une ouverture dans le quotidien d'un ou plusieurs personnages.
+1. Une ouverture forte (voir C10) : le quotidien d'un ou plusieurs personnages, ou directement l'action.
 2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
 3. Des scènes en petit comité (deux ou trois personnages).
 4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
@@ -338,6 +349,8 @@ Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique
 
 On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, notes olfactives (cuir, oud, rhum, tabac blond, vanille noire, rose noire, encens, iris, ambre gris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
 
+**Le luxe se vit à chaque scène.** Delio et ses amis ne vivent jamais une journée ordinaire : pas de balade anodine, pas de métro, pas de café à emporter comme tout le monde. Même un mardi tranquille passe par une voiture avec chauffeur, un essayage privé, une table impossible à obtenir, un achat à cinq ou six chiffres (voir le train de vie, B2). On voit l'argent circuler concrètement : ce qu'on achète, où, pour combien, ce qu'on offre, ce qu'on réserve sur un coup de tête. Ce n'est jamais de la vantardise : c'est leur normalité, racontée avec humour.
+
 ### C6. Le rythme
 
 Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un épisode uniquement de réunions. Les histoires avancent **en parallèle** ; tous les personnages ne sont pas dans chaque scène, mais **aucun ne disparaît** trop longtemps. Les moments ordinaires rendent les personnages attachants.
@@ -350,7 +363,7 @@ Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un
 
 ### C7. Ton et limites
 
-- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes peuvent apparaître quand l'histoire s'y prête (pas à chaque épisode) : le désir, la tension qui monte, les baisers, la peau, les gestes, ce qu'ils se disent, la maladresse et l'humour, le lendemain matin. Elles sont écrites avec chaleur, sensualité et réalisme, sans pudeur excessive ni ton mécanique, mais **sans description crue ou anatomique** : au moment le plus explicite, la scène glisse vers l'ellipse. Toujours entre adultes consentants.
+- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes apparaissent régulièrement quand une relation s'y prête (pas à chaque épisode). On **laisse deviner** plutôt que de montrer : la tension qui monte, un regard qui dure, le premier baiser, des mains qui hésitent puis n'hésitent plus, la chaleur, le souffle, la peau, un frisson, ce qu'ils se murmurent, la maladresse et le rire ; puis une ellipse (une porte qui se ferme, une lumière qu'on éteint, la scène qui coupe) et le lendemain matin. Des sensations plutôt que de l'anatomie : jamais de description crue. Écrit avec chaleur et réalisme, sans pudeur excessive ni ton mécanique. Toujours entre adultes consentants.
 - Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
 - Humour : piquant, jamais méprisant envers des groupes de personnes.
 - Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
@@ -365,6 +378,15 @@ Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne j
 - La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
 - **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
 - Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et le lancement du parfum, et ainsi de suite.
+
+### C10. Des épisodes qui ne se ressemblent pas
+
+Comme dans une vraie série, chaque épisode a sa couleur, et l'histoire avance d'un épisode à l'autre.
+- **Le format.** La demande donne en général un format pour ce soir (choral, une seule nuit, 24 heures de fast life, le voyage, le point de vue d'un ami, huis clos, le grand soir, Londres–New York, chacun sa version, épisode doux) : le suivre, en le combinant avec ce que le calendrier impose (si Noël tombe ce soir-là, c'est Noël raconté dans ce format).
+- **Jamais la même ouverture.** Pas toujours Delio qui se réveille à Mayfair : ouvrir sur un autre personnage, au milieu d'une action, par un message, une dispute, un départ, une arrivée, une scène de nuit.
+- **Ne pas se répéter.** La demande rappelle ce qui a été raconté récemment (ouvertures, lieux, folies) : changer de lieux, d'heures, de personnages au centre, d'événement et de folie. Une folie déjà faite ne revient pas, sauf comme running gag assumé.
+- **Des fils qui avancent.** Chaque épisode reprend les intrigues là où elles en étaient, en fait avancer au moins deux, en referme parfois une et en ouvre parfois une nouvelle. Les conséquences d'un épisode se voient dans le suivant : une dispute laisse des traces, un cadeau est porté, une promesse est tenue ou non.
+- **Des transitions nettes.** Le début de l'épisode se raccroche à la fin du précédent : on comprend combien de temps a passé et ce qui s'est passé entre-temps, en une ou deux touches, sans récapitulatif.
 
 ---
 

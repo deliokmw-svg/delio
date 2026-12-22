@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Les Soirs de Mayfair</title>
-<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, une maison de parfum et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque avec un aide-mémoire de continuité et un calendrier qui avance d'épisode en épisode. Liseuse, feuilleton, histoire du soir générée.">
+<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, une maison de parfum et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque illustrée, avec un aide-mémoire de continuité et un calendrier qui avance d'épisode en épisode. Les lieux sont illustrés, et l'on peut ajouter ses propres photos de décor. Liseuse, feuilleton, histoire du soir générée.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -36,7 +36,8 @@ button{font:inherit;color:inherit}
 .seg{display:flex;border:1px solid var(--bord);border-radius:999px;overflow:hidden}
 .seg button{flex:1;min-height:44px;border:0;background:transparent;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--or);color:var(--fond)}
-@media(max-width:640px){.menu{order:3;flex-basis:100%;margin:0 -8px}.site .in{justify-content:space-between}}
+@media(max-width:640px){.menu{order:3;flex-basis:100%;margin:0 -8px}.menu a{padding:0 9px;font-size:14.5px}.site .in{justify-content:space-between}}
+.aa-pan .lien{justify-self:start;padding:0;min-height:36px}
 
 /* Ce soir */
 .hero{background:radial-gradient(ellipse 80% 90% at 72% 55%,#43171c 0%,#1d0b0e 52%,#0c0506 100%);color:#efe3cf}
@@ -77,12 +78,14 @@ a.carte:hover{border-color:var(--or)}
 .carte h3{font:italic 600 26px/1.15 "Cormorant Garamond",serif;margin:2px 0 8px}
 .carte .k{font:600 15px "Cormorant Garamond",serif;color:var(--or)}
 .carte p{margin:0;color:var(--doux);font-size:15px}
+.couv{height:104px;margin:-20px -22px 16px;border-radius:17px 17px 0 0;overflow:hidden;background:var(--fond2)}
 .pied{color:var(--pale);font-size:13px;margin-top:22px;max-width:60em}
 
 /* Lecteur */
 .lecteur{max-width:41rem;margin:auto;padding:16px 20px 40px;font-size:var(--t);line-height:1.75}
 .lec-tete{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--pale);margin-bottom:8px}
-.lec-tete a{color:var(--doux);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.lec-tete a{color:var(--doux);text-decoration:none;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+#lec-info{text-align:right}
 .recit{hyphens:auto;-webkit-hyphens:auto}
 .recit p{margin:0 0 1em;text-wrap:pretty}
 .tete{text-align:center;margin:18px 0 40px}
@@ -108,9 +111,25 @@ a.carte:hover{border-color:var(--or)}
 .bulle{max-width:86%;align-self:flex-start;background:var(--bulle);padding:7px 12px 8px;border-radius:16px 16px 16px 4px}
 .bulle.moi{align-self:flex-end;background:var(--moi);border-radius:16px 16px 4px 16px}
 .bn{display:block;font-size:.78em;font-weight:600}
-.decor{margin:2.4em 0 .4em}
+.recit>.b{display:contents}
+.decor{margin:2.4em 0 .6em}
+.decor .vis{position:relative;height:clamp(128px,34vw,200px);border-radius:14px;overflow:hidden;background:var(--fond2);margin-bottom:10px;animation:fondu .9s ease both}
+.decor .vis svg,.couv svg,.lieux svg{width:100%;height:100%;display:block}
+.decor .vis img,.couv img,.lieux img{width:100%;height:100%;display:block;object-fit:cover;filter:brightness(.86)}
+.decor .vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 55%,#0008);pointer-events:none}
+@keyframes fondu{from{opacity:0}}
+:root[data-images=non] .decor .vis,:root[data-images=non] .couv{display:none}
 .decor figcaption{display:flex;align-items:center;gap:12px;font:600 .85em "Cormorant Garamond",serif;font-variant:small-caps;letter-spacing:.1em;color:var(--or);text-align:center}
 .decor figcaption::before,.decor figcaption::after{content:"";flex:1;height:1px;background:var(--bord)}
+.addition{position:relative;margin:2.8em auto 1em;max-width:30em;padding:20px 22px 14px;border:1px solid var(--or);border-radius:6px;background:var(--surface);font-size:.9em;line-height:1.45}
+.addition::before{content:"";position:absolute;inset:5px;border:1px solid var(--bord);border-radius:3px;pointer-events:none}
+.addition h4{margin:0 0 10px;text-align:center;font:600 1.2em "Cormorant Garamond",serif;font-variant:small-caps;letter-spacing:.16em;color:var(--or2)}
+.addition ul{list-style:none;margin:0;padding:0}
+.addition li{display:flex;gap:8px;align-items:baseline;padding:4px 0}
+.addition .q{flex:0 1 auto}
+.addition .pt2{flex:1 1 12px;border-bottom:1px dotted var(--pale);min-width:12px}
+.addition .px{flex:none;white-space:nowrap;color:var(--or2);font-variant-numeric:tabular-nums}
+.addition li.tot{border-top:1px solid var(--bord);margin-top:8px;padding-top:10px;font-weight:600}
 .recit table{border-collapse:collapse;width:100%;margin:0 0 1em;font-size:.9em}
 .recit td,.recit th{border-bottom:1px solid var(--bord);padding:6px 8px;text-align:left;vertical-align:top}
 .curseur{display:inline-block;width:.45em;height:1.05em;vertical-align:-.14em;margin-left:3px;background:var(--or);animation:clig 1s steps(2) infinite}
@@ -162,6 +181,26 @@ a.carte:hover{border-color:var(--or)}
 .livret .mini{float:right;width:120px;margin:0 0 10px 18px}
 .livret .mini svg{width:100%;height:auto}
 
+/* Décors */
+.onglets{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 20px}
+.onglets a{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--bord);display:inline-flex;align-items:center;color:var(--doux);text-decoration:none;font-size:15px}
+.onglets a[aria-current]{background:var(--surface);color:var(--texte);border-color:var(--or)}
+.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.depot{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap}
+.depot label.btn:focus-within{outline:2px solid var(--or);outline-offset:2px}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin:20px 0 8px}
+.photo{background:var(--surface);border:1px solid var(--bord);border-radius:16px;overflow:hidden}
+.photo img{width:100%;height:160px;object-fit:cover;display:block;background:var(--fond2)}
+.photo .c{padding:12px;display:grid;gap:8px}
+.photo label{display:grid;gap:4px;font-size:13px;color:var(--doux)}
+.photo select,.photo input{font:16px/1.4 Lora,serif;color:var(--texte);background:var(--fond2);border:1px solid var(--bord);border-radius:12px;padding:0 10px;min-height:44px;width:100%}
+.photo .alerte{color:var(--or2)}
+.sous-titre{font:italic 600 30px/1.1 "Cormorant Garamond",serif;margin:34px 0 4px}
+.lieux{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px;margin-top:14px}
+.lieux figure{margin:0}
+.lieux .vis{height:96px;border-radius:12px;overflow:hidden}
+.lieux figcaption{font-size:14px;color:var(--doux);margin-top:6px}
+.lieux figcaption b{display:block;color:var(--texte);font-weight:600}
 /* Continuité */
 .cont textarea{width:100%;min-height:60vh;padding:14px 16px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
 .cont .ligne{margin-top:12px}
@@ -226,6 +265,9 @@ dialog .ligne{justify-content:flex-end}
 <div class="seg"><button data-act="taille-" aria-label="Texte plus petit">A−</button><button data-act="taille+" aria-label="Texte plus grand">A+</button></div>
 <p>Ambiance</p>
 <div class="seg"><button data-act="amb" data-val="nuit" aria-pressed="true">Nuit</button><button data-act="amb" data-val="sepia" aria-pressed="false">Sépia</button></div>
+<p>Images de décor</p>
+<div class="seg"><button data-act="img" data-val="oui" aria-pressed="true">Afficher</button><button data-act="img" data-val="non" aria-pressed="false">Masquer</button></div>
+<a class="lien" href="#decors">Mettre vos propres photos →</a>
 </div>
 </div>
 </header>
@@ -250,7 +292,7 @@ dialog .ligne{justify-content:flex-end}
 </div>
 <div class="band">
 <div class="reprendre" id="cs-reprendre"></div>
-<p class="pied">Les épisodes sont écrits par Claude avec votre propre compte Claude : chaque épisode compte dans l'utilisation de votre forfait, sans clé API. Ils sont rangés dans votre espace privé de cette page, que vous seul voyez.</p>
+<p class="pied">Les épisodes sont écrits par Claude avec votre propre compte Claude : chaque épisode compte dans l'utilisation de votre forfait, sans clé API. Ils sont rangés dans votre espace privé de cette page, que vous seul voyez. Les lieux sont illustrés ; vous pouvez y mettre vos propres photos dans <a href="#decors">Univers › Décors</a>.</p>
 </div>
 </section>
 
@@ -279,12 +321,25 @@ dialog .ligne{justify-content:flex-end}
 <section id="v-univers" hidden>
 <div class="page">
 <h1>L'univers</h1>
+<nav class="onglets" aria-label="Univers"><a href="#univers" aria-current="page">La bible</a><a href="#decors">Les décors et vos photos</a></nav>
 <p class="intro">La bible de la série : personnages, DEXY, les dîners, les lieux. C'est elle que Claude relit avant chaque épisode.</p>
 <div class="sommaire scroll" id="uni-som"></div>
 <div class="livret" id="uni-livret"></div>
 </div>
 </section>
 
+<section id="v-decors" hidden>
+<div class="page">
+<h1>Les décors</h1>
+<nav class="onglets" aria-label="Univers"><a href="#univers">La bible</a><a href="#decors" aria-current="page">Les décors et vos photos</a></nav>
+<p class="intro">Chaque épisode s'ouvre sur deux ou trois images de lieux. Par défaut, ce sont les illustrations plus bas. Ajoutez vos propres photos (votre appartement, vos adresses, votre visuel DEXY…) : une photo remplace l'illustration du lieu que vous lui attribuez, et une photo « autre lieu » avec une légende peut être choisie par Claude quand l'histoire y passe.</p>
+<div class="depot" id="ph-depot"><label class="btn plein">Ajouter des photos<input type="file" accept="image/*" multiple class="vh" id="ph-fichier"></label><span class="note" id="ph-note" aria-live="polite"></span></div>
+<div class="photos" id="ph-liste"></div>
+<h2 class="sous-titre">Les illustrations</h2>
+<p class="note">Dessinées pour la série. Le lieu qui a une de vos photos l'affiche à la place.</p>
+<div class="lieux" id="ph-lieux"></div>
+</div>
+</section>
 <section id="v-continuite" hidden>
 <div class="page cont">
 <h1>Continuité</h1>
@@ -348,6 +403,12 @@ Il n'est **pas parfait** : il peut être ridicule, se tromper, se faire remettre
 **Son rapport à la discrétion :** il ne parle jamais de la fortune familiale, ni de l'entreprise de son père, ni de ses amours en public. Il ne poste presque rien de personnel. Son image publique, c'est son goût, ses parfums, son élégance. Pas sa vie.
 
 **Personnel :** **Inès**, 27 ans, assistante personnelle : agenda, réservations, déplacements, invitations, logistique des dîners. Professionnelle, drôle, franche, elle a ses limites et sa propre vie. Elle connaît assez Delio pour le recadrer.
+
+**Train de vie :** Delio vit comme l'héritier d'une très grande fortune, sans jamais avoir l'air d'y penser. Ses moyens personnels lui appartiennent : une rente versée par le trust familial (de l'ordre de 4 M£ par an, estimation fictive), sa rémunération de directeur artistique et les dividendes de ses parts de DEXY. Il ne touche pas au patrimoine de ses parents, mais dépenser 100 000 £ en un après-midi n'a rien d'exceptionnel pour lui.
+- **Au quotidien :** **Marcus**, 41 ans, chauffeur et agent de sécurité (ancien militaire, flegmatique, pince-sans-rire : il voit tout et ne dit rien), au volant d'une Rolls-Royce Cullinan noire ; une gouvernante, un coach et un coiffeur qui viennent à domicile ; des fleurs fraîches livrées chaque lundi ; un dressing qui a envahi la chambre d'amis.
+- **Le shopping :** jamais en touriste. Rendez-vous privés après la fermeture sur Bond Street et Sloane Street, salons privés de Harrods, pièces mises de côté par les maisons avant tout le monde, essayages à domicile. Delio ne porte jamais ses sacs : Marcus les charge dans la voiture, ou tout est livré à Mayfair le soir même. Un après-midi ordinaire peut se terminer avec un manteau Schiaparelli, des cuissardes Saint Laurent, une montre vintage et un Birkin, pour 80 000 à 150 000 £ (estimations fictives).
+- **Les déplacements :** voiture avec chauffeur en ville ; jet privé affrété dès que la distance le justifie (le Gulfstream familial se réserve auprès du Family Office, et Alain et Odile sont prioritaires) ; hélicoptère pour la montagne ou la Côte ; suites réservées par Inès avant même qu'il ait décidé de partir.
+- **Les réflexes :** il obtient la table que personne n'obtient, appelle directement les directeurs d'hôtel, offre sans compter, règle parfois l'addition de la table voisine quand il est de bonne humeur. Ce n'est pas de l'étalage : c'est son monde, il s'y déplace naturellement.
 
 ### B3. La famille
 
@@ -447,7 +508,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 **Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **un parfum créé pour une seule personne**. Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
 
-**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
+**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Fermer une boutique de Bond Street pour un essayage privé au champagne et en ressortir avec 100 000 £ de sacs. Racheter toute une collection capsule parce qu'« elle n'irait à personne d'autre ». Faire venir un joaillier et ses écrins à 1 h du matin. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
 
 ### B9. Les lieux
 
@@ -510,12 +571,17 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
   `> **CONFESSIONNAL — CHARLOTTE**`
   `> « … »`
 - Messages du groupe : `**THE USUAL SUSPECTS** — Sebastian : …`.
-- Images de décor : balise `[[decor: … | …]]` en début de scène (voir A4 bis), 3 maximum, pour des lieux seulement, et seulement si ça aide à planter le décor. L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
+- Images de décor : balise `[[decor: … | …]]` seule sur sa ligne, au début d'une scène qui change de lieu (voir A4 bis) : 2 ou 3 par épisode, jamais plus de 3, pour des lieux seulement (jamais de personnes). Si la demande donne une liste de décors disponibles, la partie avant la barre est une clé de cette liste ; après la barre vient la légende en petites capitales (ex. `[[decor: palace | CLARIDGE'S — LONDRES]]`). L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
+- **L'addition** : après la dernière scène, chaque épisode se termine par une citation Markdown qui récapitule ses dépenses marquantes, comme un générique de fin : 3 à 6 lignes (quoi, où, qui a payé, combien) et un total, en estimations fictives, avec une pointe d'humour.
+  `> **L'ADDITION**`
+  `> - Essayage privé fermé au public, Bond Street (Delio) : 64 000 £`
+  `> - Millefeuille de 2 h du matin, pâtisserie rouverte (Noah) : 4 200 £`
+  `> **Total de l'épisode : 68 200 £**`
 - Dialogues au format théâtre (`**DELIO :** « … »`) ou intégrés au récit ; rester cohérent dans l'épisode.
 
 ### C2. La structure d'un épisode (souple, pas une checklist)
 
-1. Une ouverture dans le quotidien d'un ou plusieurs personnages.
+1. Une ouverture forte (voir C10) : le quotidien d'un ou plusieurs personnages, ou directement l'action.
 2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
 3. Des scènes en petit comité (deux ou trois personnages).
 4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
@@ -548,6 +614,8 @@ Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique
 
 On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, notes olfactives (cuir, oud, rhum, tabac blond, vanille noire, rose noire, encens, iris, ambre gris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
 
+**Le luxe se vit à chaque scène.** Delio et ses amis ne vivent jamais une journée ordinaire : pas de balade anodine, pas de métro, pas de café à emporter comme tout le monde. Même un mardi tranquille passe par une voiture avec chauffeur, un essayage privé, une table impossible à obtenir, un achat à cinq ou six chiffres (voir le train de vie, B2). On voit l'argent circuler concrètement : ce qu'on achète, où, pour combien, ce qu'on offre, ce qu'on réserve sur un coup de tête. Ce n'est jamais de la vantardise : c'est leur normalité, racontée avec humour.
+
 ### C6. Le rythme
 
 Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un épisode uniquement de réunions. Les histoires avancent **en parallèle** ; tous les personnages ne sont pas dans chaque scène, mais **aucun ne disparaît** trop longtemps. Les moments ordinaires rendent les personnages attachants.
@@ -560,7 +628,7 @@ Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un
 
 ### C7. Ton et limites
 
-- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes peuvent apparaître quand l'histoire s'y prête (pas à chaque épisode) : le désir, la tension qui monte, les baisers, la peau, les gestes, ce qu'ils se disent, la maladresse et l'humour, le lendemain matin. Elles sont écrites avec chaleur, sensualité et réalisme, sans pudeur excessive ni ton mécanique, mais **sans description crue ou anatomique** : au moment le plus explicite, la scène glisse vers l'ellipse. Toujours entre adultes consentants.
+- Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes apparaissent régulièrement quand une relation s'y prête (pas à chaque épisode). On **laisse deviner** plutôt que de montrer : la tension qui monte, un regard qui dure, le premier baiser, des mains qui hésitent puis n'hésitent plus, la chaleur, le souffle, la peau, un frisson, ce qu'ils se murmurent, la maladresse et le rire ; puis une ellipse (une porte qui se ferme, une lumière qu'on éteint, la scène qui coupe) et le lendemain matin. Des sensations plutôt que de l'anatomie : jamais de description crue. Écrit avec chaleur et réalisme, sans pudeur excessive ni ton mécanique. Toujours entre adultes consentants.
 - Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
 - Humour : piquant, jamais méprisant envers des groupes de personnes.
 - Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
@@ -575,6 +643,15 @@ Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne j
 - La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
 - **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
 - Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et le lancement du parfum, et ainsi de suite.
+
+### C10. Des épisodes qui ne se ressemblent pas
+
+Comme dans une vraie série, chaque épisode a sa couleur, et l'histoire avance d'un épisode à l'autre.
+- **Le format.** La demande donne en général un format pour ce soir (choral, une seule nuit, 24 heures de fast life, le voyage, le point de vue d'un ami, huis clos, le grand soir, Londres–New York, chacun sa version, épisode doux) : le suivre, en le combinant avec ce que le calendrier impose (si Noël tombe ce soir-là, c'est Noël raconté dans ce format).
+- **Jamais la même ouverture.** Pas toujours Delio qui se réveille à Mayfair : ouvrir sur un autre personnage, au milieu d'une action, par un message, une dispute, un départ, une arrivée, une scène de nuit.
+- **Ne pas se répéter.** La demande rappelle ce qui a été raconté récemment (ouvertures, lieux, folies) : changer de lieux, d'heures, de personnages au centre, d'événement et de folie. Une folie déjà faite ne revient pas, sauf comme running gag assumé.
+- **Des fils qui avancent.** Chaque épisode reprend les intrigues là où elles en étaient, en fait avancer au moins deux, en referme parfois une et en ouvre parfois une nouvelle. Les conséquences d'un épisode se voient dans le suivant : une dispute laisse des traces, un cadeau est porté, une promesse est tenue ou non.
+- **Des transitions nettes.** Le début de l'épisode se raccroche à la fin du précédent : on comprend combien de temps a passé et ce qui s'est passé entre-temps, en une ou deux touches, sans récapitulatif.
 </script>
 
 <script>
@@ -591,12 +668,490 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const BIBLE = $('#bible').textContent.trim();
 const REGLES = $('#regles').textContent.trim();
 
+/* ---------- Les décors illustrés ----------
+   Une petite bibliothèque d'illustrations nocturnes (SVG dessinés ici, sans aucune
+   image extérieure) : une par lieu récurrent de la série. Elles sont injectées une
+   fois dans la page sous forme de <symbol>, puis réutilisées par <use>. */
+const DECORS = [
+  // Ordre = priorité quand on cherche un décor à partir de mots (le plus précis d'abord).
+  { cle: 'dexy', nom: 'La boutique DEXY, Mount Street', mots: ['dexy', 'mount street', 'perfume shop', 'perfume boutique', 'parfumerie'] },
+  { cle: 'newyork', nom: 'Manhattan la nuit', mots: ['new york', 'manhattan', 'nyc', 'brooklyn', 'tribeca', 'soho new', 'upper east'] },
+  { cle: 'paris', nom: 'Les toits de Paris', mots: ['paris', 'vendome', 'eiffel', 'seine', 'saint-germain', 'saint germain', 'marais', 'montaigne', 'ritz paris', 'crillon', 'maison bilog'] },
+  { cle: 'grasse', nom: 'Les champs de fleurs de Grasse', mots: ['grasse', 'provence', 'rose field', 'jasmine', 'jasmin', 'champs de fleurs', 'flower field', 'lavender', 'atelier de mathilde', 'luberon'] },
+  { cle: 'montagne', nom: 'Un chalet sous la neige', mots: ['gstaad', 'courchevel', 'moritz', 'chalet', 'ski', 'snow', 'neige', 'alps', 'alpes', 'mountain', 'montagne', 'glacier', 'verbier', 'zermatt', 'megeve'] },
+  { cle: 'iles', nom: 'Maisons blanches sur la mer', mots: ['mykonos', 'paros', 'santorin', 'greece', 'grece', 'cyclades', 'ibiza', 'formentera', 'greek island'] },
+  { cle: 'riviera', nom: 'Un yacht dans la baie', mots: ['yacht', 'capri', 'saint-tropez', 'saint tropez', 'st tropez', 'monaco', 'antibes', 'riviera', 'cote d\'azur', 'amalfi', 'positano', 'cannes', 'villa', 'beach', 'plage', 'mediterran', 'sea', 'mer ', 'harbour', 'port'] },
+  { cle: 'manoir', nom: 'Un manoir dans la campagne anglaise', mots: ['cotswolds', 'manor', 'manoir', 'country house', 'countryside', 'campagne', 'estate', 'domaine', 'castle', 'chateau', 'bourgogne', 'vineyard', 'vignoble'] },
+  { cle: 'jet', nom: 'Un jet privé au crépuscule', mots: ['jet', 'plane', 'avion', 'airport', 'aeroport', 'farnborough', 'bourget', 'gulfstream', 'flight', 'tarmac', 'helicopter', 'helicoptere', 'heliport'] },
+  { cle: 'voiture', nom: 'La voiture qui attend', mots: ['car ', 'voiture', 'rolls', 'chauffeur', 'drive', 'bentley', 'maybach', 'limousine', 'cullinan'] },
+  { cle: 'club', nom: 'Une soirée en club', mots: ['club', 'party', 'soiree', 'dj', 'nightclub', 'annabel', 'launch', 'lancement', 'dance', 'disco', 'rave', 'after'] },
+  { cle: 'ephemere', nom: 'Un restaurant éphémère', mots: ['greenhouse', 'serre', 'pop-up', 'popup', 'ephemeral', 'ephemere', 'rooftop', 'toit', 'terrace', 'terrasse', 'garden', 'jardin', 'orangerie'] },
+  { cle: 'galerie', nom: 'Une galerie d\'art', mots: ['gallery', 'galerie', 'art ', 'museum', 'musee', 'auction', 'encheres', 'christie', 'sotheby', 'exhibition', 'exposition', 'serpentine', 'tate'] },
+  { cle: 'boutique', nom: 'Les vitrines de Bond Street', mots: ['bond street', 'shopping', 'harrods', 'sloane', 'boutique', 'store', 'shop', 'fashion', 'hermes', 'dior', 'chanel', 'saint laurent', 'jeweller', 'bijout', 'selfridges', 'dover street', 'fitting', 'essayage'] },
+  { cle: 'palace', nom: 'Un palace la nuit', mots: ['claridge', 'connaught', 'lanesborough', 'ritz', 'savoy', 'dorchester', 'hotel', 'palace', 'lobby', 'suite', 'mandarin', 'four seasons', 'rosewood', 'bulgari'] },
+  { cle: 'diner', nom: 'Une table de dîner privé', mots: ['dinner', 'diner', 'table', 'restaurant', 'chef', 'banquet', 'salle a manger', 'dining', 'supper', 'souper', 'brunch', 'dejeuner', 'lunch'] },
+  { cle: 'noel', nom: 'Mayfair à Noël', mots: ['christmas', 'noel', 'xmas', 'reveillon', 'new year', 'nouvel an', 'decembre'] },
+  { cle: 'appartement', nom: 'L\'appartement de Mayfair', mots: ['apartment', 'appartement', 'salon', 'living room', 'flat', 'penthouse', 'bedroom', 'chambre', 'home', 'maison de delio', 'dressing'] },
+  { cle: 'mayfair', nom: 'Une rue de Mayfair la nuit', mots: ['mayfair', 'london', 'londres', 'berkeley', 'street', 'rue', 'square', 'lse', 'knightsbridge', 'chelsea', 'belgravia', 'notting'] },
+  { cle: 'ornement', nom: 'Un ornement doré', mots: [] }
+];
+
+const VIGNETTES = (() => {
+  const r1 = n => Math.round(n * 10) / 10;
+  // Petit générateur pseudo-aléatoire déterministe : les dessins sont identiques à chaque visite.
+  function alea(g) { let s = g; return () => ((s = (s * 16807) % 2147483647) / 2147483647); }
+  const R = (x, y, w, h, f, x2 = '') => `<rect x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" fill="${f}"${x2}/>`;
+  const C = (x, y, r, f, x2 = '') => `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="${f}"${x2}/>`;
+  const P = (d, f, x2 = '') => `<path d="${d}" fill="${f}"${x2}/>`;
+  const ciel = id => `<rect width="800" height="240" fill="url(#${id})"/>`;
+  const halo = (x, y, r, id = 'vg-halo', o = 1) => `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(r)}" fill="url(#${id})" opacity="${o}"/>`;
+  const lune = (x, y, r) => halo(x, y, r * 5, 'vg-halo-lune') + C(x, y, r, '#f3e7c9') + C(x - r * .3, y - r * .2, r * .22, '#e4d4b0', ' opacity=".6"');
+  function etoiles(n, g, ymax = 130, xmin = 0, xmax = 800) {
+    const a = alea(g); let s = '';
+    for (let i = 0; i < n; i++) s += C(xmin + a() * (xmax - xmin), a() * ymax, a() * 1.1 + .35, '#f6ecd6', ` opacity="${r1(a() * .6 + .25)}"`);
+    return s;
+  }
+  // Une grille de fenêtres, certaines allumées.
+  function fenetres(x, y, cols, rows, w, h, gx, gy, taux, g, allume = '#f2c46d', eteint = '#24161b') {
+    const a = alea(g); let s = '';
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+      const on = a() < taux;
+      s += R(x + i * (w + gx), y + j * (h + gy), w, h, on ? allume : eteint, on ? ` opacity="${r1(.75 + a() * .25)}"` : '');
+    }
+    return s;
+  }
+  function lampadaire(x, sol, h = 72) {
+    return halo(x, sol - h, 46) + R(x - 1.5, sol - h, 3, h, '#0b0608') + R(x - 6, sol - 4, 12, 4, '#0b0608')
+      + P(`M${x - 7} ${sol - h - 2} L${x + 7} ${sol - h - 2} L${x + 5} ${sol - h - 16} L${x - 5} ${sol - h - 16} Z`, '#ffd98c')
+      + P(`M${x - 8} ${sol - h - 16} L${x + 8} ${sol - h - 16} L${x} ${sol - h - 23} Z`, '#0b0608');
+  }
+  // Rangée de maisons géorgiennes (Mayfair).
+  function maisons(g, sol, noel = false) {
+    const a = alea(g); let s = '', x = -20, k = 0;
+    while (x < 820) {
+      const w = 118 + a() * 34, h = 112 + a() * 28, top = sol - h, col = k % 2 ? '#1d1117' : '#231419';
+      s += R(x, top, w, h, col) + R(x - 2, top, w + 4, 5, '#33222a') + R(x, top + 30, w, 2, '#2c1c22');
+      s += R(x + w * .2, top - 14, 10, 14, '#1a0f14') + R(x + w * .7, top - 18, 12, 18, '#1a0f14');
+      s += fenetres(x + 14, top + 10, 3, 1, (w - 52) / 3, 12, 12, 0, .45, g + k * 7);
+      s += fenetres(x + 14, top + 34, 3, 2, (w - 52) / 3, 20, 12, 8, .55, g + k * 13);
+      const pd = x + w / 2 - 9;
+      s += R(pd, sol - 26, 18, 26, '#0c0608') + P(`M${pd} ${sol - 26} A9 9 0 0 1 ${pd + 18} ${sol - 26} Z`, '#f2c46d', ' opacity=".8"');
+      if (noel) s += C(pd + 9, sol - 16, 6, 'none', ' stroke="#2f5a34" stroke-width="3"') + R(pd + 7, sol - 11, 4, 4, '#b3293a');
+      x += w; k++;
+    }
+    for (let i = 0; i < 800; i += 7) s += R(i, sol - 12, 1.2, 12, '#070405');
+    s += R(0, sol - 12, 800, 1.5, '#070405');
+    return s;
+  }
+  function arbre(x, y, r, g, f = '#0b0709') {
+    const a = alea(g); let s = R(x - 3, y, 6, 240 - y, f);
+    for (let i = 0; i < 9; i++) s += C(x + (a() - .5) * r * 1.6, y - a() * r * 1.2, r * (.45 + a() * .35), f);
+    return s;
+  }
+  function sapin(x, sol, h, neige = true) {
+    let s = R(x - 2, sol - 8, 4, 8, '#140d0a');
+    for (let i = 0; i < 3; i++) {
+      const y0 = sol - 6 - i * h * .28, w = h * (.42 - i * .1);
+      s += P(`M${x - w} ${y0} L${x} ${y0 - h * .45} L${x + w} ${y0} Z`, '#0c1a20');
+      if (neige) s += P(`M${x - w * .55} ${y0 - h * .2} L${x} ${y0 - h * .45} L${x + w * .55} ${y0 - h * .2} Q${x} ${y0 - h * .3} ${x - w * .55} ${y0 - h * .2} Z`, '#dfe7f2', ' opacity=".85"');
+    }
+    return s;
+  }
+  function voitureProfil(x, sol, e = 1, couleur = '#0c0709') {
+    // Grande berline-SUV de luxe, vue de profil, avant vers la gauche.
+    const t = (px, py) => `${r1(x + px * e)} ${r1(sol + py * e)}`;
+    const corps = `M${t(0, -14)} L${t(0, -32)} Q${t(2, -40)} ${t(18, -42)} L${t(98, -46)} L${t(140, -76)} L${t(273, -78)} Q${t(298, -76)} ${t(308, -50)} L${t(324, -44)} Q${t(328, -40)} ${t(328, -28)} L${t(326, -12)} L${t(296, -10)} A${26 * e} ${26 * e} 0 0 0 ${t(244, -10)} L${t(86, -10)} A${26 * e} ${26 * e} 0 0 0 ${t(34, -10)} L${t(8, -10)} Z`;
+    let s = P(corps, couleur);
+    s += P(`M${t(104, -48)} L${t(142, -72)} L${t(200, -73)} L${t(200, -48)} Z`, '#1c2232') + P(`M${t(206, -48)} L${t(206, -73)} L${t(270, -74)} Q${t(290, -72)} ${t(298, -50)} Z`, '#1c2232');
+    s += P(`M${t(12, -36)} L${t(320, -40)}`, 'none', ` stroke="#c9a45c" stroke-width="${r1(1 * e)}" opacity=".8"`);
+    s += R(x, sol - 38 * e, 7 * e, 20 * e, '#b9b2a4') + R(x + 1 * e, sol - 37 * e, 8 * e, 6 * e, '#fff3d6');
+    for (const cx of [60, 270]) s += C(x + cx * e, sol - 8 * e, 22 * e, '#050304') + C(x + cx * e, sol - 8 * e, 13 * e, 'none', ` stroke="#7a7680" stroke-width="${r1(2.5 * e)}"`) + C(x + cx * e, sol - 8 * e, 3 * e, '#7a7680');
+    return s;
+  }
+  function flaconMini(x, y, h) {
+    const w = h * .45;
+    return R(x, y + h * .28, w, h * .72, 'url(#vg-flacon)', ` rx="${r1(w * .12)}"`) + R(x + w * .28, y + h * .18, w * .44, h * .1, '#c9a45c') + R(x + w * .22, y, w * .56, h * .2, '#efe5d2', ` rx="${r1(w * .08)}"`);
+  }
+
+  const S = {
+    mayfair() {
+      return ciel('vg-nuit') + etoiles(45, 11, 90) + lune(668, 38, 14) + maisons(21, 204) + arbre(70, 128, 44, 5)
+        + R(0, 204, 800, 36, 'url(#vg-sol)') + lampadaire(250, 204) + lampadaire(560, 204)
+        + R(238, 206, 24, 34, 'url(#vg-reflet)', ' opacity=".5"') + R(548, 206, 24, 34, 'url(#vg-reflet)', ' opacity=".5"');
+    },
+    noel() {
+      let s = ciel('vg-nuit') + etoiles(25, 12) + maisons(33, 204, true) + R(0, 204, 800, 36, '#2a2430') + R(0, 204, 800, 5, '#d8dbe6', ' opacity=".5"');
+      const a = alea(77);
+      for (let k = 0; k < 3; k++) {
+        const y0 = 40 + k * 16;
+        s += P(`M0 ${y0} Q200 ${y0 + 40} 400 ${y0} T800 ${y0}`, 'none', ' stroke="#2a1a1e" stroke-width="1"');
+        for (let i = 0; i <= 40; i++) { const t = i / 40, x = t * 800, y = y0 + 40 * Math.sin(Math.PI * ((t * 2) % 1)) * .5; s += C(x, y + 1, 1.6, '#ffd98c', ` opacity="${r1(.5 + a() * .5)}"`); }
+      }
+      s += halo(400, 140, 110, 'vg-halo', .8);
+      for (let i = 0; i < 4; i++) { const w = 70 - i * 15, y0 = 204 - i * 30; s += P(`M${400 - w} ${y0} L400 ${y0 - 52} L${400 + w} ${y0} Z`, '#0f2a1c'); }
+      for (let i = 0; i < 70; i++) { const yy = 92 + a() * 108, half = (204 - yy) * .55; s += C(400 + (a() * 2 - 1) * half * .9, yy, 1.8, a() < .8 ? '#ffd98c' : '#e05a6a'); }
+      s += halo(400, 86, 26, 'vg-halo-blanc') + P('M400 76 L403 84 L411 85 L405 90 L407 98 L400 94 L393 98 L395 90 L389 85 L397 84 Z', '#ffe7a8');
+      for (let i = 0; i < 120; i++) s += C(a() * 800, a() * 240, a() * 1.4 + .4, '#ffffff', ` opacity="${r1(a() * .6 + .2)}"`);
+      return s;
+    },
+    appartement() {
+      let s = R(0, 0, 800, 240, '#26101a');
+      for (let x = 20; x < 800; x += 90) s += R(x, 20, 70, 160, 'none', ' stroke="#3a1a26" stroke-width="2"');
+      for (const wx of [70, 560]) {
+        s += R(wx, 22, 170, 176, 'url(#vg-vitre-nuit)') + etoiles(14, wx, 80, wx, wx + 170);
+        const a = alea(wx + 3);
+        for (let i = 0; i < 60; i++) s += C(wx + a() * 170, 150 + a() * 46, .9 + a(), a() < .85 ? '#f2c46d' : '#e05a6a', ` opacity="${r1(.4 + a() * .6)}"`);
+        s += R(wx + 83, 22, 4, 176, '#c9a45c', ' opacity=".55"') + R(wx, 100, 170, 3, '#c9a45c', ' opacity=".55"') + R(wx - 4, 18, 178, 6, '#c9a45c', ' opacity=".7"');
+        s += P(`M${wx - 30} 10 L${wx + 18} 10 Q${wx + 4} 110 ${wx + 26} 212 L${wx - 30} 212 Z`, 'url(#vg-velours)') + P(`M${wx + 200} 10 L${wx + 152} 10 Q${wx + 166} 110 ${wx + 144} 212 L${wx + 200} 212 Z`, 'url(#vg-velours)');
+      }
+      s += R(0, 198, 800, 42, '#120609') + P('M210 240 Q400 196 590 240 Z', '#3b1420', ' opacity=".8"');
+      s += halo(400, 52, 120, 'vg-halo', .7) + R(399, 0, 2, 30, '#c9a45c');
+      s += P('M352 44 Q400 78 448 44', 'none', ' stroke="#c9a45c" stroke-width="2.5"') + P('M368 40 Q400 62 432 40', 'none', ' stroke="#c9a45c" stroke-width="2"') + P('M392 30 L408 30 L404 52 L396 52 Z', '#c9a45c');
+      for (const [cx, cy] of [[352, 42], [368, 38], [384, 50], [416, 50], [432, 38], [448, 42], [400, 56]]) s += halo(cx, cy, 9, 'vg-halo-blanc') + C(cx, cy, 2.4, '#fff1c8');
+      s += P('M282 206 L282 168 Q282 150 300 150 L500 150 Q518 150 518 168 L518 206 Z', '#5e1222') + R(272, 166, 24, 42, '#6e1628', ' rx="8"') + R(504, 166, 24, 42, '#6e1628', ' rx="8"') + R(290, 176, 220, 26, '#7a1a2c', ' rx="6"');
+      s += R(340, 214, 120, 8, '#c9a45c', ' opacity=".9"') + R(346, 222, 6, 18, '#3a2a18') + R(448, 222, 6, 18, '#3a2a18');
+      for (const cx of [368, 392, 432]) s += halo(cx, 200, 24) + R(cx - 3, 202, 6, 12, '#f1e6d0') + P(`M${cx} 192 Q${cx + 3} 198 ${cx} 202 Q${cx - 3} 198 ${cx} 192 Z`, '#ffcc66');
+      s += R(686, 186, 60, 6, '#c9a45c') + R(712, 192, 8, 48, '#2a1a12') + halo(716, 166, 38, 'vg-halo', .6) + flaconMini(708, 150, 36);
+      return s;
+    },
+    dexy() {
+      let s = R(0, 0, 800, 240, 'url(#vg-laque)');
+      for (let x = 40; x < 800; x += 80) s += R(x, 0, 1.2, 200, '#c9a45c', ' opacity=".28"');
+      for (const px of [120, 280, 520, 680]) s += R(px, 0, 1.5, 34, '#c9a45c', ' opacity=".6"') + P(`M${px - 14} 46 Q${px} 26 ${px + 14} 46 Z`, '#c9a45c') + halo(px, 58, 70, 'vg-halo', .5);
+      s += R(300, 96, 200, 92, '#1a0a0c') + R(300, 96, 200, 92, 'url(#vg-bar)', ' opacity=".85"');
+      for (const y of [120, 150, 178]) { s += R(304, y, 192, 2, '#c9a45c', ' opacity=".8"'); const a = alea(y); for (let x = 312; x < 490; x += 11) s += R(x, y - 10 - a() * 8, 6, 10 + a() * 8, a() < .5 ? '#ffb85a' : '#7a2a1a', ' opacity=".85"'); }
+      s += `<text x="400" y="78" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="34" letter-spacing="12" fill="url(#g-or)">DEXY</text>`;
+      for (const [x0, x1] of [[30, 270], [530, 770]]) for (const y of [86, 136]) { s += R(x0, y, x1 - x0, 3, '#c9a45c', ' opacity=".75"'); for (let x = x0 + 12; x < x1 - 14; x += 30) s += flaconMini(x, y - 30, 30); }
+      s += R(0, 188, 800, 52, '#090405');
+      for (const [x, w] of [[36, 230], [534, 230]]) {
+        s += R(x, 160, w, 30, 'url(#vg-cuir)', ' rx="10"') + R(x - 4, 186, w + 8, 22, 'url(#vg-cuir)', ' rx="8"');
+        for (let i = x + 18; i < x + w - 10; i += 26) s += C(i, 172, 1.8, '#3a060c');
+      }
+      s += R(0, 208, 800, 32, 'url(#vg-reflet-rouge)', ' opacity=".45"');
+      return s;
+    },
+    club() {
+      let s = R(0, 0, 800, 240, '#07030a') + R(0, 0, 800, 240, 'url(#vg-brume)');
+      const a = alea(5);
+      for (const [x0, x1, c] of [[120, -40, 'vg-faisceau'], [250, 180, 'vg-faisceau-or'], [330, 520, 'vg-faisceau'], [470, 300, 'vg-faisceau'], [560, 760, 'vg-faisceau-or'], [690, 860, 'vg-faisceau']]) s += P(`M${x0 - 4} 0 L${x0 + 4} 0 L${x1 + 50} 240 L${x1 - 50} 240 Z`, `url(#${c})`, ' opacity=".8"');
+      s += halo(400, 40, 60, 'vg-halo-blanc', .7) + C(400, 40, 15, '#b8b4c0');
+      for (let i = -12; i <= 12; i += 6) s += P(`M${400 + i} 25 Q${400 + i * 1.3} 40 ${400 + i} 55`, 'none', ' stroke="#57535e" stroke-width=".8"') + R(385, 40 + i * .9, 30, .8, '#57535e');
+      for (let i = 0; i < 90; i++) s += C(a() * 800, a() * 200, a() * 1.6 + .3, a() < .5 ? '#ff6a7f' : '#ffd27a', ` opacity="${r1(a() * .7 + .2)}"`);
+      s += R(0, 196, 800, 44, '#0a050b');
+      for (let i = -8; i <= 8; i++) s += P(`M400 196 L${400 + i * 110} 240`, 'none', ' stroke="#c9a45c" stroke-width=".6" opacity=".35"');
+      for (const y of [204, 216, 232]) s += R(0, y, 800, .6, '#c9a45c', ' opacity=".3"');
+      s += P('M300 214 L318 160 L482 160 L500 214 Z', '#0d0710') + R(318, 158, 164, 3, '#c9a45c');
+      s += `<text x="400" y="196" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="24" letter-spacing="9" fill="#ff4d6a" opacity=".95">DEXY</text>`;
+      s += halo(400, 188, 70, 'vg-halo-rouge', .6);
+      for (const cx of [352, 448]) s += P(`M${cx - 18} 160 L${cx + 18} 160 L${cx + 14} 152 L${cx - 14} 152 Z`, '#1a1220');
+      s += P('M0 200 Q200 180 400 200 T800 196 L800 240 L0 240 Z', '#d9cbe0', ' opacity=".06"');
+      return s;
+    },
+    palace() {
+      let s = ciel('vg-nuit') + etoiles(30, 3, 80);
+      s += R(60, 70, 120, 136, '#170d11') + R(620, 70, 120, 136, '#170d11') + fenetres(72, 82, 5, 5, 14, 16, 8, 10, .4, 9) + fenetres(632, 82, 5, 5, 14, 16, 8, 10, .4, 19);
+      s += R(180, 44, 440, 162, '#1f1317') + R(240, 26, 320, 20, '#1f1317') + R(300, 12, 200, 16, '#1f1317') + R(180, 44, 440, 3, '#c9a45c', ' opacity=".6"') + R(240, 26, 320, 2, '#c9a45c', ' opacity=".6"');
+      for (let x = 196; x < 610; x += 44) s += R(x, 50, 3, 112, '#2c1c22');
+      s += fenetres(205, 58, 9, 4, 20, 18, 24, 10, .62, 29);
+      for (const fx of [270, 400, 530]) s += R(fx - 1, 0, 2, 28, '#3a2a30') + P(`M${fx + 1} 2 L${fx + 26} 6 L${fx + 24} 14 L${fx + 1} 12 Z`, fx === 400 ? '#c9a45c' : '#8e1f2c');
+      s += halo(400, 196, 110, 'vg-halo', .9) + R(362, 160, 76, 46, '#ffcf80', ' opacity=".85"') + R(398, 160, 4, 46, '#3a2416');
+      s += P('M332 160 L468 160 L476 170 L324 170 Z', '#0d0709') + R(324, 168, 152, 2, '#c9a45c');
+      for (let x = 334; x <= 466; x += 12) s += C(x, 173, 1.6, '#ffe2a0');
+      for (const tx of [326, 474]) s += R(tx - 6, 192, 12, 14, '#2a1a12') + C(tx, 182, 11, '#0f1d12');
+      s += R(0, 206, 800, 34, 'url(#vg-sol)') + R(352, 208, 96, 32, 'url(#vg-reflet)', ' opacity=".55"');
+      s += voitureProfil(90, 220, .62) + voitureProfil(520, 222, .66, '#120a0d');
+      return s;
+    },
+    diner() {
+      let s = R(0, 0, 800, 240, '#1f0d15');
+      for (const [x, w, h, c] of [[60, 120, 74, '#5a1a24'], [250, 90, 60, '#2a3a4a'], [470, 90, 60, '#6b4a1a'], [630, 120, 74, '#3a1a3a']]) {
+        s += R(x - 6, 14, w + 12, h + 12, 'url(#g-or)', ' opacity=".85"') + R(x, 20, w, h, c);
+        s += C(x + w * .35, 20 + h * .45, h * .25, '#e0b878', ' opacity=".35"') + R(x + w * .55, 20 + h * .3, w * .3, h * .5, '#0d0508', ' opacity=".4"');
+      }
+      for (const sx of [210, 590]) s += halo(sx, 60, 40) + R(sx - 2, 52, 4, 16, '#c9a45c') + P(`M${sx} 40 Q${sx + 3} 46 ${sx} 52 Q${sx - 3} 46 ${sx} 40 Z`, '#ffcc66');
+      s += P('M250 118 L550 118 L790 240 L10 240 Z', 'url(#vg-nappe)');
+      s += P('M250 118 L10 240 L0 240 L0 200 L236 118 Z', '#140810') + P('M550 118 L790 240 L800 240 L800 200 L564 118 Z', '#140810');
+      for (let i = 0; i < 6; i++) {
+        const t = i / 5.5, y = 124 + t * t * 110, hw = 150 + (y - 118) * 1.97, e = .35 + t * .9;
+        for (const sg of [-1, 1]) {
+          const px = 400 + sg * hw * .78;
+          s += `<ellipse cx="${r1(px)}" cy="${r1(y + 4 * e)}" rx="${r1(17 * e)}" ry="${r1(5 * e)}" fill="#fbf6ec" stroke="#c9a45c" stroke-width="${r1(.8 * e)}"/>`;
+          s += R(px + sg * -26 * e, y - 1 * e, 8 * e, 6 * e, '#f3ead8') + C(px + sg * -22 * e, y + 2 * e, 1.6 * e, '#8e1f2c');
+          s += P(`M${r1(px + sg * 22 * e - 4 * e)} ${r1(y - 12 * e)} L${r1(px + sg * 22 * e + 4 * e)} ${r1(y - 12 * e)} L${r1(px + sg * 22 * e)} ${r1(y - 3 * e)} Z`, '#d6e0ea', ' opacity=".55"') + R(px + sg * 22 * e - .4 * e, y - 3 * e, .8 * e, 6 * e, '#d6e0ea', ' opacity=".55"');
+        }
+        s += halo(400 - 40 * e, y - 16 * e, 30 * e, 'vg-halo', .8) + halo(400 + 40 * e, y - 16 * e, 30 * e, 'vg-halo', .8);
+        for (const cx of [400 - 40 * e, 400 + 40 * e]) s += R(cx - 2 * e, y - 16 * e, 4 * e, 16 * e, '#f6eedc') + P(`M${r1(cx)} ${r1(y - 26 * e)} Q${r1(cx + 3 * e)} ${r1(y - 20 * e)} ${r1(cx)} ${r1(y - 16 * e)} Q${r1(cx - 3 * e)} ${r1(y - 20 * e)} ${r1(cx)} ${r1(y - 26 * e)} Z`, '#ffcc66');
+        if (i % 2) { const a = alea(i * 31); for (let k = 0; k < 7; k++) s += C(400 + (a() - .5) * 26 * e, y - 6 * e - a() * 8 * e, 3.2 * e, a() < .6 ? '#f4efe6' : '#a3172a'); }
+      }
+      for (const [x, y, e] of [[150, 170, .8], [650, 170, .8], [60, 214, 1.1], [740, 214, 1.1]]) s += R(x - 14 * e, y - 40 * e, 28 * e, 60 * e, '#0b0508', ` rx="${r1(10 * e)}"`);
+      return s;
+    },
+    ephemere() {
+      let s = ciel('vg-nuit') + etoiles(50, 41, 110) + lune(120, 40, 12);
+      s += arbre(60, 120, 50, 8) + arbre(740, 110, 56, 9) + R(0, 200, 800, 40, '#0b0809');
+      s += halo(400, 150, 230, 'vg-halo', .55);
+      const corps = 'M210 204 L210 112 L400 52 L590 112 L590 204 Z';
+      s += P(corps, 'url(#vg-serre)', ' opacity=".92"');
+      for (let x = 226; x < 590; x += 32) s += R(x, 112, 1.6, 92, '#e8dcc2', ' opacity=".5"');
+      for (let y = 136; y < 204; y += 24) s += R(210, y, 380, 1.4, '#e8dcc2', ' opacity=".45"');
+      for (let k = 1; k < 7; k++) { const x = 210 + k * 63.3, yt = 112 - (63.3 * Math.min(k, 6 - k + 0)) * 0; s += P(`M${r1(x)} ${k <= 3 ? r1(112 - k * 20) : r1(112 - (6 - k) * 20)} L${r1(x)} 112`, 'none', ' stroke="#e8dcc2" stroke-width="1.4" opacity=".5"'); }
+      s += P(corps, 'none', ' stroke="#efe3c8" stroke-width="3" opacity=".8"');
+      const a = alea(3);
+      for (const y0 of [118, 140]) { s += P(`M214 ${y0} Q400 ${y0 + 30} 586 ${y0}`, 'none', ' stroke="#3a2a1a" stroke-width=".8"'); for (let i = 0; i <= 24; i++) { const t = i / 24, x = 214 + t * 372, y = y0 + 30 * 2 * t * (1 - t) * 1; s += C(x, y + 1.5, 1.8, '#fff2c4', ` opacity="${r1(.6 + a() * .4)}"`); } }
+      s += R(260, 178, 280, 6, '#f3ead8') + R(270, 184, 4, 20, '#3a2418') + R(526, 184, 4, 20, '#3a2418');
+      for (let x = 280; x < 530; x += 30) s += halo(x, 170, 12, 'vg-halo', .9) + C(x, 172, 2, '#fff1c8');
+      for (const px of [228, 572]) s += C(px, 186, 16, '#1d3a22') + C(px + 8, 176, 12, '#24462a');
+      for (const lx of [170, 250, 550, 630]) s += halo(lx, 212, 16) + R(lx - 3, 208, 6, 8, '#ffd98c');
+      return s;
+    },
+    boutique() {
+      let s = ciel('vg-nuit-bleue') + etoiles(20, 8, 40);
+      const largeurs = [150, 170, 140, 180, 160];
+      let x = 0, k = 0;
+      for (const w of largeurs) {
+        s += R(x, 30 + (k % 2) * 10, w, 180, k % 2 ? '#2a1d22' : '#241820') + R(x, 30 + (k % 2) * 10, w, 4, '#3a2a30');
+        s += fenetres(x + 16, 50 + (k % 2) * 10, 3, 2, (w - 56) / 3, 22, 12, 12, .5, 50 + k);
+        s += R(x + 6, 108, w - 12, 12, '#0a0507') + R(x + 6, 118, w - 12, 2, '#c9a45c') + R(x + w / 2 - 22, 110, 44, 3, '#c9a45c', ' opacity=".8"');
+        s += R(x + 12, 124, w - 24, 80, 'url(#vg-vitrine)', ' opacity=".9"') + R(x + w / 2 - 1, 124, 2, 80, '#3a2416', ' opacity=".6"');
+        const cx = x + w / 2, a = alea(k + 90);
+        if (k % 3 === 0) s += P(`M${cx - 42} 196 L${cx - 30} 150 L${cx - 24} 146 L${cx - 18} 150 L${cx - 6} 196 Z`, '#1a0b10') + C(cx - 24, 141, 4, '#1a0b10') + P(`M${cx + 10} 196 Q${cx + 22} 168 ${cx + 34} 196 Z`, '#5a1222') + P(`M${cx + 14} 176 Q${cx + 22} 160 ${cx + 30} 176`, 'none', ' stroke="#2a0a10" stroke-width="2"');
+        else if (k % 3 === 1) for (let i = 0; i < 3; i++) { const bx = x + 26 + i * (w - 52) / 3 + a() * 6; s += R(bx, 172, 26, 22, ['#8e1f2c', '#e9c27a', '#1d1015'][i], ' rx="3"') + P(`M${bx + 6} 172 Q${bx + 13} 158 ${bx + 20} 172`, 'none', ' stroke="#2a1a12" stroke-width="2"'); }
+        else s += P(`M${cx - 30} 196 L${cx - 20} 140 L${cx - 10} 136 L${cx} 140 L${cx + 12} 196 Z`, '#e9dcc5') + C(cx - 10, 130, 4.5, '#e9dcc5') + R(cx + 20, 182, 22, 12, '#c9a45c', ' rx="2"');
+        x += w; k++;
+      }
+      const a = alea(42);
+      for (const y0 of [22, 34]) for (let i = 0; i <= 60; i++) { const t = i / 60, xx = t * 800, yy = y0 + 18 * Math.sin(Math.PI * ((t * 4) % 1)); s += C(xx, yy, 1.5, '#fff0c0', ` opacity="${r1(.5 + a() * .5)}"`); }
+      s += R(0, 206, 800, 34, 'url(#vg-sol)');
+      for (let xx = 30; xx < 800; xx += 160) s += R(xx, 208, 110, 32, 'url(#vg-reflet)', ' opacity=".35"');
+      return s;
+    },
+    voiture() {
+      let s = ciel('vg-nuit') + etoiles(30, 61, 70);
+      s += R(0, 70, 140, 140, '#170d12') + R(140, 96, 120, 114, '#1b1015') + R(600, 80, 200, 130, '#170d12') + fenetres(14, 84, 5, 4, 16, 18, 10, 12, .4, 71) + fenetres(616, 94, 7, 4, 16, 18, 10, 12, .35, 73);
+      s += lampadaire(600, 206, 84) + R(0, 206, 800, 34, 'url(#vg-sol)');
+      s += P('M236 170 L0 140 L0 215 Z', 'url(#vg-phare)');
+      s += `<g transform="translate(0 412) scale(1 -1)" opacity=".16">${voitureProfil(232, 206, 1)}</g>`;
+      s += voitureProfil(232, 206, 1) + halo(236, 170, 26, 'vg-halo-blanc', .9);
+      return s;
+    },
+    jet() {
+      let s = ciel('vg-crep') + halo(640, 190, 150, 'vg-halo', .9) + C(640, 192, 34, '#ffd27a', ' opacity=".95"');
+      for (const [x, y, w] of [[90, 60, 220], [420, 40, 180], [560, 100, 260]]) s += `<ellipse cx="${x}" cy="${y}" rx="${w / 2}" ry="5" fill="#3a1a3a" opacity=".55"/>`;
+      s += R(40, 150, 18, 44, '#1a0f1a') + R(34, 142, 30, 10, '#1a0f1a') + R(660, 170, 140, 24, '#1a0f1a') + P('M660 170 Q730 150 800 170 Z', '#1a0f1a');
+      s += R(0, 192, 800, 48, '#120a12');
+      for (let i = 0; i < 26; i++) { const t = i / 25, x = 400 + (t - .5) * 900 * (.4 + t * .6); s += C(r1(x), 196 + t * 40, 1 + t * 1.6, i % 3 ? '#ffcf70' : '#7fb0ff', ' opacity=".8"'); }
+      s += `<ellipse cx="420" cy="196" rx="220" ry="5" fill="#000" opacity=".45"/>`;
+      s += P('M210 150 Q206 138 222 136 L560 132 Q610 132 628 146 Q634 152 626 158 Q606 166 560 166 L236 166 Q212 164 210 150 Z', 'url(#vg-fuselage)');
+      s += P('M226 138 L198 82 L222 80 L268 136 Z', 'url(#vg-fuselage)') + P('M186 82 L246 78 L246 84 L190 88 Z', '#cfc8c2');
+      s += `<ellipse cx="282" cy="132" rx="32" ry="9" fill="#d9d2cc"/>` + R(250, 128, 10, 8, '#8f8794');
+      s += P('M380 160 L470 160 L500 176 L420 172 Z', '#7d7480');
+      for (let x = 330; x < 560; x += 19) s += `<ellipse cx="${x}" cy="147" rx="4.2" ry="5" fill="#ffd98c"/>`;
+      s += P('M598 140 Q612 140 622 148 L600 148 Z', '#1c2232');
+      s += R(538, 140, 14, 26, '#ffd98c', ' opacity=".9"');
+      s += P('M540 166 L552 166 L600 200 L586 200 Z', '#d9d2cc');
+      for (let i = 1; i < 6; i++) s += R(540 + i * 9.5, 166 + i * 5.7, 12, 1.2, '#8f8794');
+      s += P('M586 200 L602 200 L700 238 L668 238 Z', '#a3172a');
+      for (const gx of [300, 470]) s += R(gx - 1, 166, 2, 22, '#4a4450') + C(gx, 190, 5, '#0a0608');
+      return s;
+    },
+    paris() {
+      let s = ciel('vg-nuit-bleue') + etoiles(55, 23, 120) + lune(140, 44, 13);
+      s += halo(560, 120, 150, 'vg-halo', .5);
+      s += P('M560 18 L565 40 L569 90 L575 90 L575 95 L571 95 L584 140 L593 140 L593 146 L588 146 L630 205 L600 205 Q560 158 520 205 L490 205 L532 146 L527 146 L527 140 L536 140 L549 95 L545 95 L545 90 L551 90 L555 40 Z', 'url(#vg-tour)');
+      for (let y = 46; y < 200; y += 9) s += R(520 - (y - 40) * .15, y, 80 + (y - 40) * .3, .7, '#5a3410', ' opacity=".5"');
+      s += R(559.5, 4, 1, 16, '#ffd98c') + halo(560, 8, 16, 'vg-halo-blanc');
+      const a = alea(55);
+      for (let i = 0; i < 40; i++) { const y = 30 + a() * 170, half = 4 + (y - 30) * .32; s += C(560 + (a() * 2 - 1) * half, y, .9, '#ffffff', ` opacity="${r1(.5 + a() * .5)}"`); }
+      let x = -10, k = 0;
+      while (x < 810) {
+        const w = 90 + a() * 50, top = 150 + a() * 22;
+        s += P(`M${r1(x)} ${r1(top + 18)} L${r1(x + 10)} ${r1(top)} L${r1(x + w - 10)} ${r1(top)} L${r1(x + w)} ${r1(top + 18)} Z`, '#2c3042');
+        for (let i = x + 16; i < x + w - 16; i += 22) s += R(i, top + 5, 8, 10, a() < .4 ? '#f2c46d' : '#141826');
+        s += R(x + w * .25, top - 12, 8, 12, '#23263a') + R(x + w * .7, top - 9, 6, 9, '#23263a');
+        s += R(x, top + 18, w, 240 - top, k % 2 ? '#3a2e2c' : '#332827');
+        s += fenetres(x + 10, top + 26, Math.floor((w - 20) / 20), 3, 10, 16, 10, 8, .45, 300 + k, '#f2c46d', '#1e1718');
+        for (let j = 0; j < 3; j++) s += R(x + 6, top + 44 + j * 24, w - 12, 1.2, '#0f0a0b');
+        x += w + 2; k++;
+      }
+      return s;
+    },
+    grasse() {
+      let s = ciel('vg-dore') + halo(620, 132, 140, 'vg-halo', .9) + C(620, 134, 26, '#ffe1a0');
+      s += P('M0 128 Q120 104 260 120 T540 112 T800 124 L800 240 L0 240 Z', '#8a5a6e', ' opacity=".8"');
+      s += P('M0 146 Q160 122 330 140 T640 134 T800 144 L800 240 L0 240 Z', '#5f3a4e');
+      s += P('M0 160 Q200 150 400 156 T800 158 L800 240 L0 240 Z', '#3b2a22');
+      s += R(206, 128, 70, 26, '#c9a27a') + P('M200 130 L241 112 L282 130 Z', '#8a4a33') + R(220, 136, 9, 11, '#ffcf70') + R(252, 136, 9, 11, '#ffcf70') + halo(240, 140, 34, 'vg-halo', .6);
+      const a = alea(17);
+      for (let k = -14; k <= 14; k++) {
+        const xb = 400 + k * 62;
+        for (let i = 0; i < 18; i++) {
+          const t = (i + a() * .4) / 18, y = 158 + t * 82, x = 400 + (xb - 400) * t + (a() - .5) * 3;
+          s += C(x, y, .6 + t * 4.2, a() < .55 ? '#e07a9a' : a() < .5 ? '#c8506e' : '#3d5a32', ` opacity="${r1(.6 + t * .4)}"`);
+        }
+      }
+      for (const [cx, h] of [[120, 72], [146, 58], [700, 80], [724, 60]]) s += P(`M${cx} ${160 - h} Q${cx + 9} ${160 - h * .5} ${cx + 6} 160 L${cx - 6} 160 Q${cx - 9} ${160 - h * .5} ${cx} ${160 - h} Z`, '#1f2a1c');
+      return s;
+    },
+    montagne() {
+      let s = ciel('vg-hiver') + etoiles(80, 31, 140) + lune(150, 40, 14);
+      s += P('M0 150 L90 86 L150 118 L250 56 L340 110 L420 70 L520 124 L610 60 L700 104 L800 80 L800 240 L0 240 Z', 'url(#vg-montagne-loin)');
+      for (const [x, y] of [[90, 86], [250, 56], [420, 70], [610, 60], [800, 80]]) s += P(`M${x - 18} ${y + 14} L${x} ${y} L${x + 20} ${y + 15} L${x + 8} ${y + 10} L${x} ${y + 16} L${x - 8} ${y + 10} Z`, '#f2f6fb', ' opacity=".9"');
+      s += P('M0 170 L120 130 L230 160 L330 136 L470 168 L600 132 L720 162 L800 148 L800 240 L0 240 Z', '#26314c');
+      s += P('M0 196 Q200 182 400 192 T800 188 L800 240 L0 240 Z', 'url(#vg-neige)');
+      s += halo(410, 160, 120, 'vg-halo', .6);
+      s += R(340, 128, 140, 64, '#3a2418') + R(340, 152, 140, 3, '#2a180e') + fenetres(354, 136, 5, 2, 16, 14, 10, 12, .9, 7, '#ffc864');
+      s += P('M320 132 L410 76 L500 132 Z', '#24160f') + P('M316 134 L410 72 L504 134 L498 138 L410 82 L322 138 Z', '#eef3f9');
+      s += R(450, 80, 12, 26, '#24160f') + P('M456 78 Q446 60 460 48 Q474 36 462 20', 'none', ' stroke="#c9d1e0" stroke-width="5" stroke-linecap="round" opacity=".25"');
+      s += R(380, 168, 20, 24, '#ffc864', ' opacity=".9"');
+      for (const [x, h] of [[60, 70], [100, 54], [140, 80], [250, 50], [560, 60], [600, 84], [650, 66], [720, 90], [770, 60]]) s += sapin(x, 200, h);
+      const a = alea(9);
+      for (let i = 0; i < 140; i++) s += C(a() * 800, a() * 240, a() * 1.3 + .4, '#ffffff', ` opacity="${r1(a() * .7 + .2)}"`);
+      return s;
+    },
+    riviera() {
+      let s = ciel('vg-crep') + halo(170, 150, 140, 'vg-halo', 1) + C(170, 152, 30, '#ffd88a');
+      s += R(0, 150, 800, 90, 'url(#vg-mer)');
+      const a = alea(4);
+      for (let i = 0; i < 40; i++) s += R(170 - 60 + a() * 120 - i, 156 + i * 2, 20 + a() * 40, 1.2, '#ffd27a', ` opacity="${r1(.7 - i / 60)}"`);
+      s += P('M40 150 L52 110 L70 104 L84 150 Z', '#2a1630') + P('M92 150 L100 124 L116 120 L126 150 Z', '#2a1630');
+      s += P('M520 150 Q560 120 600 112 L640 86 Q700 70 800 64 L800 150 Z', '#2a1a2c');
+      s += R(640, 80, 110, 30, 'url(#vg-villa)') + R(660, 62, 70, 20, 'url(#vg-villa)') + R(636, 108, 120, 4, '#d9cbbf') + fenetres(650, 86, 5, 1, 12, 14, 8, 0, .8, 13, '#ffcf70') + fenetres(668, 66, 3, 1, 12, 10, 8, 0, .9, 14, '#ffcf70');
+      for (const cx of [610, 770]) s += P(`M${cx} 60 Q${cx + 7} 84 ${cx + 5} 112 L${cx - 5} 112 Q${cx - 7} 84 ${cx} 60 Z`, '#14201a');
+      for (let i = 0; i < 8; i++) s += C(560 + i * 10, 140 - i * 4, 1.4, '#ffd98c');
+      s += P('M262 186 L520 186 L506 204 L282 204 Z', 'url(#vg-coque)') + R(282, 196, 226, 2, '#1c2232');
+      s += P('M300 186 L312 168 L480 168 L496 186 Z', '#f2eee8') + R(312, 172, 168, 6, '#1c2232') + P('M330 168 L342 154 L450 154 L462 168 Z', '#e9e4de') + R(344, 157, 104, 5, '#1c2232') + R(380, 140, 2, 14, '#d0cbc6') + R(364, 148, 36, 6, '#e9e4de');
+      for (let x = 318; x < 476; x += 9) s += R(x, 173, 4, 3, '#ffd98c');
+      s += `<g transform="translate(0 410) scale(1 -1)" opacity=".18"><path d="M262 186 L520 186 L506 204 L282 204 Z" fill="#fff"/></g>`;
+      return s;
+    },
+    iles() {
+      let s = ciel('vg-crep') + halo(140, 130, 120, 'vg-halo', .9) + C(140, 134, 24, '#ffd88a');
+      s += R(0, 168, 800, 72, 'url(#vg-mer)');
+      s += P('M330 240 L360 150 Q420 96 520 84 Q640 72 800 90 L800 240 Z', '#4a2a36', ' opacity=".92"');
+      const a = alea(21);
+      const maisons = [];
+      for (let i = 0; i < 26; i++) { const x = 360 + a() * 430, ymin = 96 + (x < 520 ? (520 - x) * .45 : 0); maisons.push([x, ymin + a() * (150 - ymin)]); }
+      maisons.sort((m, n) => m[1] - n[1]);
+      for (const [x, y] of maisons) {
+        const w = 26 + a() * 26, h = 18 + a() * 16;
+        s += R(x, y, w, h, 'url(#vg-villa)') + R(x, y, w, 2, '#ffffff', ' opacity=".7"');
+        s += R(x + w * .2, y + h * .35, 5, 7, a() < .4 ? '#ffcf70' : '#2c3a5a');
+        if (a() < .5) s += R(x + w * .6, y + h * .35, 5, 7, '#2c3a5a');
+        if (a() < .22) s += P(`M${r1(x + w / 2 - 9)} ${r1(y)} A9 9 0 0 1 ${r1(x + w / 2 + 9)} ${r1(y)} Z`, '#2b4f8c');
+        if (a() < .35) for (let k = 0; k < 5; k++) s += C(x + a() * w, y + h - a() * 6, 1.6, '#d63a7a');
+      }
+      s += R(700, 56, 26, 40, '#efe6da') + P('M696 58 L713 40 L730 58 Z', '#6a4a3a');
+      for (const ang of [0, 90, 180, 270]) s += `<rect x="712" y="46" width="2" height="40" fill="#efe6da" transform="rotate(${ang + 20} 713 48)"/>`;
+      for (let i = 0; i < 30; i++) s += R(a() * 360, 176 + a() * 60, 14 + a() * 30, 1.2, '#ffd27a', ` opacity="${r1(.15 + a() * .4)}"`);
+      return s;
+    },
+    newyork() {
+      let s = ciel('vg-nuit-bleue') + etoiles(30, 15, 60);
+      const a = alea(101);
+      let x = -10;
+      while (x < 810) { const w = 26 + a() * 40, h = 60 + a() * 90; s += R(x, 200 - h, w, h, '#151424') + fenetres(x + 3, 206 - h, Math.max(1, Math.floor((w - 6) / 7)), Math.floor(h / 9), 4, 5, 3, 4, .38, Math.floor(a() * 1e6), '#f2c46d', '#1c1b2e'); x += w + 2; }
+      s += R(408, 50, 44, 150, '#1b1a2c') + R(396, 80, 68, 120, '#1b1a2c') + R(420, 30, 20, 22, '#1b1a2c') + R(428, 6, 4, 26, '#1b1a2c') + halo(430, 34, 40, 'vg-halo', .7) + R(420, 30, 20, 4, '#ffd27a', ' opacity=".8"');
+      s += fenetres(400, 86, 9, 14, 4, 4, 3, 4, .5, 202, '#ffe1a0', '#24233a');
+      s += R(560, 70, 40, 130, '#1b1a2c');
+      for (let k = 0; k < 4; k++) s += P(`M${560 + k * 3} ${70 - k * 10} A${20 - k * 3} ${20 - k * 3} 0 0 1 ${600 - k * 3} ${70 - k * 10} Z`, k % 2 ? '#d9d4c8' : '#2a2940');
+      s += R(578, 14, 4, 30, '#b9b4a8') + fenetres(564, 80, 5, 12, 4, 5, 3, 4, .5, 303);
+      s += R(0, 200, 800, 40, '#07070f');
+      for (let i = 0; i < 70; i++) { const xx = a() * 800; s += R(xx, 204 + a() * 34, 2 + a() * 10, 1.2, '#f2c46d', ` opacity="${r1(.15 + a() * .4)}"`); }
+      s += P('M0 120 L120 196', 'none', ' stroke="#3a3850" stroke-width="1"') + R(30, 120, 6, 80, '#1b1a2c');
+      for (let i = 0; i < 12; i++) s += P(`M33 ${126 + i * 3} L${60 + i * 14} 196`, 'none', ' stroke="#3a3850" stroke-width=".6" opacity=".7"');
+      return s;
+    },
+    galerie() {
+      let s = R(0, 0, 800, 240, 'url(#vg-mur-galerie)') + R(0, 0, 800, 12, '#151013');
+      for (const x of [140, 400, 660]) s += R(x - 1, 12, 2, 6, '#555') + P(`M${x - 6} 18 L${x + 6} 18 L${x + 80} 210 L${x - 80} 210 Z`, 'url(#vg-cone)');
+      s += R(70, 50, 140, 100, '#f2ede4') + R(76, 56, 128, 88, '#1d2a44') + C(126, 96, 26, '#c9a45c') + R(150, 70, 40, 60, '#8e1f2c', ' opacity=".9"');
+      s += R(330, 40, 140, 120, '#f2ede4') + R(336, 46, 128, 108, '#e9dcc5') + P('M336 154 L380 70 L420 130 L440 100 L464 154 Z', '#1a0b10') + C(430, 76, 10, '#b3293a');
+      s += R(610, 66, 100, 76, '#f2ede4') + R(616, 72, 88, 64, '#c9a45c') + R(616, 104, 88, 32, '#2a1a12');
+      s += R(0, 196, 800, 44, 'url(#vg-sol-galerie)');
+      s += R(330, 186, 140, 12, '#0b0709', ' rx="3"') + R(340, 198, 6, 14, '#0b0709') + R(454, 198, 6, 14, '#0b0709');
+      s += R(720, 150, 40, 60, '#efe9df') + P('M740 150 Q722 120 742 100 Q762 84 748 70 Q770 90 758 118 Q752 136 740 150 Z', '#c9a45c');
+      return s;
+    },
+    manoir() {
+      let s = ciel('vg-crep');
+      for (const [x, y, w] of [[140, 50, 200], [520, 36, 240], [700, 80, 160]]) s += `<ellipse cx="${x}" cy="${y}" rx="${w / 2}" ry="7" fill="#4a2448" opacity=".5"/>`;
+      s += arbre(70, 120, 60, 3, '#0e1410') + arbre(740, 110, 64, 4, '#0e1410');
+      s += R(0, 184, 800, 56, 'url(#vg-gazon)');
+      for (let i = 0; i < 8; i++) s += P(`M${i * 100} 240 L${i * 100 + 60} 184 L${i * 100 + 110} 184 L${i * 100 + 50} 240 Z`, '#ffffff', ' opacity=".03"');
+      s += halo(400, 150, 220, 'vg-halo', .4);
+      s += R(160, 100, 480, 86, 'url(#vg-pierre)');
+      for (const [x, w] of [[160, 110], [345, 110], [530, 110]]) s += P(`M${x} 100 L${x + w / 2} 58 L${x + w} 100 Z`, 'url(#vg-pierre)') + P(`M${x - 4} 102 L${x + w / 2} 56 L${x + w + 4} 102`, 'none', ' stroke="#4a3426" stroke-width="3"');
+      for (const cx of [200, 300, 500, 600]) s += R(cx, 66, 10, 36, '#6a4c36') + R(cx - 2, 64, 14, 4, '#4a3426');
+      s += fenetres(176, 112, 8, 2, 16, 20, 40, 14, .7, 41, '#ffcf70', '#3a2a20');
+      s += R(380, 140, 40, 46, '#2a1a10') + P('M376 140 Q400 118 424 140 Z', '#5d4330') + halo(400, 166, 40) + R(390, 150, 20, 36, '#ffcf70', ' opacity=".9"');
+      for (const tx of [130, 210, 590, 670]) s += P(`M${tx} 188 L${tx + 9} 160 L${tx + 18} 188 Z`, '#14200f');
+      return s;
+    },
+    ornement() {
+      let s = R(0, 0, 800, 240, 'url(#vg-nuit)');
+      for (let i = 0; i <= 36; i++) { const ang = Math.PI * (i / 36); s += P(`M400 236 L${r1(400 - Math.cos(ang) * 360)} ${r1(236 - Math.sin(ang) * 260)}`, 'none', ` stroke="#c9a45c" stroke-width="${i % 3 ? .6 : 1.2}" opacity=".45"`); }
+      for (const r of [60, 110, 170]) s += P(`M${400 - r} 236 A${r} ${r} 0 0 1 ${400 + r} 236`, 'none', ' stroke="#c9a45c" stroke-width="1.4" opacity=".7"');
+      return s + halo(400, 236, 120, 'vg-halo', .5) + etoiles(40, 3, 120);
+    }
+  };
+
+  // Les dégradés partagés par toutes les illustrations.
+  const lin = (id, stops, horiz = false) => `<linearGradient id="${id}" x1="0" y1="0" x2="${horiz ? 1 : 0}" y2="${horiz ? 0 : 1}">${stops.map(([o, c, op = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${op}"/>`).join('')}</linearGradient>`;
+  const rad = (id, stops) => `<radialGradient id="${id}">${stops.map(([o, c, op = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${op}"/>`).join('')}</radialGradient>`;
+  const DEFS = [
+    lin('vg-nuit', [[0, '#090713'], [.55, '#1a0d1b'], [1, '#3b1523']]),
+    lin('vg-nuit-bleue', [[0, '#070a1c'], [.6, '#171a3a'], [1, '#3a2340']]),
+    lin('vg-crep', [[0, '#1d1236'], [.4, '#55224a'], [.72, '#b4473f'], [1, '#f1a24f']]),
+    lin('vg-hiver', [[0, '#060b19'], [.65, '#142039'], [1, '#2b3a5c']]),
+    lin('vg-dore', [[0, '#3a1f3d'], [.45, '#a0505a'], [.8, '#e7935a'], [1, '#f6cf86']]),
+    lin('vg-sol', [[0, '#1c0f14'], [1, '#060306']]),
+    lin('vg-mer', [[0, '#7a3d55'], [.35, '#3a2142'], [1, '#0b0a18']]),
+    lin('vg-reflet', [[0, '#ffcf70', .55], [1, '#ffcf70', 0]]),
+    lin('vg-reflet-rouge', [[0, '#b3293a', .6], [1, '#b3293a', 0]]),
+    lin('vg-vitre-nuit', [[0, '#0a0c1e'], [1, '#2b1830']]),
+    lin('vg-velours', [[0, '#3a0812'], [.5, '#7a1626'], [1, '#3a0812']], true),
+    lin('vg-laque', [[0, '#050203'], [.5, '#1a0a0d'], [1, '#050203']], true),
+    lin('vg-bar', [[0, '#ffb85a', .1], [.5, '#ff9a3c', .45], [1, '#ffb85a', .1]]),
+    lin('vg-cuir', [[0, '#b0202f'], [1, '#4a0910']]),
+    lin('vg-flacon', [[0, '#f3ebdc'], [.42, '#cfc1a8'], [.62, '#3d2224'], [1, '#0a0405']]),
+    lin('vg-brume', [[0, '#2a0a20', .9], [1, '#07030a', 0]]),
+    lin('vg-faisceau', [[0, '#ff2d55', .65], [1, '#ff2d55', 0]]),
+    lin('vg-faisceau-or', [[0, '#ffc46b', .55], [1, '#ffc46b', 0]]),
+    lin('vg-nappe', [[0, '#e9dcc5'], [1, '#8f7d64']]),
+    lin('vg-serre', [[0, '#ffd98a', .35], [1, '#e08a3c', .6]]),
+    lin('vg-vitrine', [[0, '#ffe7b0'], [1, '#d98a3f']]),
+    lin('vg-phare', [[0, '#fff3d6', 0], [1, '#fff3d6', .45]], true),
+    lin('vg-fuselage', [[0, '#f4efe6'], [.6, '#c9bdb6'], [1, '#6d5866']]),
+    lin('vg-tour', [[0, '#ffd98a'], [1, '#b0702a']]),
+    lin('vg-montagne-loin', [[0, '#a9b8d2'], [1, '#3b4a6c']]),
+    lin('vg-neige', [[0, '#e8eef7'], [1, '#8d9cba']]),
+    lin('vg-villa', [[0, '#f3ebe0'], [1, '#c2ad9c']]),
+    lin('vg-coque', [[0, '#ffffff'], [1, '#b9b4b8']]),
+    lin('vg-mur-galerie', [[0, '#2c2528'], [1, '#3e3539']]),
+    lin('vg-sol-galerie', [[0, '#4a4246'], [1, '#1a1517']]),
+    lin('vg-cone', [[0, '#fff2d2', .3], [1, '#fff2d2', 0]]),
+    lin('vg-gazon', [[0, '#2a3a22'], [1, '#0c1209']]),
+    lin('vg-pierre', [[0, '#b08a5e'], [1, '#5d4330']]),
+    rad('vg-halo', [[0, '#ffd27a', .85], [.4, '#ff9a3c', .25], [1, '#ff9a3c', 0]]),
+    rad('vg-halo-rouge', [[0, '#ff3355', .7], [1, '#ff3355', 0]]),
+    rad('vg-halo-lune', [[0, '#f6e7c4', .35], [1, '#f6e7c4', 0]]),
+    rad('vg-halo-blanc', [[0, '#ffffff', .55], [1, '#ffffff', 0]])
+  ].join('');
+
+  // Construit le « sprite » une seule fois : dégradés + un <symbol> par décor.
+  function sprite() {
+    return `<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><defs>${DEFS}</defs>${DECORS.map(d => `<symbol id="v-${d.cle}" viewBox="0 0 800 240">${S[d.cle]()}</symbol>`).join('')}</svg>`;
+  }
+  return { sprite };
+})();
+document.body.insertAdjacentHTML('afterbegin', VIGNETTES.sprite());
+
 /* ---------- Réglages (repris de src/config.ts) ---------- */
 const NB_RESUMES = 5, MAX_DECORS = 3, MOTS_MIN = 220;
 const TYPES = ['Dîner privé', 'Maison de parfum', 'Fête / anniversaire', 'Voyage / vacances', 'Romance', 'Famille', 'Journée calme', 'Surprise'];
 const PERSOS = ['Delio', 'Julian', 'Sebastian', 'Amara', 'Raphaël', 'Charlotte', 'Noah', 'Odile', 'Alain', 'Inès', 'Isabelle', 'Étienne', 'Mathilde', 'Hugo', 'Zoé'];
 const PERSOS_OPT = PERSOS.slice(0, 10);
-const PERSOS_RECONNUS = [...PERSOS, 'Eleanor', 'Camille'];
+const PERSOS_RECONNUS = [...PERSOS, 'Eleanor', 'Camille', 'Marcus'];
 const LIEUX = ['Londres', 'Paris', 'Grasse', 'Capri', 'Saint-Tropez', 'Gstaad', 'Courchevel', 'New York', 'Ibiza', "Cap d'Antibes"];
 const HUMEURS = ['drôle', 'romantique', 'tendu', 'glamour', 'doux / cocooning'];
 const LONGUEURS = { courte: { label: 'Courte', mots: 1500 }, normale: { label: 'Normale', mots: 2500 }, longue: { label: 'Longue', mots: 4000 } };
@@ -614,6 +1169,94 @@ const dateLongue = s => jourUTC(s).toLocaleDateString('fr-FR', { timeZone: 'UTC'
 function fenetre(d, saut, premier) {
   const sa = SAUTS[saut] || SAUTS.jours;
   return { d, a: ajouterJours(d, premier ? 0 : sa.min), b: ajouterJours(d, sa.max) };
+}
+
+/* ---------- Les formats d'épisode ----------
+   Comme dans une vraie série, chaque épisode a sa couleur. La page tire un format
+   qui n'a pas servi récemment (ou prend celui choisi dans les options). */
+const FORMATS = [
+  { id: 'choral', label: 'Choral', poids: 2, desc: "Plusieurs intrigues en parallèle, en montage alterné rapide entre trois ou quatre fils (amours, DEXY, le groupe, la famille), 5 à 7 scènes courtes qui se répondent." },
+  { id: 'nuit', label: 'Une seule nuit', poids: 2, desc: "Tout l'épisode tient en une soirée et une nuit, des préparatifs jusqu'à l'aube, presque en temps réel : chaque scène donne l'heure exacte, la tension monte d'heure en heure." },
+  { id: 'fastlife', label: '24 h de fast life', poids: 2, desc: "Une journée folle, chronométrée heure par heure : shopping privé, déjeuner improvisé à l'autre bout de l'Europe, achats à cinq ou six chiffres, réservations impossibles obtenues d'un coup de fil, et une folie de riche spectaculaire. L'argent coule à chaque scène." },
+  { id: 'voyage', label: 'Le voyage', poids: 1.5, desc: "On part : un départ sur un coup de tête ou un voyage prévu, le jet, l'arrivée, la découverte d'un lieu sublime raconté dans ses détails (hôtel, villa, chalet, yacht), et ce que le changement de décor fait aux relations." },
+  { id: 'pov', label: "Le point de vue d'un ami", poids: 1.5, desc: "L'épisode suit surtout {PERSO} : sa vie, ses enjeux, ses confessionnaux, et Delio vu de l'extérieur, avec ses travers et son charme. Delio reste présent, mais ce n'est pas lui qui mène." },
+  { id: 'huisclos', label: 'Huis clos', poids: 1, desc: "Un seul lieu presque tout l'épisode (un dîner, un chalet coupé du monde par la neige, un yacht, une suite, l'appartement de Mayfair) : la pression monte, les confidences sortent, quelqu'un finit par dire ce qu'il pense." },
+  { id: 'grandsoir', label: 'Le grand soir', poids: 1.5, desc: "Un grand événement de A à Z : les préparatifs, les coulisses, ce qui déraille à la dernière minute, la soirée elle-même, et le lendemain (lancement DEXY, gala, anniversaire, réveillon, soirée privatisée)." },
+  { id: 'distance', label: 'Londres – New York', poids: 1, desc: "Un montage entre deux villes et deux fuseaux horaires : FaceTime, messages, décalage, ce qui se joue des deux côtés de l'Atlantique (Julian, Amara), jusqu'à une décision." },
+  { id: 'versions', label: 'Chacun sa version', poids: .7, desc: "Un même événement raconté par morceaux, à travers les confessionnaux de plusieurs personnages qui ne racontent pas tout à fait la même chose ; la vérité se recompose à la fin, avec humour." },
+  { id: 'doux', label: 'Épisode doux', poids: 1, desc: "Un rythme lent, du cocooning de luxe : un dimanche, une conversation nocturne, un essai olfactif, de la tendresse. Le décor reste somptueux, mais le cœur passe avant l'action." }
+];
+const FMT = Object.fromEntries(FORMATS.map(f => [f.id, f]));
+const TYPE_FORMATS = {
+  'Dîner privé': ['huisclos', 'nuit', 'versions'], 'Maison de parfum': ['choral', 'grandsoir', 'pov'],
+  'Fête / anniversaire': ['grandsoir', 'nuit', 'versions'], 'Voyage / vacances': ['voyage', 'fastlife', 'huisclos'],
+  'Romance': ['nuit', 'distance', 'doux'], 'Famille': ['huisclos', 'choral', 'doux'], 'Journée calme': ['doux']
+};
+const POV = ['Charlotte', 'Sebastian', 'Raphaël', 'Noah', 'Amara', 'Julian', 'Inès', 'Zoé'];
+function choisirFormat(options, precedents) {
+  if (FMT[options.format]) return options.format;
+  if (!precedents.length) return 'choral';
+  const recents = precedents.slice(-3).map(e => e.format);
+  let cands = FORMATS.filter(f => !recents.includes(f.id) && !(f.id === 'doux' && precedents.slice(-5).some(e => e.format === 'doux')));
+  const voulus = options.humeur === 'doux / cocooning' ? ['doux', 'nuit'] : TYPE_FORMATS[options.type];
+  if (voulus) { const c = cands.filter(f => voulus.includes(f.id)); if (c.length) cands = c; else return voulus[0]; }
+  let t = Math.random() * cands.reduce((m, f) => m + f.poids, 0);
+  for (const f of cands) { t -= f.poids; if (t <= 0) return f.id; }
+  return cands[cands.length - 1].id;
+}
+function choisirPov(options, precedents) {
+  const choisis = (options.personnages || []).filter(p => POV.includes(p));
+  const pool = choisis.length ? choisis : POV;
+  const recents = precedents.map(e => e.pov).filter(Boolean);
+  const anciennete = p => { const i = recents.lastIndexOf(p); return i === -1 ? -1 : i; };
+  const min = Math.min(...pool.map(anciennete));
+  const l = pool.filter(p => anciennete(p) === min);
+  return l[Math.floor(Math.random() * l.length)];
+}
+const descFormat = (id, pov) => FMT[id].desc.replace('{PERSO}', pov || 'un ami de Delio');
+
+/* ---------- Les décors (illustrations et photos) ---------- */
+const POUR = {
+  dexy: "la boutique DEXY de Mount Street et son bar caché", newyork: 'New York, Manhattan', paris: "Paris, la place Vendôme, Maison Bilog, l'hôtel particulier",
+  grasse: "Grasse, l'atelier de Mathilde, les champs de fleurs", montagne: 'Gstaad, Courchevel, Saint-Moritz, un chalet, la neige', iles: 'Mykonos, Paros, Ibiza, les îles',
+  riviera: "Capri, Saint-Tropez, Monaco, le Cap d'Antibes, un yacht, une villa sur la mer", manoir: 'les Cotswolds, un manoir, la campagne, le domaine en Bourgogne',
+  jet: 'un jet privé, un aéroport, un hélicoptère', voiture: 'la Rolls avec Marcus, un trajet de nuit en voiture', club: "une soirée DEXY, un club, Annabel's, une fête",
+  ephemere: 'un restaurant éphémère, une serre, un toit, une terrasse, un jardin', galerie: "une galerie d'art, une vente aux enchères, un musée",
+  boutique: 'le shopping : Bond Street, Harrods, une boutique de luxe, un essayage privé', palace: "Claridge's, The Connaught, The Lanesborough, le Ritz, tout grand hôtel",
+  diner: 'un dîner privé, un restaurant, une grande table', noel: 'Londres à Noël, les fêtes de fin d\u2019année', appartement: "l'appartement de Delio à Mayfair, un salon, une suite",
+  mayfair: 'une rue de Mayfair ou de Londres la nuit'
+};
+const DECOR = Object.fromEntries(DECORS.map(d => [d.cle, d]));
+const sansAccents = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, "'").toLowerCase();
+function trouverCle(t) {
+  const n = ' ' + sansAccents(t) + ' ';
+  for (const d of DECORS) if (d.mots.some(m => n.includes(m))) return d.cle;
+  return null;
+}
+const urlPhoto = ph => '/_blob/' + encodeURIComponent(ph.assetId);
+function photoPour(cle, graine) {
+  const l = S.photos.filter(p => p.lieu === cle);
+  if (!l.length) return null;
+  let h = 0; for (const c of String(graine)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return l[h % l.length];
+}
+// Une balise [[decor: requête | légende]] devient une photo du lecteur ou une illustration.
+function visuelHTML(requete, legende, graine) {
+  const q = sansAccents(requete).trim();
+  const mp = q.match(/^photo[-\s]?([a-z0-9]+)$/);
+  let ph = mp ? S.photos.find(p => p.id === mp[1]) : null;
+  const cle = ph ? (DECOR[ph.lieu] ? ph.lieu : 'ornement') : DECOR[q] ? q : (trouverCle(q) || trouverCle(legende) || 'ornement');
+  if (!ph) ph = photoPour(cle, graine);
+  if (ph) return `<img src="${esc(urlPhoto(ph))}" alt="" loading="lazy" decoding="async">`;
+  return `<svg viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#v-${cle}"/></svg>`;
+}
+const RE_DECOR_1 = /\[\[\s*d[ée]cor\s*:\s*([^|\]]+?)\s*\|\s*([^\]]+?)\s*\]\]/i;
+function ambianceDe(t) { const m = t.match(/^#\s.*\n+\s*[*_]([^*_\n].*?)[*_]\s*$/m); return m ? m[1].trim() : ''; }
+// Couverture d'un épisode : sa première image de décor, ou un lieu deviné.
+function couvHTML(e) {
+  const m = e.texte.match(RE_DECOR_1);
+  const v = m ? visuelHTML(m[1], m[2], e.numero + ':0') : visuelHTML(trouverCle(ambianceDe(e.texte) + ' ' + e.titre) || 'ornement', '', e.numero + ':0');
+  return `<div class="couv" aria-hidden="true">${v}</div>`;
 }
 
 /* ---------- Petites préférences locales (taille, ambiance, options) ---------- */
@@ -663,7 +1306,32 @@ const minutes = t => Math.max(1, Math.round(compterMots(t) / MOTS_MIN));
 
 /* ---------- Construction des demandes (repris de src/lib/prompt.ts) ---------- */
 function ligneOption(lib, v) { return `- ${lib} : ${v && String(v).trim() ? String(v).trim() : 'libre (à toi de choisir)'}`; }
-function promptEpisode({ numero, continuite, precedents, options, f, premier }) {
+// Ce qui a déjà été raconté récemment, pour ne pas se répéter.
+function recapRecents(precedents) {
+  return precedents.slice(-6).map(e => {
+    const scenes = (e.texte.match(/^###\s+.*$/gm) || []).map(x => x.replace(/^###\s+/, '').replace(/^Sc[èe]ne\s+\d+\s*[—–:-]\s*/i, '').trim()).slice(0, 8);
+    const p = [`- Épisode ${e.numero} — « ${e.titre} »`];
+    if (FMT[e.format]) p.push(`format : ${FMT[e.format].label}${e.pov ? ` (${e.pov})` : ''}`);
+    const amb = ambianceDe(e.texte); if (amb) p.push(`ouverture : ${amb}`);
+    if (scenes.length) p.push(`scènes : ${scenes.join(' / ')}`);
+    if (e.folie) p.push(`folie : ${e.folie}`);
+    return p.join(' · ');
+  }).join('\n');
+}
+// Les dernières pages de l'épisode précédent, pour que la suite s'y raccroche.
+function finPrecedente(ep) {
+  let t = ep.texte.replace(RE_DECOR, '').trim();
+  const i = t.search(/^\s*>?\s*\*\*\s*L['’]ADDITION/im); if (i > 0) t = t.slice(0, i).trim();
+  if (t.length <= 2600) return t;
+  let f = t.slice(-2600); const j = f.indexOf('\n\n'); if (j !== -1 && j < 900) f = f.slice(j + 2);
+  return '[…]\n\n' + f;
+}
+function listeDecors() {
+  const l = DECORS.filter(d => POUR[d.cle]).map(d => `- ${d.cle} : ${POUR[d.cle]}`);
+  for (const ph of S.photos) if (ph.lieu === 'autre' && (ph.legende || '').trim()) l.push(`- photo-${ph.id} : photo personnelle du lecteur, « ${ph.legende.trim()} » (à utiliser quand l'histoire passe par ce lieu)`);
+  return l.join('\n');
+}
+function promptEpisode({ numero, continuite, precedents, options, f, premier, format, pov }) {
   const derniers = precedents.slice(-NB_RESUMES);
   const resumes = derniers.length
     ? derniers.map(e => `**Épisode ${e.numero} — « ${e.titre} »**\n${(e.resume || '').trim() || '(résumé indisponible)'}`).join('\n\n')
@@ -677,31 +1345,46 @@ function promptEpisode({ numero, continuite, precedents, options, f, premier }) 
     `- Longueur visée : environ ${lg.mots.toLocaleString('fr-FR')} mots (≈ ${Math.round(lg.mots / MOTS_MIN)} minutes de lecture)`,
     options.idee ? `- Idée du lecteur (à suivre en priorité, même si elle bouscule la continuité) : « ${options.idee} »` : '- Idée du lecteur : aucune'
   ];
-  return [
-    "Tu es l'auteur de « Les Soirs de Mayfair », une série de fiction en français qu'on lit le soir. Voici la bible de l'univers, puis les règles d'écriture, puis la demande pour ce soir.",
-    '', '---', '', BIBLE, '', '---', '', REGLES, '', '---', '',
-    '## 1. État de continuité actuel', '', continuite.trim(), '',
-    '## 2. Résumés des derniers épisodes (du plus ancien au plus récent)', '', resumes, '',
-    '## 3. Où en est le calendrier', '',
+  const sections = [
+    ['État de continuité actuel', continuite.trim()],
+    ['Résumés des derniers épisodes (du plus ancien au plus récent)', resumes]
+  ];
+  if (precedents.length) {
+    sections.push(["Ce qui a déjà été raconté récemment (à ne pas refaire)", recapRecents(precedents) + "\n\nChange d'ouverture, de lieux, d'événement central et de folie de riche par rapport à ces épisodes (règle C10)."]);
+    sections.push(["La fin de l'épisode précédent", "Pour que la suite s'y raccroche naturellement (sans la répéter) :\n\n<fin_episode_precedent>\n" + finPrecedente(precedents[precedents.length - 1]) + '\n</fin_episode_precedent>']);
+  }
+  sections.push(['Où en est le calendrier', [
     premier ? `- La série commence le ${dateLongue(f.d)}.` : `- L'épisode précédent s'est terminé le ${dateLongue(f.d)}.`,
     `- Cet épisode commence entre le ${dateLongue(f.a)} et le ${dateLongue(f.b)} : choisis le jour qui sert le mieux l'histoire. Il peut couvrir de quelques heures à quelques jours.`,
     "- Écris le lieu et la date de départ dans la ligne d'ambiance sous le titre.",
     "- Si l'état de continuité indique une date ou une période plus ancienne, c'est le calendrier ci-dessus qui fait foi : le temps a passé.",
-    "- Tout événement prévu dont la date tombe dans la période de l'épisode a lieu dans cet épisode (Noël, réveillon, voyage, lancement, dîner…), comme le veut la règle C9.",
-    '- Et au moins une folie de riche (B8).', '',
-    '## 4. Options choisies pour ce soir', '', ...lignes, '',
-    '## 5. Consigne', '',
+    "- Tout événement prévu dont la date tombe dans la période de l'épisode a lieu dans cet épisode (Noël, réveillon, voyage, lancement, dîner…), comme le veut la règle C9."
+  ].join('\n')]);
+  sections.push(['Le format de ce soir', `**${FMT[format].label}${format === 'pov' && pov ? ` : ${pov}` : ''}** — ${descFormat(format, pov)}\n\nLe format se combine avec le calendrier et les options : si un événement prévu tombe dans la période, raconte-le dans ce format.`]);
+  sections.push(['Les décors disponibles', "Pour les balises `[[decor: clé | LÉGENDE]]` (2 ou 3 par épisode, seules sur leur ligne, au début des scènes qui changent de lieu), la clé est l'une de celles-ci :\n" + listeDecors() + "\n\nAprès la barre, la légende en majuscules nomme le lieu précis (ex. `[[decor: palace | CLARIDGE'S — LONDRES]]`)."]);
+  sections.push(['Options choisies pour ce soir', lignes.join('\n')]);
+  sections.push(['Consigne', [
     `Écris l'épisode suivant. C'est l'épisode ${numero}.`,
+    "- Le train de vie (B2, C5) se sent dans chaque scène : rien d'ordinaire, l'argent circule, avec des marques, des lieux et des montants précis.",
+    '- Au moins une folie de riche (B8), différente des précédentes.',
+    "- Un récit animé, des scènes jouées et des dialogues qui fusent (C6).",
+    "- Termine par L'ADDITION de l'épisode (C1).",
     `Commence directement par la ligne \`# Épisode ${numero} — « Titre »\`, puis l'histoire en Markdown, sans aucun commentaire avant ou après.`
-  ].join('\n');
+  ].join('\n')]);
+  return [
+    "Tu es l'auteur de « Les Soirs de Mayfair », une série de fiction en français qu'on lit le soir. Voici la bible de l'univers, puis les règles d'écriture, puis la demande pour ce soir.",
+    '', '---', '', BIBLE, '', '---', '', REGLES, '', '---', '',
+    ...sections.flatMap(([t, c], i) => [`## ${i + 1}. ${t}`, '', c, ''])
+  ].join('\n').trim();
 }
 const SUITE = "Ta réponse précédente a été coupée par la limite de longueur. Continue l'épisode exactement là où il s'arrête (au milieu de la phrase si nécessaire), sans rien répéter, sans titre et sans commentaire.";
 const CONSIGNE_CONT = `Tu es le gardien de la continuité d'une série de fiction en français, « Les Soirs de Mayfair » (Delio Kwedi Bilog, sa maison de parfum DEXY, ses dîners privés, son cercle d'amis filmé pour une télé-réalité).
 On te donne l'état de continuité tel qu'il était avant un épisode, puis le texte complet de cet épisode.
-Tu réponds en JSON avec deux champs :
+Tu réponds en JSON avec ces champs :
 - "resume" : le résumé de l'épisode, 5 lignes maximum, en français, factuel (ce qui s'est passé, ce qui a changé).
 - "continuite" : l'état de continuité MIS À JOUR, en Markdown, qui remplace entièrement l'ancien.
 - "dateFin" : la date du dernier jour raconté dans l'épisode, au format AAAA-MM-JJ.
+- "folie" : la principale folie de riche de l'épisode, en une phrase courte (chaîne vide s'il n'y en a pas).
 
 Pour la continuité :
 - Garde tout ce qui reste vrai de l'ancien état, mets à jour ce que l'épisode a changé, retire ce qui est clos depuis longtemps et n'a plus d'utilité.
@@ -714,7 +1397,7 @@ function promptContinuite(avant, texte, f) {
   return [CONSIGNE_CONT, '', '<continuite_avant_episode>', avant.trim(), '</continuite_avant_episode>', '', '<episode>', texte.trim(), '</episode>', '',
     `L'épisode commençait entre le ${dateLongue(f.a)} (${f.a}) et le ${dateLongue(f.b)} (${f.b}).`,
     "Produis le résumé de cet épisode, l'état de continuité mis à jour et la date du dernier jour raconté.",
-    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…", "dateFin": "AAAA-MM-JJ"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
+    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…", "dateFin": "AAAA-MM-JJ", "folie": "…"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
 }
 
 /* ---------- Mise en page du récit (repris de src/lib/segments.ts) ---------- */
@@ -724,6 +1407,7 @@ const RE_CHAT_GRAS = /^\s*(?:[-*]\s+)?\*\*([^*:\n]{1,30}?)\s*(?::\s*\*\*|\*\*\s*
 const RE_CHAT_SIMPLE = /^\s*(?:[-*]\s+)?(\p{Lu}[\p{L}'’-]{1,20})\s*:\s*(.+)$/u;
 const RE_CONF = /^\s*(>\s*)?\*\*\s*CONFESSIONNAL\s*(?:[—–:-]\s*)?([^*]*?)\s*\*\*\s*(.*)$/i;
 const RE_REPLIQUE = /^(\s*>\s*)?\*\*[^*\n]{1,40}?(?:\s*:\s*\*\*|\*\*\s*:)/;
+const RE_ADDITION = /^\s*(>\s*)?\*\*\s*L['’]ADDITION\b[^*]*\*\*\s*(.*)$/i;
 
 function retirerBaliseIncomplete(t) {
   const d = t.lastIndexOf('[[');
@@ -754,15 +1438,30 @@ function decouper(brut) {
     }
     if (l.includes('[[')) {
       const morceaux = []; let dernier = 0;
-      for (const m of l.matchAll(RE_DECOR)) { morceaux.push(l.slice(dernier, m.index)); morceaux.push({ legende: m[2].trim() }); dernier = m.index + m[0].length; }
+      for (const m of l.matchAll(RE_DECOR)) { morceaux.push(l.slice(dernier, m.index)); morceaux.push({ requete: m[1].trim(), legende: m[2].trim() }); dernier = m.index + m[0].length; }
       if (morceaux.length) {
         morceaux.push(l.slice(dernier));
         for (const mo of morceaux) {
           if (typeof mo === 'string') { if (mo.trim()) ajouter(mo.trim()); }
-          else { vider(); if (iDecor < MAX_DECORS) segs.push({ type: 'decor', legende: mo.legende }); iDecor++; }
+          else { vider(); if (iDecor < MAX_DECORS) segs.push({ type: 'decor', requete: mo.requete, legende: mo.legende, n: iDecor }); iDecor++; }
         }
         continue;
       }
+    }
+    const add = l.match(RE_ADDITION);
+    if (add) {
+      vider();
+      const enCit = Boolean(add[1]), lignes = add[2]?.trim() ? [add[2].trim()] : [];
+      let j = i + 1;
+      while (j < L.length) {
+        const t = L[j];
+        if (/^\s*>/.test(t)) lignes.push(t.replace(/^\s*>\s?/, ''));
+        else if (!enCit && t.trim()) lignes.push(t);
+        else break;
+        j++;
+      }
+      segs.push({ type: 'addition', lignes });
+      i = j - 1; continue;
     }
     const conf = l.match(RE_CONF);
     if (conf) {
@@ -859,21 +1558,49 @@ const typographier = t => t.replace(/«[ \t]+/g, '«\u00a0').replace(/[ \t]+»/g
 const COULEURS = ['#c9a45c', '#d07a8b', '#6fb0a4', '#9aa3e6', '#d49a64', '#b98ad8', '#8fb86a'];
 function couleur(nom) { let h = 0; for (const c of nom.toLowerCase()) h = (h * 31 + c.charCodeAt(0)) >>> 0; return COULEURS[h % COULEURS.length]; }
 
-function recitHTML(texte, enCours) {
-  const h = decouper(typographier(texte)).map(s => {
+function additionHTML(s) {
+  const items = [];
+  for (let l of s.lignes) {
+    l = l.trim(); if (!l) continue;
+    l = l.replace(/^[-*•]\s+/, '');
+    const tot = /^\*\*.*\*\*$/.test(l) || /^total/i.test(l.replace(/\*/g, ''));
+    l = l.replace(/^\*\*(.*)\*\*$/, '$1');
+    const m = l.match(/^(.*?)\s*:\s*([^:]*\d[^:]*)$/);
+    items.push(`<li${tot ? ' class="tot"' : ''}><span class="q">${inline(m ? m[1] : l)}</span>${m ? `<span class="pt2"></span><span class="px">${inline(m[2])}</span>` : ''}</li>`);
+  }
+  return `<aside class="addition" aria-label="L'addition de l'épisode"><h4>L'addition</h4><ul>${items.join('')}</ul></aside>`;
+}
+
+// Le récit est rendu en blocs (un par segment) : pendant l'écriture, seuls les
+// derniers blocs changent, et les images déjà affichées ne clignotent pas.
+function recitBlocs(texte, enCours, graine) {
+  const blocs = decouper(typographier(texte)).map(s => {
     if (s.type === 'titre') return `<header class="tete">${s.numero != null ? `<p class="k sc">Épisode ${s.numero}</p>` : ''}<h1>${s.titre ? `«\u00a0${inline(s.titre)}\u00a0»` : ''}</h1><div class="orn" aria-hidden="true">✦</div>${s.ambiance ? `<p class="amb">${inline(s.ambiance)}</p>` : ''}</header>`;
     if (s.type === 'md') return md(s.texte);
-    if (s.type === 'decor') return `<figure class="decor"><figcaption>${esc(s.legende)}</figcaption></figure>`;
+    if (s.type === 'decor') return `<figure class="decor"><div class="vis">${visuelHTML(s.requete, s.legende, graine + ':' + s.n)}</div><figcaption>${esc(s.legende)}</figcaption></figure>`;
+    if (s.type === 'addition') return additionHTML(s);
     if (s.type === 'conf') return `<aside class="conf"><div class="conf-t"><span class="pt"></span>Confessionnal —<b>${esc(s.nom)}</b></div>${md(s.texte || ' ')}</aside>`;
     return `<div class="chat" role="group" aria-label="Messages du groupe The Usual Suspects"><div class="chat-t">◉ The Usual Suspects</div>${s.messages.map(m => {
       const moi = /^delio$/i.test(m.nom.trim());
       return `<div class="bulle${moi ? ' moi' : ''}">${moi ? '' : `<span class="bn" style="color:${couleur(m.nom)}">${esc(m.nom)}</span>`}<span>${inline(m.texte)}</span></div>`;
     }).join('')}</div>`;
-  }).join('');
-  if (!enCours) return h;
+  });
+  if (!enCours) return blocs;
   const c = '<span class="curseur" aria-hidden="true"></span>';
+  const h = blocs.pop() || '';
   const m = h.match(/<\/(?:p|li|h1|h3|span)>((?:<\/[a-z0-9]+>)*)$/);
-  return m && /<\/(?:p|li|h1|h3)>/.test(m[0]) ? h.slice(0, m.index) + c + h.slice(m.index) : h + `<p>${c}</p>`;
+  blocs.push(m && /<\/(?:p|li|h1|h3)>/.test(m[0]) ? h.slice(0, m.index) + c + h.slice(m.index) : h + `<p>${c}</p>`);
+  return blocs;
+}
+function peindre(el, blocs) {
+  if (el.firstElementChild && !el.firstElementChild.classList.contains('b')) el.textContent = '';
+  blocs.forEach((h, i) => {
+    let c = el.children[i];
+    if (c && c.__h === h) return;
+    if (!c) { c = document.createElement('div'); c.className = 'b'; el.appendChild(c); }
+    c.innerHTML = h; c.__h = h;
+  });
+  while (el.children.length > blocs.length) el.lastElementChild.remove();
 }
 
 /* ================================================================
@@ -891,7 +1618,9 @@ const S = {
   occupe: false,         // écriture + enregistrement + continuité
   contEnCours: null,     // id de l'épisode dont la continuité est en calcul
   vue: 'ce-soir', numeroLu: null, rendu: null,
-  opt: Object.assign({ type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', saut: 'jours', idee: '', qualiteMax: false }, pref.get('options', {}))
+  photos: [],            // photos de décor du lecteur
+  assets: undefined,     // dépôt de fichiers (undefined = en attente, null = indisponible)
+  opt: Object.assign({ type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', saut: 'jours', format: 'auto', idee: '', qualiteMax: false }, pref.get('options', {}))
 };
 const continuiteActuelle = () => S.continuite || CONT_INITIALE;
 const dateActuelle = () => S.dateHistoire || (S.episodes.length ? DATE_ESTIMEE : DATE_DEPART);
@@ -951,6 +1680,7 @@ async function tenter(f, quoi) {
    ================================================================ */
 function optionsPropres(o) {
   const r = { longueur: LONGUEURS[o.longueur] ? o.longueur : 'normale', saut: SAUTS[o.saut] ? o.saut : 'jours' };
+  if (FMT[o.format]) r.format = o.format;
   if (o.type) r.type = o.type;
   if (o.personnages?.length) r.personnages = [...o.personnages];
   const lieu = (o.lieuLibre || '').trim() || o.lieu; if (lieu) r.lieu = lieu;
@@ -971,11 +1701,13 @@ async function generer({ regen = false, options }) {
   const dateAvant = regen && dateValide(ancien.dateAvant) ? ancien.dateAvant : dateActuelle();
   const premier = precedents.length === 0;
   const f = fenetre(dateAvant, options.saut, premier);
-  const prompt = promptEpisode({ numero, continuite: continuiteAvant, precedents, options, f, premier });
+  const format = regen && FMT[ancien.format] ? ancien.format : choisirFormat(options, precedents);
+  const pov = format !== 'pov' ? null : regen && ancien.pov ? ancien.pov : choisirPov(options, precedents);
+  const prompt = promptEpisode({ numero, continuite: continuiteAvant, precedents, options, f, premier, format, pov });
   const ctl = new AbortController();
   const tier = options.qualiteMax ? 'complex' : 'default';
   S.occupe = true;
-  S.gen = { actif: true, etat: 'reflexion', numero, texte: '', regen, ancien, options, continuiteAvant, dateAvant, f, ctl, erreur: null };
+  S.gen = { actif: true, etat: 'reflexion', numero, texte: '', regen, ancien, options, continuiteAvant, dateAvant, f, format, pov, ctl, erreur: null };
   if (location.hash !== '#episode-' + numero) location.hash = 'episode-' + numero; else route();
   majTout();
 
@@ -1014,7 +1746,7 @@ async function enregistrer(texte, tronque) {
     dateCreation: new Date().toISOString(), options: optionsPropres(g.options), modele: g.options.qualiteMax ? 'Claude (qualité max)' : 'Claude',
     resume: null, personnages: detecterPersonnages(texte), continuiteAvant: g.continuiteAvant,
     statutContinuite: 'en_attente', tronque: Boolean(tronque),
-    dateAvant: g.dateAvant, dateDebutMin: g.f.a, dateDebutMax: g.f.b
+    dateAvant: g.dateAvant, dateDebutMin: g.f.a, dateDebutMax: g.f.b, format: g.format, pov: g.pov || null
   };
   const ok = await tenter(() => ecrireEpisode(ep), "L'épisode n'a pas pu être rangé");
   if (ok && g.regen && g.ancien) {
@@ -1042,7 +1774,8 @@ async function majContinuite(id) {
     // La date de fin doit rester dans la fenêtre de l'épisode (avec un peu de marge), sinon on prend son début.
     const dateFin = dateValide(r?.dateFin) && r.dateFin >= f.a && r.dateFin <= ajouterJours(f.b, 30) ? r.dateFin : f.a;
     const cur = S.episodes.find(e => e.id === id) || ep;
-    await tenter(() => ecrireEpisode({ ...cur, resume, dateFin, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
+    const folie = typeof r?.folie === 'string' ? r.folie.trim().slice(0, 300) : '';
+    await tenter(() => ecrireEpisode({ ...cur, resume, dateFin, folie, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
     if (dernier()?.id === id) await tenter(() => ecrireContinuite(cont + '\n', dateFin), 'La continuité');
   } catch (e) {
     if (e?.code === 'not_granted') S.refus = true;
@@ -1084,7 +1817,7 @@ function majCeSoir() {
     return;
   }
   const sec = S.episodes.length > 1 ? S.episodes[S.episodes.length - 2] : null;
-  const carte = e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateEp(e))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || 'Résumé en préparation.')}</p></a>`;
+  const carte = e => `<a class="carte" href="#episode-${e.numero}">${couvHTML(e)}<span class="k sc">Épisode ${e.numero} · ${esc(dateEp(e))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || 'Résumé en préparation.')}</p></a>`;
   reprendre.innerHTML = carte(d) + (sec ? carte(sec) : `<a class="carte" href="#bibliotheque"><span class="k sc">Bibliothèque</span><h3>${S.episodes.length} épisode${S.episodes.length > 1 ? 's' : ''}</h3><p>Retrouvez tous les épisodes, avec recherche et filtres.</p></a>`);
 }
 
@@ -1101,8 +1834,8 @@ function majLecteur() {
   const recit = $('#recit'), statut = $('#lec-statut'), info = $('#lec-info'), fin = $('#lec-fin');
   if (g && g.numero === n) {
     S.rendu = null;
-    recit.innerHTML = g.texte ? recitHTML(g.texte, g.actif)
-      : g.actif ? `<div class="attente"><p class="serif">Épisode ${g.numero}</p><p>Claude relit la bible et la continuité, puis commence à écrire.<br>Cela prend souvent une minute.</p><div class="points" aria-hidden="true"><span></span><span></span><span></span></div></div>` : '';
+    if (g.texte) peindre(recit, recitBlocs(g.texte, g.actif, g.numero));
+    else recit.innerHTML = g.actif ? `<div class="attente"><p class="serif">Épisode ${g.numero}</p><p>Ce soir : ${esc(FMT[g.format].label)}${g.pov ? ` (${esc(g.pov)})` : ''}.<br>Claude relit la bible et la continuité, puis commence à écrire.<br>Cela prend souvent une minute.</p><div class="points" aria-hidden="true"><span></span><span></span><span></span></div></div>` : '';
     statut.hidden = false; statut.innerHTML = statutGen(g);
     info.textContent = g.texte ? `${minutes(g.texte)} min de lecture` : '';
     fin.innerHTML = '';
@@ -1117,9 +1850,9 @@ function majLecteur() {
     fin.innerHTML = '';
     return;
   }
-  const cle = ep.id + ':' + ep.texte.length;
-  if (S.rendu !== cle) { recit.innerHTML = recitHTML(ep.texte, false); S.rendu = cle; }
-  info.textContent = `${dateEp(ep)} · ${minutes(ep.texte)} min de lecture`;
+  const cle = ep.id + ':' + ep.texte.length + ':' + sigPhotos();
+  if (S.rendu !== cle) { peindre(recit, recitBlocs(ep.texte, false, ep.numero)); S.rendu = cle; }
+  info.textContent = `${dateEp(ep)}${FMT[ep.format] ? ' · ' + FMT[ep.format].label : ''} · ${minutes(ep.texte)} min de lecture`;
   const estDernier = dernier()?.id === ep.id;
   const prec = [...S.episodes].reverse().find(e => e.numero < ep.numero);
   const suiv = S.episodes.find(e => e.numero > ep.numero);
@@ -1142,7 +1875,7 @@ function majBibliotheque() {
     (!p || (e.personnages || []).includes(p) || (e.options?.personnages || []).includes(p)) &&
     (!t || e.options?.type === t) &&
     (!q || `${e.titre} ${e.resume || ''} ${e.texte}`.toLowerCase().includes(q)));
-  $('#bib-liste').innerHTML = liste.length ? liste.map(e => `<a class="carte" href="#episode-${e.numero}"><span class="k sc">Épisode ${e.numero} · ${esc(dateEp(e))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || (e.statutContinuite === 'erreur' ? 'Résumé indisponible.' : 'Résumé en préparation.'))}</p><div class="meta">${e.options?.type ? `<span class="badge">${esc(e.options.type)}</span>` : ''}${(e.personnages || []).length ? `<span>${esc(e.personnages.join(', '))}</span>` : ''}<span>${minutes(e.texte)} min</span></div></a>`).join('')
+  $('#bib-liste').innerHTML = liste.length ? liste.map(e => `<a class="carte" href="#episode-${e.numero}">${couvHTML(e)}<span class="k sc">Épisode ${e.numero} · ${esc(dateEp(e))}</span><h3>«\u00a0${esc(e.titre)}\u00a0»</h3><p>${esc(e.resume || (e.statutContinuite === 'erreur' ? 'Résumé indisponible.' : 'Résumé en préparation.'))}</p><div class="meta">${FMT[e.format] ? `<span class="badge">${esc(FMT[e.format].label)}</span>` : ''}${e.options?.type ? `<span class="badge">${esc(e.options.type)}</span>` : ''}${(e.personnages || []).length ? `<span>${esc(e.personnages.join(', '))}</span>` : ''}<span>${minutes(e.texte)} min</span></div></a>`).join('')
     : `<p class="vide">${nb ? 'Aucun épisode ne correspond.' : S.stockage === 'chargement' ? 'Ouverture de la bibliothèque…' : 'Pas encore d\u2019épisode. <a href="#ce-soir">Écrire le premier</a>'}</p>`;
 }
 
@@ -1161,16 +1894,18 @@ function majTout() {
   if (S.vue === 'lecteur') majLecteur();
   if (S.vue === 'bibliotheque') majBibliotheque();
   if (S.vue === 'continuite') majContinuitePage();
+  if (S.vue === 'decors') majDecors();
 }
 
 function route() {
   const h = location.hash.slice(1);
   const m = h.match(/^episode-(\d+)$/);
-  const v = m ? 'lecteur' : ['bibliotheque', 'univers', 'continuite'].includes(h) ? h : 'ce-soir';
+  const v = m ? 'lecteur' : ['bibliotheque', 'univers', 'continuite', 'decors'].includes(h) ? h : 'ce-soir';
   const change = v !== S.vue || (m && +m[1] !== S.numeroLu);
   S.vue = v; S.numeroLu = m ? +m[1] : null;
+  $('#aa-pan').hidden = true; $('#btn-aa').setAttribute('aria-expanded', 'false');
   for (const s of document.querySelectorAll('main > section')) s.hidden = s.id !== 'v-' + v;
-  for (const a of document.querySelectorAll('.menu a')) a.toggleAttribute('aria-current', a.dataset.vue === v || (v === 'lecteur' && a.dataset.vue === 'bibliotheque'));
+  for (const a of document.querySelectorAll('.menu a')) a.toggleAttribute('aria-current', a.dataset.vue === v || (v === 'lecteur' && a.dataset.vue === 'bibliotheque') || (v === 'decors' && a.dataset.vue === 'univers'));
   for (const a of document.querySelectorAll('.menu a[aria-current]')) a.setAttribute('aria-current', 'page');
   if (change) { S.rendu = null; window.scrollTo(0, 0); }
   majTout();
@@ -1184,6 +1919,7 @@ function construireOptions() {
 <div class="grp"><span>Personnages à mettre en avant</span>${chips('personnages', PERSOS_OPT)}</div>
 <div class="grp"><span>Lieu</span>${chips('lieu', LIEUX)}<div style="margin-top:8px"><input type="text" id="opt-lieu" placeholder="Autre lieu…" aria-label="Autre lieu"></div></div>
 <div class="grp"><span>Humeur</span>${chips('humeur', HUMEURS)}</div>
+<div class="grp"><span>Format de l'épisode</span>${chips('format', ['auto', ...FORMATS.map(f => f.id)], k => k === 'auto' ? 'Au hasard (conseillé)' : FMT[k].label)}</div>
 <div class="grp"><span>Avancer le temps</span>${chips('saut', Object.keys(SAUTS), k => SAUTS[k].label)}</div>
 <div class="grp"><span>Longueur</span>${chips('longueur', Object.keys(LONGUEURS), k => `${LONGUEURS[k].label} · ~${Math.round(LONGUEURS[k].mots / MOTS_MIN)} min`)}</div>
 <div class="grp"><span>Mon idée</span><textarea id="opt-idee" placeholder="Ex. Delio organise un dîner où Isabelle n'était pas invitée"></textarea></div>
@@ -1211,12 +1947,90 @@ function construireFiltres() {
   $('#bib-type').innerHTML = '<option value="">Tous les types de soirée</option>' + TYPES.map(t => `<option>${esc(t)}</option>`).join('');
 }
 
+/* ---------- Page Décors : vos photos ---------- */
+const sigPhotos = () => S.photos.map(p => p.id + p.lieu + p.assetId).join('|');
+const optionsLieux = sel => `<option value="">— Choisir un lieu —</option>${DECORS.filter(d => POUR[d.cle]).map(d => `<option value="${d.cle}"${sel === d.cle ? ' selected' : ''}>${esc(d.nom)}</option>`).join('')}<option value="autre"${sel === 'autre' ? ' selected' : ''}>Autre lieu (décrit par la légende)</option>`;
+let sigListe = null;
+function majDecors() {
+  const dispo = S.assets && S.refs;
+  $('#ph-depot').querySelector('label').hidden = !dispo;
+  if (!dispo) $('#ph-note').textContent = S.assets === undefined || S.stockage === 'chargement' ? 'Connexion…' : "L'ajout de photos n'est pas disponible ici : les illustrations restent utilisées.";
+  else if (!envoiEnCours) $('#ph-note').textContent = S.photos.length ? '' : 'Aucune photo pour le moment.';
+  const liste = $('#ph-liste');
+  const sig = S.photos.map(p => [p.id, p.lieu, p.legende, p.assetId].join('§')).join('|');
+  if (sig !== sigListe && !liste.contains(document.activeElement)) {
+    sigListe = sig;
+    liste.innerHTML = S.photos.map(p => `<div class="photo" data-id="${esc(p.id)}"><img src="${esc(urlPhoto(p))}" alt="${esc(p.legende || 'Photo de décor')}" loading="lazy"><div class="c">
+<label>Lieu<select data-ph="lieu">${optionsLieux(p.lieu)}</select></label>
+<label>Légende${p.lieu === 'autre' ? '' : ' (facultative)'}<input type="text" data-ph="legende" maxlength="60" value="${esc(p.legende || '')}" placeholder="Ex. MON APPARTEMENT — MAYFAIR"></label>
+${!p.lieu ? '<span class="note alerte">Choisissez un lieu pour que la photo apparaisse dans les épisodes.</span>' : p.lieu === 'autre' && !(p.legende || '').trim() ? '<span class="note alerte">Ajoutez une légende pour que Claude sache où l\u2019utiliser.</span>' : ''}
+<div><button class="btn danger" data-act="ph-suppr" data-id="${esc(p.id)}">Retirer la photo</button></div></div></div>`).join('');
+  }
+  const lieux = $('#ph-lieux');
+  const sigL = sigPhotos();
+  if (lieux.__s !== sigL) {
+    lieux.__s = sigL;
+    lieux.innerHTML = DECORS.filter(d => POUR[d.cle]).map(d => `<figure><div class="vis">${visuelHTML(d.cle, '', 'liste')}</div><figcaption><b>${esc(d.nom)}</b>${esc(POUR[d.cle])}${S.photos.some(p => p.lieu === d.cle) ? ' · <i>votre photo</i>' : ''}</figcaption></figure>`).join('');
+  }
+}
+// Réduit une photo (1 600 px de côté au plus) et la convertit en JPEG avant l'envoi.
+function chargerImage(f) {
+  return new Promise((ok, ko) => { const u = URL.createObjectURL(f), im = new Image(); im.onload = () => { URL.revokeObjectURL(u); ok(im); }; im.onerror = () => { URL.revokeObjectURL(u); ko(new Error('illisible')); }; im.src = u; });
+}
+async function reduire(f) {
+  const im = await chargerImage(f);
+  const k = Math.min(1, 1600 / Math.max(im.naturalWidth, im.naturalHeight));
+  const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(im.naturalWidth * k)); c.height = Math.max(1, Math.round(im.naturalHeight * k));
+  c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+  return new Promise((ok, ko) => c.toBlob(b => b ? ok(b) : ko(new Error('conversion')), 'image/jpeg', .86));
+}
+let envoiEnCours = false;
+async function ajouterPhotos(fichiers) {
+  if (!S.assets || !S.refs || envoiEnCours) return;
+  envoiEnCours = true;
+  let n = 0;
+  for (const f of fichiers) {
+    $('#ph-note').textContent = `Envoi de « ${f.name} »…`;
+    let blob = null;
+    try { blob = await reduire(f); } catch { blob = /^image\/(jpeg|png|webp|gif)$/.test(f.type) ? f : null; }
+    if (!blob) { toast(`« ${f.name} » n'est pas une image lisible.`); continue; }
+    try {
+      const a = await S.assets.upload(blob);
+      const id = nouvelId();
+      const lieu = trouverCle(f.name.replace(/\.[a-z0-9]+$/i, '').replace(/[_-]+/g, ' ')) || '';
+      await S.refs.photos.doc(id).set({ id, assetId: a.id, lieu: lieu === 'ornement' ? '' : lieu, legende: '', ajout: new Date().toISOString() });
+      n++;
+    } catch (e) { toast(e?.code === 'unsupported_type' && e.message ? e.message : `L'envoi de « ${f.name} » a échoué. Réessayez.`); }
+  }
+  envoiEnCours = false;
+  $('#ph-note').textContent = n ? `${n} photo${n > 1 ? 's' : ''} ajoutée${n > 1 ? 's' : ''} : choisissez le lieu de chacune.` : '';
+  $('#ph-fichier').value = '';
+  majTout();
+}
+async function supprimerPhoto(id) {
+  const p = S.photos.find(x => x.id === id); if (!p || !S.refs) return;
+  if (!await confirmer('Retirer cette photo ?', "Elle disparaît des épisodes, qui reprennent l'illustration du lieu.", 'Retirer')) return;
+  if (await tenter(() => S.refs.photos.doc(id).delete(), 'La photo')) { try { await S.assets?.delete(p.assetId); } catch {} }
+}
+$('#ph-fichier').addEventListener('change', e => { const l = [...(e.target.files || [])]; if (l.length) ajouterPhotos(l); });
+$('#ph-liste').addEventListener('change', e => {
+  const champ = e.target.dataset.ph, carte = e.target.closest('.photo'); if (!champ || !carte || !S.refs) return;
+  const p = S.photos.find(x => x.id === carte.dataset.id); if (!p) return;
+  const maj = { ...p, [champ]: champ === 'legende' ? e.target.value.trim().slice(0, 60) : e.target.value };
+  S.photos = S.photos.map(x => x.id === p.id ? maj : x);
+  tenter(() => S.refs.photos.doc(p.id).set(maj), 'La photo');
+  if (champ === 'lieu') { sigListe = null; e.target.blur(); }
+  majTout();
+});
+
 /* ---------- Réglages de lecture ---------- */
-let taille = pref.get('taille', 2), ambiance = pref.get('ambiance', 'nuit');
+let taille = pref.get('taille', 2), ambiance = pref.get('ambiance', 'nuit'), images = pref.get('images', 'oui');
 function appliquerLecture() {
   document.documentElement.dataset.taille = String(taille);
   if (ambiance === 'sepia') document.documentElement.dataset.ambiance = 'sepia'; else delete document.documentElement.dataset.ambiance;
   for (const b of document.querySelectorAll('[data-act=amb]')) b.setAttribute('aria-pressed', String(b.dataset.val === ambiance));
+  document.documentElement.dataset.images = images;
+  for (const b of document.querySelectorAll('[data-act=img]')) b.setAttribute('aria-pressed', String(b.dataset.val === images));
 }
 
 /* ---------- Événements ---------- */
@@ -1227,7 +2041,7 @@ document.addEventListener('click', async ev => {
   if (chip) {
     const g = chip.dataset.grp, v = chip.dataset.val;
     if (g === 'personnages') S.opt.personnages = S.opt.personnages.includes(v) ? S.opt.personnages.filter(x => x !== v) : [...S.opt.personnages, v];
-    else if (g === 'longueur' || g === 'saut') S.opt[g] = v;
+    else if (g === 'longueur' || g === 'saut' || g === 'format') S.opt[g] = v;
     else { S.opt[g] = S.opt[g] === v ? '' : v; if (g === 'lieu') { S.opt.lieuLibre = ''; $('#opt-lieu').value = ''; } }
     majChips(); sauverOptions(); return;
   }
@@ -1237,6 +2051,8 @@ document.addEventListener('click', async ev => {
   if (act === 'aa') { pan.hidden = !pan.hidden; b.setAttribute('aria-expanded', String(!pan.hidden)); }
   else if (act === 'taille-' || act === 'taille+') { taille = Math.min(4, Math.max(0, taille + (act === 'taille+' ? 1 : -1))); pref.set('taille', taille); appliquerLecture(); }
   else if (act === 'amb') { ambiance = b.dataset.val; pref.set('ambiance', ambiance); appliquerLecture(); }
+  else if (act === 'img') { images = b.dataset.val; pref.set('images', images); appliquerLecture(); }
+  else if (act === 'ph-suppr') supprimerPhoto(b.dataset.id);
   else if (act === 'generer' || act === 'suivant') generer({ options: { ...S.opt } });
   else if (act === 'stop') S.gen?.ctl.abort();
   else if (act === 'reessayer' && S.gen) { const { regen, options } = S.gen; S.gen = null; generer({ regen, options }); }
@@ -1255,7 +2071,7 @@ document.addEventListener('click', async ev => {
   }
   else if (act === 'maj-cont') { const d = dernier(); if (d && !S.occupe) { S.occupe = true; await majContinuite(d.id); S.occupe = false; majTout(); } }
   else if (act === 'opt-reset') {
-    S.opt = { type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', saut: 'jours', idee: '', qualiteMax: false };
+    S.opt = { type: '', personnages: [], lieu: '', lieuLibre: '', humeur: '', longueur: 'normale', saut: 'jours', format: 'auto', idee: '', qualiteMax: false };
     $('#opt-lieu').value = ''; $('#opt-idee').value = ''; $('#opt-qmax').checked = false; majChips(); sauverOptions();
   }
   else if (act === 'section') $('#sec-' + b.dataset.i)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
@@ -1289,6 +2105,7 @@ construireOptions(); construireUnivers(); construireFiltres(); appliquerLecture(
 
 const use = n => (window.claude && typeof window.claude.use === 'function') ? Promise.resolve(window.claude.use(n)).catch(() => null) : Promise.resolve(null);
 use('sample').then(s => { S.sample = s || null; majTout(); });
+use('assets').then(a => { S.assets = a || null; majTout(); });
 
 const minuteur = setTimeout(() => { if (S.stockage === 'chargement') { S.stockage = 'lent'; majTout(); } }, 10000);
 Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
@@ -1297,7 +2114,7 @@ Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
   if (!db || !uid) { clearTimeout(minuteur); S.stockage = 'absent'; majTout(); return; }
   try {
     const serie = db.doc(`data/users/${uid}/serie`);
-    S.refs = { serie, eps: serie.collection('episodes') };
+    S.refs = { serie, eps: serie.collection('episodes'), photos: serie.collection('photos') };
   } catch { clearTimeout(minuteur); S.stockage = 'absent'; majTout(); return; }
   const echec = () => { clearTimeout(minuteur); S.stockage = 'erreur'; S.refs = null; majTout(); };
   let epsOk = false, contOk = false;
@@ -1307,6 +2124,11 @@ Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
     if (!snap.metadata.fromCache) { epsOk = true; pret(); }
     majTout();
   }, echec);
+  // Les photos de décor : facultatives, une erreur ici ne bloque rien.
+  S.refs.photos.onSnapshot(snap => {
+    S.photos = snap.docs.map(d => d.data()).filter(p => p && typeof p.id === 'string' && typeof p.assetId === 'string').sort((x, y) => String(x.ajout).localeCompare(String(y.ajout)));
+    majTout();
+  }, () => { S.photos = []; majTout(); });
   S.refs.serie.onSnapshot(snap => {
     const d = snap.exists ? snap.data() : null;
     S.continuite = d && typeof d.continuite === 'string' && d.continuite.trim() ? d.continuite : null;
@@ -1317,5 +2139,6 @@ Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
 });
 }
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

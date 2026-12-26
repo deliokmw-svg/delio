@@ -36,7 +36,7 @@ export const CONFIG = {
 
 export const TYPES_SOIREE = [
   "Dîner privé",
-  "Maison de parfum",
+  "Art & galerie",
   "Fête / anniversaire",
   "Voyage / vacances",
   "Romance",

@@ -21,19 +21,19 @@
 ### C2. La structure d'un épisode (souple, pas une checklist)
 
 1. Une ouverture forte (voir C10) : le quotidien d'un ou plusieurs personnages, ou directement l'action.
-2. Un moment DEXY (atelier, boutique, réunion, soirée) ou à la LSE, si pertinent ; plus rarement, une affaire de substitution pour ses parents.
+2. Un moment dans l'art (la galerie, un atelier d'artiste, une vente, un musée, un moment avec Odile) ou à la LSE, si pertinent.
 3. Des scènes en petit comité (deux ou trois personnages).
 4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation.
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
 
-Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, un essai olfactif à Grasse, une conversation nocturne au téléphone. C'est voulu.
+Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une conversation nocturne au téléphone. C'est voulu.
 
 ### C3. Les dîners privés à l'écrit
 
 Quand un épisode montre un dîner :
-- préparer en amont (Inès, la liste d'invités, le placement, le menu, le parfum de la soirée) ;
+- préparer en amont (Inès, la liste d'invités, le placement, le menu, l'œuvre de la soirée) ;
 - présenter chaque invité fictif en une ou deux lignes vivantes (nom, origine, métier, un détail marquant) ;
 - faire vivre la conversation : des idées, de l'esprit, des débats élégants ;
 - rappeler subtilement que **les caméras sont restées dehors** (un confessionnal *après coup* où Delio refuse d'en dire plus fonctionne très bien) ;
@@ -51,7 +51,7 @@ Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique
 
 ### C5. Les détails matériels
 
-On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, notes olfactives (cuir, oud, rhum, tabac blond, vanille noire, rose noire, encens, iris, ambre gris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
+On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, l'estimation), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
 
 **Le luxe se vit à chaque scène.** Delio et ses amis ne vivent jamais une journée ordinaire : pas de balade anodine, pas de métro, pas de café à emporter comme tout le monde. Même un mardi tranquille passe par une voiture avec chauffeur, un essayage privé, une table impossible à obtenir, un achat à cinq ou six chiffres (voir le train de vie, B2). On voit l'argent circuler concrètement : ce qu'on achète, où, pour combien, ce qu'on offre, ce qu'on réserve sur un coup de tête. Ce n'est jamais de la vantardise : c'est leur normalité, racontée avec humour.
 
@@ -81,7 +81,7 @@ Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne j
 - **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
 - La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
 - **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
-- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et le lancement du parfum, et ainsi de suite.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et la grande soirée de la galerie, et ainsi de suite.
 
 ### C10. Des épisodes qui ne se ressemblent pas
 

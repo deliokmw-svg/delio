@@ -3,7 +3,7 @@
  */
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { sectionsBible, visuelDexyExiste } from "@/lib/contenu";
+import { sectionsBible, visuelBilogExiste } from "@/lib/contenu";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Univers · Les Soirs de Mayfair" };
@@ -13,8 +13,8 @@ const SOMMAIRE: Record<string, string> = {
   B1: "Le concept",
   B2: "Delio",
   B3: "La famille",
-  B4: "DEXY",
-  "B4 bis": "Les affaires de substitution",
+  B4: "L'art chez les Bilog",
+  "B4 bis": "Les affaires de ses parents",
   B5: "Les dîners privés",
   B6: "The Usual Suspects",
   B7: "Les histoires d'amour",
@@ -56,7 +56,7 @@ const composants: Components = {
 
 export default function PageUnivers() {
   const sections = sectionsBible();
-  const visuel = visuelDexyExiste();
+  const visuel = visuelBilogExiste();
 
   return (
     <div className="apparition">
@@ -94,8 +94,8 @@ export default function PageUnivers() {
             {s.code === "B4" && visuel && (
               // eslint-disable-next-line @next/next/no-img-element
               <img
-                src="/dexy.jpg"
-                alt="Le flacon signature DEXY"
+                src="/bilog.jpg"
+                alt="La Galerie Bilog"
                 className="mx-auto mb-8 max-h-[420px] w-auto rounded-2xl shadow-2xl shadow-black/40"
               />
             )}

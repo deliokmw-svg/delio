@@ -25,10 +25,10 @@ export function lireRegles(): string {
   return lireFichier("regles-ecriture.md");
 }
 
-/** Une section « ### B4. DEXY — … » de la bible. */
+/** Une section « ### B4. L'art chez les Bilog — … » de la bible. */
 export interface SectionBible {
   code: string; // ex. « B4 », « B4 bis »
-  titre: string; // ex. « DEXY — la maison de parfum de Delio (son grand projet) »
+  titre: string; // ex. « L'art chez les Bilog — le domaine de Delio (son grand projet) »
   ancre: string; // ex. « b4 »
   contenu: string; // markdown sans la ligne de titre
 }
@@ -81,7 +81,7 @@ export function continuiteInitiale(): string {
   return `# État de continuité\n\n${corps}\n`;
 }
 
-/** Vrai si l'utilisateur a déposé son visuel du flacon dans public/dexy.jpg */
-export function visuelDexyExiste(): boolean {
-  return fs.existsSync(path.join(process.cwd(), "public", "dexy.jpg"));
+/** Vrai si l'utilisateur a déposé son visuel dans public/bilog.jpg */
+export function visuelBilogExiste(): boolean {
+  return fs.existsSync(path.join(process.cwd(), "public", "bilog.jpg"));
 }

@@ -1,6 +1,6 @@
 # Les Soirs de Mayfair
 
-Un livre du soir qui s'écrit tout seul : chaque soir, un nouvel épisode (10 à 15 minutes de lecture) de la vie de **Delio Kwedi Bilog**, qui s'occupe du côté artistique de la fortune de sa mère (la **Galerie Bilog**, la collection, les jeunes artistes), de ses dîners privés et de son cercle, **The Usual Suspects**. L'histoire s'écrit en direct sous tes yeux, se range dans une bibliothèque, et l'épisode suivant se souvient de ce qui s'est passé.
+Un livre du soir qui s'écrit tout seul : chaque soir, un nouvel épisode (10 à 15 minutes de lecture) de la vie de **Delio Kwedi Bilog**, qui supervise les chambres et les suites des **Hôtels Bilog**, les hôtels de la maison de joaillerie de sa mère (Bilog Mayfair, et Bilog Grasse qui ouvre au printemps), de ses dîners privés et de son cercle, **The Usual Suspects**. L'histoire s'écrit en direct sous tes yeux, se range dans une bibliothèque, et l'épisode suivant se souvient de ce qui s'est passé.
 
 Les épisodes sont écrits par Claude (Anthropic), à partir de la bible de l'univers (`content/bible.md`) et des règles d'écriture (`content/regles-ecriture.md`).
 
@@ -74,7 +74,7 @@ Si le téléphone se met en veille pendant l'écriture, pas de panique : l'épis
 | **Univers** | La bible présentée comme un livret. |
 | **Continuité** | L'aide-mémoire de l'histoire, mis à jour automatiquement après chaque épisode, modifiable à la main, réinitialisable. |
 
-**Comment la continuité fonctionne :** après chaque épisode, un second appel produit un résumé (5 lignes) et met à jour l'état de continuité (couples, brouilles, la galerie, prochain dîner, cadeaux, promesses, intrigues ouvertes…). L'épisode suivant reçoit cet état et les résumés des 5 derniers épisodes.
+**Comment la continuité fonctionne :** après chaque épisode, un second appel produit un résumé (5 lignes) et met à jour l'état de continuité (couples, brouilles, les hôtels, prochain dîner, cadeaux, promesses, intrigues ouvertes…). L'épisode suivant reçoit cet état et les résumés des 5 derniers épisodes.
 
 - **Régénérer** n'est possible que sur le dernier épisode (les suivants en dépendent) ; la continuité est alors recalculée à partir de l'état d'avant.
 - **Supprimer le dernier épisode** remet la continuité dans l'état d'avant cet épisode.
@@ -91,9 +91,9 @@ UNSPLASH_ACCESS_KEY=...
 
 Sans cette clé, le site fonctionne normalement : seule la légende en petites capitales s'affiche (ex. « CLARIDGE'S — LONDRES »). On peut aussi masquer les images dans les réglages **Aa**.
 
-### Ton visuel de la galerie
+### Ton visuel de l'hôtel
 
-Dépose ton image sous `public/bilog.jpg` : elle apparaîtra une fois, en tête de la fiche « L'art chez les Bilog » de la page Univers.
+Dépose ton image sous `public/bilog.jpg` : elle apparaîtra une fois, en tête de la fiche « Les Hôtels Bilog » de la page Univers.
 
 ### Changer de modèle
 
@@ -110,7 +110,7 @@ Si un modèle refuse d'écrire une demande par prudence, l'API relance automatiq
 
 ### Modifier l'univers
 
-- `content/bible.md` : la bible (personnages, l'art chez les Bilog, dîners, lieux, interdits…). Elle sert de « system prompt » à chaque épisode.
+- `content/bible.md` : la bible (personnages et leurs styles, les Hôtels Bilog, dîners, lieux, interdits…). Elle sert de « system prompt » à chaque épisode.
 - `content/regles-ecriture.md` : le format et le ton des épisodes.
 
 Les changements sont pris en compte dès l'épisode suivant, sans redémarrer.

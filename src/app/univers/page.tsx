@@ -13,7 +13,7 @@ const SOMMAIRE: Record<string, string> = {
   B1: "Le concept",
   B2: "Delio",
   B3: "La famille",
-  B4: "L'art chez les Bilog",
+  B4: "Les Hôtels Bilog",
   "B4 bis": "Les affaires de ses parents",
   B5: "Les dîners privés",
   B6: "The Usual Suspects",
@@ -97,7 +97,7 @@ export default function PageUnivers() {
               // eslint-disable-next-line @next/next/no-img-element
               <img
                 src="/bilog.jpg"
-                alt="La Galerie Bilog"
+                alt="Bilog Mayfair"
                 className="mx-auto mb-8 max-h-[420px] w-auto rounded-2xl shadow-2xl shadow-black/40"
               />
             )}

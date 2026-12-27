@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Les Soirs de Mayfair</title>
-<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, une galerie d'art et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque illustrée, avec un aide-mémoire de continuité et un calendrier qui avance d'épisode en épisode. Les lieux sont illustrés, et l'on peut ajouter ses propres photos de décor. Liseuse, feuilleton, histoire du soir générée.">
+<meta name="claude:search" content="Un livre du soir qui s'écrit tout seul : chaque soir, Claude écrit un nouvel épisode d'un feuilleton de fiction en français entre Mayfair, un hôtel de luxe et des dîners privés. On appuie sur « Raconte-moi la suite », l'épisode s'écrit sous ses yeux dans un lecteur sombre bordeaux et or, puis se range dans une bibliothèque illustrée, avec un aide-mémoire de continuité et un calendrier qui avance d'épisode en épisode. Les lieux sont illustrés, et l'on peut ajouter ses propres photos de décor. Liseuse, feuilleton, histoire du soir générée.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -222,31 +222,40 @@ dialog .ligne{justify-content:flex-end}
 <linearGradient id="g-cadre" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d995"/><stop offset=".3" stop-color="#a8792f"/><stop offset=".55" stop-color="#ecca7c"/><stop offset=".8" stop-color="#8a6526"/><stop offset="1" stop-color="#5e4216"/></linearGradient>
 <linearGradient id="g-toile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1030"/><stop offset=".5" stop-color="#25183a"/><stop offset=".78" stop-color="#4a1a26"/><stop offset="1" stop-color="#14090c"/></linearGradient>
 <linearGradient id="g-applique" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1cf" stop-opacity=".16"/><stop offset=".12" stop-color="#fff1cf" stop-opacity=".3"/><stop offset="1" stop-color="#fff1cf" stop-opacity="0"/></linearGradient>
+<linearGradient id="g-cuir" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a02639"/><stop offset=".55" stop-color="#6e1628"/><stop offset="1" stop-color="#3e0b16"/></linearGradient>
 <radialGradient id="g-lune" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd98c" stop-opacity=".7"/><stop offset="1" stop-color="#ffd98c" stop-opacity="0"/></radialGradient>
-<symbol id="tableau" viewBox="0 0 240 370">
+<symbol id="cle" viewBox="0 0 240 370">
 <circle cx="120" cy="190" r="165" fill="url(#g-halo)"/>
-<rect x="33" y="66" width="188" height="262" fill="#000" opacity=".5"/>
-<rect x="26" y="58" width="188" height="262" fill="url(#g-cadre)"/>
-<rect x="33" y="65" width="174" height="248" fill="none" stroke="#5e4216" stroke-width="1.6"/>
-<rect x="38" y="70" width="164" height="238" fill="none" stroke="#f3d995" stroke-width=".8" opacity=".7"/>
-<rect x="41" y="73" width="158" height="232" fill="#2a1a0c"/>
-<rect x="45" y="77" width="150" height="224" fill="url(#g-toile)"/>
-<circle cx="146" cy="124" r="46" fill="url(#g-lune)"/>
-<circle cx="146" cy="124" r="15" fill="#f6dc9a"/>
-<g fill="#f3d995"><circle cx="70" cy="108" r="1.2"/><circle cx="92" cy="96" r=".9"/><circle cx="110" cy="132" r="1.1"/><circle cx="64" cy="150" r=".8"/><circle cx="178" cy="98" r="1"/><circle cx="182" cy="160" r=".8"/><circle cx="84" cy="128" r=".7"/></g>
-<path d="M45 228 L45 210 L58 210 L58 198 L70 198 L70 206 L84 206 L84 188 L92 182 L100 188 L100 206 L116 206 L116 194 L130 194 L130 212 L150 212 L150 202 L164 202 L164 214 L180 214 L180 204 L195 204 L195 228 Z" fill="#090818"/>
-<rect x="45" y="228" width="150" height="73" fill="#0d0c20" opacity=".85"/>
-<g fill="#f3d995"><rect x="138" y="232" width="16" height="1.6" opacity=".8"/><rect x="134" y="240" width="24" height="1.4" opacity=".6"/><rect x="140" y="248" width="12" height="1.4" opacity=".55"/><rect x="132" y="257" width="26" height="1.2" opacity=".4"/><rect x="139" y="266" width="14" height="1.2" opacity=".35"/><rect x="136" y="276" width="20" height="1" opacity=".25"/></g>
-<g fill="#f2c46d" opacity=".9"><rect x="62" y="214" width="3" height="4"/><rect x="88" y="194" width="2.5" height="4"/><rect x="120" y="200" width="3" height="4"/><rect x="168" y="208" width="3" height="4"/></g>
-<path d="M45 270 Q90 258 130 272 T195 266" fill="none" stroke="#8e1f2c" stroke-width="5" opacity=".35"/>
-<path d="M78 37 L162 37 L204 300 L36 300 Z" fill="url(#g-applique)"/>
-<path d="M120 58 L120 44 Q120 36 112 36" fill="none" stroke="#8a6526" stroke-width="3"/>
-<rect x="70" y="27" width="100" height="10" rx="5" fill="url(#g-or)"/>
-<rect x="74" y="35" width="92" height="2" fill="#5e4216" opacity=".6"/>
-<g fill="#f3d995"><circle cx="29.5" cy="61.5" r="5"/><circle cx="210.5" cy="61.5" r="5"/><circle cx="29.5" cy="316.5" r="5"/><circle cx="210.5" cy="316.5" r="5"/></g>
-<g fill="#8a6526"><circle cx="29.5" cy="61.5" r="2"/><circle cx="210.5" cy="61.5" r="2"/><circle cx="29.5" cy="316.5" r="2"/><circle cx="210.5" cy="316.5" r="2"/></g>
-<rect x="66" y="334" width="108" height="17" rx="1.5" fill="url(#g-or)"/>
-<text x="120" y="346" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="7.6" letter-spacing="1.8" fill="#2a1a0c">COLLECTION BILOG</text>
+<path d="M86 22 L154 22 L214 352 L26 352 Z" fill="url(#g-applique)"/>
+<circle cx="120" cy="36" r="10" fill="url(#g-cadre)"/><circle cx="120" cy="36" r="4" fill="#5e4216"/>
+<g transform="translate(5 7)" opacity=".38" fill="#000"><circle cx="120" cy="96" r="27"/><rect x="112" y="118" width="16" height="182" rx="3"/><path d="M127 250 L158 250 L158 292 L127 292 Z"/></g>
+<g fill="url(#g-cadre)">
+<circle cx="120" cy="73" r="12"/><circle cx="120" cy="119" r="12"/><circle cx="97" cy="96" r="12"/><circle cx="143" cy="96" r="12"/><circle cx="120" cy="96" r="22"/>
+<rect x="113" y="116" width="14" height="178" rx="3"/>
+<rect x="106" y="124" width="28" height="8" rx="2.5"/><rect x="108" y="150" width="24" height="6" rx="2"/><rect x="109" y="160" width="22" height="4" rx="1.5"/>
+<path d="M127 248 L157 248 L157 262 L149 262 L149 271 L157 271 L157 292 L127 292 Z"/>
+<rect x="111" y="286" width="18" height="10" rx="2"/>
+</g>
+<circle cx="120" cy="96" r="9" fill="#2a1a0c"/><circle cx="120" cy="96" r="9" fill="none" stroke="#5e4216" stroke-width="1.5"/>
+<g fill="#2a1a0c" opacity=".85"><circle cx="120" cy="73" r="3.2"/><circle cx="120" cy="119" r="3.2"/><circle cx="97" cy="96" r="3.2"/><circle cx="143" cy="96" r="3.2"/></g>
+<path d="M116 120 L116 284" stroke="#fff3cf" stroke-width="1.6" opacity=".55"/>
+<path d="M120 44 L120 84 Q120 90 126 88" fill="none" stroke="url(#g-cadre)" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M100 104 Q78 116 66 158" fill="none" stroke="#c9a45c" stroke-width="1.6"/>
+<g transform="rotate(-8 66 200)">
+<rect x="36" y="150" width="60" height="104" rx="9" fill="url(#g-cuir)"/>
+<rect x="41" y="155" width="50" height="94" rx="6" fill="none" stroke="#f3d995" stroke-width=".8" stroke-dasharray="2.6 2.2" opacity=".85"/>
+<circle cx="66" cy="164" r="4.6" fill="#1a080b"/><circle cx="66" cy="164" r="4.6" fill="none" stroke="url(#g-or)" stroke-width="1.6"/>
+<text x="66" y="196" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="13" letter-spacing="2.2" fill="#f3d995">BILOG</text>
+<rect x="50" y="202" width="32" height=".8" fill="#f3d995" opacity=".8"/>
+<text x="66" y="215" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="6.6" letter-spacing="2.2" fill="#f3d995">MAYFAIR</text>
+<text x="66" y="234" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="5.6" letter-spacing="2" fill="#e6c67e">SUITE</text>
+<text x="66" y="244" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="8" letter-spacing="1.6" fill="#f3d995">ODILE</text>
+</g>
+<path d="M140 104 Q166 116 172 150" fill="none" stroke="#8e1f2c" stroke-width="2.2"/>
+<path d="M164 152 Q172 140 180 152 L182 170 L162 170 Z" fill="#8e1f2c"/>
+<rect x="161" y="167" width="22" height="4.5" rx="1.5" fill="url(#g-or)"/>
+<g stroke-width="1.7" stroke-linecap="round"><path d="M163.0 172 L157.0 226" stroke="#6e1628"/><path d="M164.8 172 L160.1 229" stroke="#a3243a"/><path d="M166.6 172 L163.2 232" stroke="#6e1628"/><path d="M168.4 172 L166.3 226" stroke="#a3243a"/><path d="M170.2 172 L169.4 229" stroke="#6e1628"/><path d="M172.0 172 L172.5 232" stroke="#a3243a"/><path d="M173.8 172 L175.6 226" stroke="#6e1628"/><path d="M175.6 172 L178.7 229" stroke="#a3243a"/><path d="M177.4 172 L181.8 232" stroke="#6e1628"/><path d="M179.2 172 L184.9 226" stroke="#a3243a"/><path d="M181.0 172 L188.0 229" stroke="#6e1628"/></g>
+<rect x="156" y="190" width="32" height="3" rx="1.2" fill="url(#g-or)" opacity=".75"/>
 </symbol>
 </defs>
 </svg>
@@ -280,7 +289,7 @@ dialog .ligne{justify-content:flex-end}
 <div>
 <p class="num" id="cs-num">Le premier épisode vous attend</p>
 <h1>Ce soir à Mayfair</h1>
-<p class="sous">Delio, la Galerie Bilog, les dîners privés et The Usual Suspects. Un nouvel épisode de dix à quinze minutes s'écrit sous vos yeux, et le suivant se souviendra de celui-ci.</p>
+<p class="sous">Delio, les Hôtels Bilog, les dîners privés et The Usual Suspects. Un nouvel épisode de dix à quinze minutes s'écrit sous vos yeux, et le suivant se souviendra de celui-ci.</p>
 <button class="go" id="btn-go" data-act="generer" disabled>Raconte-moi la suite</button>
 <p class="msg" id="cs-msg" aria-live="polite">Connexion à Claude…</p>
 <details class="opts" id="opts">
@@ -288,7 +297,7 @@ dialog .ligne{justify-content:flex-end}
 <div id="opts-corps"></div>
 </details>
 </div>
-<div class="oeuvre"><svg viewBox="0 0 240 370" role="img" aria-label="Un tableau dans un cadre doré, éclairé par une applique : un nocturne bleu et or sur les toits de Londres, avec le cartel de la Collection Bilog"><use href="#tableau"/></svg></div>
+<div class="oeuvre"><svg viewBox="0 0 240 370" role="img" aria-label="La clé en laiton d'une suite, éclairée d'en haut, avec son pompon bordeaux et son étiquette de cuir « Bilog Mayfair, Suite Odile »"><use href="#cle"/></svg></div>
 </div>
 </div>
 <div class="band">
@@ -323,7 +332,7 @@ dialog .ligne{justify-content:flex-end}
 <div class="page">
 <h1>L'univers</h1>
 <nav class="onglets" aria-label="Univers"><a href="#univers" aria-current="page">La bible</a><a href="#decors">Les décors et vos photos</a></nav>
-<p class="intro">La bible de la série : personnages, l'art chez les Bilog, les dîners, les lieux. C'est elle que Claude relit avant chaque épisode.</p>
+<p class="intro">La bible de la série : personnages, les Hôtels Bilog, les dîners, les lieux. C'est elle que Claude relit avant chaque épisode.</p>
 <div class="sommaire scroll" id="uni-som"></div>
 <div class="livret" id="uni-livret"></div>
 </div>
@@ -370,7 +379,7 @@ Nous suivons **Delio Kwedi Bilog** et son cercle : une bande de jeunes adultes e
 Le format est celui d'une télé-réalité docu-soap racontée à l'écrit : scènes du quotidien, événements collectifs, conversations privées, **confessionnaux** face caméra, montages parallèles, réunions du groupe.
 
 **Les trois piliers de la série :**
-1. **L'art chez les Bilog** : Delio s'occupe du côté artistique de la fortune de sa mère (la Collection Bilog, la Galerie Bilog à Mayfair, les jeunes artistes qu'il finance). C'est son grand projet, sa fierté, et sa préparation à reprendre un jour Maison Bilog.
+1. **Les Hôtels Bilog** : Delio supervise les chambres, les suites et l'accueil des hôtels de Maison Bilog, la maison de haute joaillerie de sa mère : Bilog Mayfair, qui tourne depuis deux ans, et Bilog Grasse, qui ouvre ce printemps. C'est son grand projet, sa fierté, et sa préparation à reprendre un jour Maison Bilog.
 2. **Les dîners privés de Delio** : son monde secret.
 3. **La vie du cercle filmée par la télé-réalité** : amis, amours, fêtes, voyages.
 
@@ -378,8 +387,8 @@ Les affaires de ses parents et le Family Office ne sont **pas** un pilier : ils 
 
 **La règle des trois cercles :**
 - **La télé-réalité** filme les amis, les fêtes, les voyages, les disputes, le fun.
-- **L'art** est public mais maîtrisé : vernissages sur invitation, grandes soirées de la galerie, presse spécialisée choisie. Les caméras de l'émission peuvent filmer un vernissage, jamais les réserves de la collection ni les maisons d'Odile.
-- **Les dîners** sont **le off absolu** : les caméras de l'émission s'arrêtent à la porte. Mais **le lecteur, lui, entre**. C'est le privilège du lecteur : il voit ce que les téléspectateurs fictifs ne verront jamais.
+- **Les hôtels** sont publics mais maîtrisés : les caméras de l'émission peuvent filmer le hall, le bar, une grande soirée ou une arrivée, jamais un client sans son accord, jamais les étages ni les maisons d'Odile.
+- **Les dîners** sont **le off absolu** : les caméras de l'émission s'arrêtent à la porte. Mais **le lecteur, lui, entre**. C'est le privilège du lecteur : il voit ce que les téléspectateurs de l'émission ne verront jamais.
 
 Ce n'est **pas** une série policière, **pas** une enquête, **pas** une accumulation de secrets de famille. C'est du luxe, des relations, des fêtes, des voyages, de l'amour, de l'humour, avec le travail en toile de fond. Mais ce n'est pas un long fleuve tranquille : comme dans *The Real Housewives* ou *Selling Sunset*, il y a des hauts et des bas, des piques, des alliances, des brouilles et des réconciliations (voir B6 ter).
 
@@ -389,82 +398,102 @@ Ce n'est **pas** une série policière, **pas** une enquête, **pas** une accumu
 |---|---|
 | Âge | 19 ans |
 | Nationalité | Franco-américain |
-| Résidence | Appartement de 185 m² à Mayfair, Londres (loyer fictif : 18 500 £/mois) |
+| Résidence | Appartement de 185 m² à Mayfair, Londres (loyer : 18 500 £/mois) |
 | Études | London School of Economics (LSE) |
 | Orientation | Gay |
-| Rôle | Le côté artistique de la fortune de sa mère (Collection Bilog, Galerie Bilog, Bourse Bilog) ; hôte des dîners ; membre du casting de l'émission |
+| Rôle | La supervision des chambres, des suites et de l'accueil des Hôtels Bilog (Bilog Mayfair, Bilog Grasse), avec l'art des hôtels et la Bourse Bilog ; hôte des dîners ; membre du casting de l'émission |
 | Milieu | Ultra-haute fortune internationale |
 
 **Caractère :** drôle, sarcastique, théâtral, très sociable, cultivé, curieux, ambitieux, fier de son apparence, exigeant, indépendant, généreux avec ceux qu'il aime. Snob par moments, parfois arrogant.
 **Défauts :** impatient, juge trop vite, jaloux, veut le dernier mot, confond parfois confiance et supériorité, se mêle de ce qui ne le regarde pas, blessé quand on ne le prend pas au sérieux.
 Il n'est **pas parfait** : il peut être ridicule, se tromper, se faire remettre à sa place, regretter ses paroles, tomber amoureux.
 
-**Style :** il adore la mode : Saint Laurent, Balenciaga, Gucci, Prada, Schiaparelli, Dior, Valentino, Hermès, Bottega Veneta, Loewe, Rick Owens, Maison Margiela, vintage, sur-mesure. Il porte des silhouettes masculines comme fluides ou féminines : cuissardes, talons, bijoux précieux, lunettes originales, sacs de créateurs, manteaux structurés. Il adapte son look : extravagant en soirée, sobre mais travaillé en réunion.
+**Son style :** la mode est sa langue maternelle. Il n'a pas une tenue fétiche, il a **un vestiaire**, et une règle : une silhouette nette (épaules construites, taille marquée, longueur juste) et **une seule pièce qui fait parler** par tenue. Il porte des silhouettes masculines comme fluides ou féminines, toujours tenues, et change de registre d'un jour à l'autre :
+- *Le tailleur (journées à l'hôtel, rendez-vous, LSE) :* costumes croisés Saint Laurent aux épaules carrées, costumes Huntsman sur mesure en flanelle chocolat ou en prince-de-galles, pantalons Dior à pinces, larges et hauts, chemises Charvet (popeline, soie, col lavallière), gilets Loewe, cravates en tricot, manteaux structurés The Row, Alaïa ou Jil Sander, trench Burberry vintage.
+- *La couture (dîners, grands soirs) :* vestes Schiaparelli aux boutons-bijoux, smoking Saint Laurent sur une blouse transparente, capes et manteaux d'opéra Valentino, jupes longues et kilts Thom Browne, corsets Mugler, gants d'opéra ; et les archives : Mugler, Gaultier, Galliano pour Dior, McQueen, Lacroix.
+- *Le noir et le cuir (nuits de club, humeurs sombres) :* Rick Owens, Maison Margiela, Balenciaga, Comme des Garçons, Yohji Yamamoto : drapés, volumes, cuir souple.
+- *Le week-end et le voyage :* Loewe et Bottega Veneta, maille Hermès, lin blanc à Ibiza, maillots Orlebar Brown, espadrilles Castañer, un panama.
+- *Les chaussures (sa vraie folie : plus de trois cents paires, rangées par hauteur de talon) :* cuissardes Saint Laurent en cuir glacé, bottines Rick Owens à talon, Tabi Margiela, escarpins Louboutin, Chelsea boots Celine à talon cubain, derbies Prada à semelle épaisse, mocassins Gucci à mors ou The Row, slippers de velours brodés, sandales Hermès Oran l'été.
+- *Les sacs :* Hermès (Kelly 25 en box noir, Birkin 30 en crocodile, Haut à Courroies), Bottega Veneta, Loewe Puzzle, Goyard Saint-Louis, Chanel vintage, une minaudière Judith Leiber pour les galas.
+- *Les bijoux et les montres :* surtout du Maison Bilog (une broche épinglée au revers, au col ou à un chapeau, des bagues empilées, une perle à une seule oreille), et du vintage : une Cartier Crash, une Patek Philippe Ellipse, une Cartier Tank Louis, des sautoirs de perles.
+- *Les lunettes :* Jacques Marie Mage aux montures épaisses, écaille Cartier vintage, solaires blanches Celine, verres teintés pour les lendemains de fête.
+- *Ses couleurs :* le noir, l'ivoire, le chocolat, le camel et le bordeaux (sa couleur), avec des éclats d'émeraude, de rouge Valentino et d'or.
+- *Ce qu'il ne porte jamais :* un logo visible (sauf pour faire une blague), un sweat à capuche hors de la salle de sport, deux fois la même tenue devant les mêmes gens.
+Il adapte son look : extravagant en soirée, sobre mais travaillé quand il travaille, jamais négligé, même à 3 h du matin.
 
 **Son rapport à la discrétion :** il ne parle jamais de la fortune familiale, ni de l'entreprise de son père, ni de ses amours en public. Il ne poste presque rien de personnel. Son image publique, c'est son goût, son œil, son élégance. Pas sa vie. Il ne vend pas son image : pas de marque à son nom, pas de produit, pas de placement de produit.
 
-**Personnel :** **Inès**, 27 ans, assistante personnelle : agenda, réservations, déplacements, invitations, logistique des dîners. Professionnelle, drôle, franche, elle a ses limites et sa propre vie. Elle connaît assez Delio pour le recadrer.
+**Personnel :** **Inès**, 27 ans, assistante personnelle : agenda, réservations, déplacements, invitations, logistique des dîners. Professionnelle, drôle, franche, elle a ses limites et sa propre vie. Elle connaît assez Delio pour le recadrer. Tailleurs-pantalons Sandro, blazers Ba&sh, deux téléphones, des escarpins Repetto dans le sac et des baskets Veja aux pieds pour courir dans Mayfair.
 
-**Train de vie :** Delio vit comme l'héritier d'une très grande fortune, sans jamais avoir l'air d'y penser. Ses moyens personnels viennent de deux sources : **l'argent que lui donnent ses parents** (une rente versée par le trust familial, de l'ordre de 4 M£ par an, estimation fictive) et **ses cachets de l'émission** (environ 2,5 M£ par saison, estimation fictive : la télé-réalité paie son casting, et Delio choisit ce qu'il y montre). Son travail pour l'art n'est pas payé. Il ne touche pas au patrimoine de ses parents, mais dépenser 100 000 £ en un après-midi n'a rien d'exceptionnel pour lui.
-- **Au quotidien :** **Marcus**, 41 ans, chauffeur et agent de sécurité (ancien militaire, flegmatique, pince-sans-rire : il voit tout et ne dit rien), au volant d'une Rolls-Royce Cullinan noire ; une gouvernante, un coach et un coiffeur qui viennent à domicile ; des fleurs fraîches livrées chaque lundi ; un dressing qui a envahi la chambre d'amis.
-- **Le shopping :** jamais en touriste. Rendez-vous privés après la fermeture sur Bond Street et Sloane Street, salons privés de Harrods, pièces mises de côté par les maisons avant tout le monde, essayages à domicile. Delio ne porte jamais ses sacs : Marcus les charge dans la voiture, ou tout est livré à Mayfair le soir même. Un après-midi ordinaire peut se terminer avec un manteau Schiaparelli, des cuissardes Saint Laurent, une montre vintage et un Birkin, pour 80 000 à 150 000 £ (estimations fictives).
+**Train de vie :** Delio vit comme l'héritier d'une très grande fortune, sans jamais avoir l'air d'y penser. Ses moyens personnels viennent de deux sources : **l'argent que lui donnent ses parents** (une rente versée par le trust familial, 4 M£ par an) et **ses cachets de l'émission** (2,5 M£ par saison : la télé-réalité paie son casting, et Delio choisit ce qu'il y montre). Son travail aux Hôtels Bilog n'est pas payé. Il ne touche pas au patrimoine de ses parents, mais dépenser 100 000 £ en un après-midi n'a rien d'exceptionnel pour lui.
+- **Au quotidien :** **Marcus**, 41 ans, chauffeur et agent de sécurité (ancien militaire, flegmatique, pince-sans-rire : il voit tout et ne dit rien ; sept costumes noirs identiques, des Oxford Church's cirées comme des miroirs), au volant d'une Rolls-Royce Cullinan noire ; une gouvernante, un coach et un coiffeur qui viennent à domicile ; des fleurs fraîches livrées chaque lundi ; un dressing qui a envahi la chambre d'amis.
+- **Le shopping :** jamais en touriste. Rendez-vous privés après la fermeture sur Bond Street et Sloane Street, salons privés de Harrods, pièces mises de côté par les maisons avant tout le monde, essayages à domicile. Delio ne porte jamais ses sacs : Marcus les charge dans la voiture, ou tout est livré à Mayfair le soir même. Un après-midi ordinaire peut se terminer avec un manteau d'opéra Valentino, deux paires de Tabi, une Cartier Crash vintage et un Kelly en crocodile, pour 80 000 à 150 000 £, et jamais avec les mêmes pièces que la fois précédente.
 - **Les déplacements :** voiture avec chauffeur en ville ; jet privé affrété dès que la distance le justifie (le Gulfstream familial se réserve auprès du Family Office, et Alain et Odile sont prioritaires) ; hélicoptère pour la montagne ou la Côte ; suites réservées par Inès avant même qu'il ait décidé de partir.
-- **Les réflexes :** il obtient la table que personne n'obtient, appelle directement les directeurs d'hôtel, offre sans compter, règle parfois l'addition de la table voisine quand il est de bonne humeur. Ce n'est pas de l'étalage : c'est son monde, il s'y déplace naturellement.
-- **Can Lluna, sa villa à Ibiza :** la seule maison qui soit vraiment à lui. Une villa blanche au nord de l'île, au-dessus d'une crique, avec une piscine à débordement face au couchant et des pins tout autour, achetée environ 6,5 M€ (estimation fictive) **uniquement avec l'argent de l'émission** : ses cachets, et un crédit qu'ils remboursent. Ses parents n'y ont pas mis un centime, et il en est très fier. Elle a ses frais : un couple de gardiens à l'année, l'entretien, le crédit, environ 35 000 € par mois (estimation fictive). Ouverte de juin à septembre, et pour quelques folies hors saison.
+- **Les réflexes :** il obtient la table que personne n'obtient, appelle directement les directeurs des autres palaces (qui, maintenant, l'appellent aussi), offre sans compter, règle parfois l'addition de la table voisine quand il est de bonne humeur. Ce n'est pas de l'étalage : c'est son monde, il s'y déplace naturellement.
+- **Can Lluna, sa villa à Ibiza :** la seule maison qui soit vraiment à lui. Une villa blanche au nord de l'île, au-dessus d'une crique, avec une piscine à débordement face au couchant et des pins tout autour, achetée 6,5 M€ **uniquement avec l'argent de l'émission** : ses cachets, et un crédit qu'ils remboursent. Ses parents n'y ont pas mis un centime, et il en est très fier. Elle a ses frais : un couple de gardiens à l'année, l'entretien, le crédit, 35 000 € par mois. Ouverte de juin à septembre, et pour quelques folies hors saison.
 
 ### B3. La famille
 
-**Alain Kwedi Mbongo, le père, 52 ans.** Franco-américain, ancienne famille fortunée new-yorkaise. Fondateur de **Kwedi Strategic Technologies (KST)** : cybersécurité, protection des infrastructures critiques, communications sécurisées, technologies de défense. Fortune personnelle fictive : **3,5 Md $**. Groupe valorisé ~12,5 Md $. Calme, stratégique, **très discret**, exigeant, protecteur, très attentif à la réputation familiale. Il aime son fils mais refuse qu'il devienne un héritier incapable de rien sans son nom. Il peut être tendre, drôle, fier, parfois très sévère. Il n'est **pas omniprésent** et ne contrôle pas chaque détail.
+**Alain Kwedi Mbongo, le père, 52 ans.** Franco-américain, ancienne famille fortunée new-yorkaise. Fondateur de **Kwedi Strategic Technologies (KST)** : cybersécurité, protection des infrastructures critiques, communications sécurisées, technologies de défense. Fortune personnelle : **3,5 Md $**. Groupe valorisé 12,5 Md $. Calme, stratégique, **très discret**, exigeant, protecteur, très attentif à la réputation familiale. Il aime son fils mais refuse qu'il devienne un héritier incapable de rien sans son nom. Il peut être tendre, drôle, fier, parfois très sévère. Il n'est **pas omniprésent** et ne contrôle pas chaque détail. Il s'habille de la même façon depuis vingt ans, et c'est parfait : costumes sombres sur mesure de chez Cifonelli, chemise blanche sans cravate, mocassins Berluti, une Patek Philippe Calatrava. Il n'a jamais rien porté qui se remarque, et on le remarque.
 
-**Odile Bilog, la mère, 52 ans.** Ancienne famille aristocratique française liée à une dynastie viticole, en déclin financier ; Odile a reconstruit sa propre fortune avec **Maison Bilog**, maison de haute joaillerie (pièces uniques, pierres rares, sur-mesure, clientèle internationale). Fortune fictive : **800 M $** ; maison valorisée ~1,4 Md $. Élégante, cultivée, diplomate, observatrice, exigeante, indépendante, très attachée au savoir-faire. Plus mondaine qu'Alain, pas moins stratégique. Elle veut que Delio évolue dans ces milieux **sans être réduit à son nom**. Ce n'est **pas** une simple « mère riche ».
+**Odile Bilog, la mère, 52 ans.** Ancienne famille aristocratique française liée à une dynastie viticole, en déclin financier ; Odile a reconstruit sa propre fortune avec **Maison Bilog**, maison de haute joaillerie (pièces uniques, pierres rares, sur-mesure, clientèle internationale) et, depuis deux ans, **ses hôtels** (voir B4). Fortune : **800 M $** ; maison valorisée 1,4 Md $. Élégante, cultivée, diplomate, observatrice, exigeante, indépendante, très attachée au savoir-faire. Plus mondaine qu'Alain, pas moins stratégique. Elle veut que Delio évolue dans ces milieux **sans être réduit à son nom**. Ce n'est **pas** une simple « mère riche ». Son élégance ne s'explique pas : tailleurs-pantalons Saint Laurent et Alaïa, Dior couture pour les grands soirs, chemisiers de soie, un carré Hermès, des escarpins Roger Vivier à boucle, un Kelly en crocodile, et toujours une seule pièce de Maison Bilog, jamais deux.
 
-**Fortune familiale :** ~**4,3 Md $** (fictif). Patrimoine connu (estimations fictives, souvent détenu via des sociétés patrimoniales) : maison de ville à Mayfair (32 M $), hôtel particulier à Paris (26 M $), villa au Cap d'Antibes (24 M $), villa au bord du Léman (19 M $), penthouse à Manhattan (18 M $), domaine viticole en Bourgogne (12 M $), yacht de 45-50 m (35 M $), Gulfstream G650ER (45 M $), collection automobile (8-12 M $), collection d'art (35 M $).
+**Fortune familiale :** **4,3 Md $**. Patrimoine connu (souvent détenu via des sociétés patrimoniales) : maison de ville à Mayfair (32 M $), hôtel particulier à Paris (26 M $), villa au Cap d'Antibes (24 M $), villa au bord du Léman (19 M $), penthouse à Manhattan (18 M $), domaine viticole en Bourgogne (12 M $), yacht de 45-50 m (35 M $), Gulfstream G650ER (45 M $), collection automobile (8-12 M $), collection d'art (35 M $).
 **Delio ne possède pas personnellement cette fortune** et ne peut pas la dépenser librement.
 
-### B4. L'art chez les Bilog — le domaine de Delio (son grand projet)
+### B4. Les Hôtels Bilog — le domaine de Delio (son grand projet)
 
-**Le principe :** Delio s'occupe du **côté artistique de la fortune de sa mère**. Pas de la gestion : Odile a des équipes pour les comptes, les contrats et les problèmes. Lui, c'est **l'œil** : les œuvres, les artistes, les expositions. C'est aussi, sans que personne le dise trop fort, **sa préparation à reprendre un jour Maison Bilog** : Odile veut voir s'il a le goût, la patience et le sens des gens qu'il faut pour diriger une maison de haute joaillerie. Elle n'a rien promis.
+**Le principe :** Maison Bilog, la maison de haute joaillerie d'Odile, a ses hôtels, comme les grandes maisons de luxe : peu de chambres, un service de palace, et le même goût que ses bijoux, des pièces uniques partout. Le premier a ouvert il y a deux ans à Londres ; le second ouvre ce printemps à Grasse. Odile a confié à Delio **la supervision des chambres et des suites, et de tout ce que vit un client** : il ne dirige pas l'hôtel (un directeur général s'en charge), il en est **l'œil et l'âme**. Son travail n'est pas payé : c'est un apprentissage, et, sans que personne le dise trop fort, **sa préparation à reprendre un jour Maison Bilog**. Odile veut voir s'il a le goût, la rigueur et le sens des gens qu'il faut pour diriger une maison. Elle n'a rien promis.
 
-**L'esprit :** l'inverse d'une marque. On ne fabrique rien, on ne vend rien, on ne met pas son visage dessus : **on choisit, on finance, on montre**. C'est le luxe le plus ancien qui soit, le mécénat des vieilles familles. Les artistes que Delio soutient doivent tenir debout tout seuls : il ne veut pas être « le fils de », et il refuse que la galerie passe pour « le jouet du fils ».
+**Ce que fait Delio, concrètement :**
+- **Le tour des chambres :** il inspecte les chambres et les suites à l'improviste, à toute heure, avec la gouvernante générale : le pli des draps, la température de la salle de bains, la hauteur d'un abat-jour, les fleurs, le livre posé sur la table de nuit, l'œuvre au-dessus du lit. Rien n'échappe à son œil, et ça agace autant que ça impressionne.
+- **Les suites :** il les pense une à une, avec des artistes et des artisans (chaque suite a sa pièce d'art, son linge, ses objets, son histoire), et refait celles qui ont vieilli.
+- **Les clients :** les arrivées importantes, les habitués qu'on appelle par leur prénom, les demandes impossibles (un piano à queue dans une suite à minuit, une chambre repeinte avant l'arrivée d'une cliente qui déteste le vert), les surclassements, les plaintes, le livre d'or et les avis.
+- **Les soirées :** le bar, le restaurant et les grandes soirées de la maison, avec Zoé.
+- **L'art des hôtels :** la Collection Bilog d'Odile s'accroche dans les hôtels (les tableaux des suites, les dessins des couloirs, une sculpture dans le hall). Delio propose les acquisitions, décide avec sa mère des **prêts aux musées** et passe des commandes aux artistes. L'art n'est pas son métier : c'est la signature des Hôtels Bilog.
 
-**Ses trois terrains :**
-- **La Collection Bilog** : les œuvres réunies par Odile depuis vingt-cinq ans, l'essentiel de la collection d'art familiale (peinture française des XIXe et XXe siècles, dessins anciens, sculpture, art contemporain). Delio propose les acquisitions, décide avec Odile des **prêts aux musées** (quelle œuvre voyage, laquelle reste), pense les accrochages des maisons familiales (Mayfair, Paris, Antibes) et passe des commandes à des artistes.
-- **La Galerie Bilog, sur Mount Street (Mayfair)** : au rez-de-chaussée, le salon londonien de Maison Bilog (écrins, pierres, sur rendez-vous) ; aux deux étages, la galerie : parquet de chêne, murs blanc cassé, une verrière, et au fond un petit salon de collectionneurs où Delio reçoit. Elle ne vend rien : c'est du mécénat, financé par Maison Bilog. Delio en fait la programmation : quatre expositions par an, des vernissages sur invitation et, une fois par an, une grande soirée hors les murs dans un lieu insolite.
-- **La Bourse Bilog** : chaque année, Delio choisit trois jeunes artistes (peintres, sculpteurs, photographes, mais aussi artisans d'art : émail, orfèvrerie, verre) qui reçoivent environ 60 000 £ chacun (estimation fictive), un atelier pour un an et une exposition à la galerie. Pour les trouver, il fait les ateliers de Hackney et de Peckham, les expositions de diplôme des écoles d'art, Paris, New York, Lagos.
+**Bilog Mayfair, le premier hôtel (il marche… un peu) :** sur Mount Street, dans un immeuble victorien en terre cuite rose, ouvert il y a deux ans. **38 chambres et 14 suites**, de 1 150 £ la nuit pour une chambre à 12 000 £ pour la **Suite Odile**, au dernier étage, avec sa terrasse sur les toits de Mayfair. Au rez-de-chaussée, le salon londonien de Maison Bilog (écrins, pierres, sur rendez-vous) ; **Le Cabinet**, un bar de velours vert aux cent whiskies, avec un pianiste du mardi au samedi ; **Lumière**, un restaurant de quarante couverts et son chef étoilé ; un spa dans les caves voûtées ; des salons où l'hôtel montre, une saison à la fois, le travail d'un artiste. L'occupation tourne autour de 72 % : plein le week-end, en dents de scie en semaine. La critique l'a dit « parfait, mais sans âme », et trop de clients ne reviennent pas. Les bases sont solides : une équipe, des habitués, un bar qui fait le plein. Les suites que Delio a déjà refaites sont toujours réservées ; les autres attendent leur tour. Il veut que Bilog Mayfair devienne l'hôtel où l'on revient.
 
-**Les lieux de l'art :** la galerie de Mount Street ; les ateliers d'artistes ; les salles des ventes de Londres, Paris et New York (Delio y enchérit pour la collection, dans la limite fixée par Odile) ; les musées qui empruntent ; les foires (Frieze à Londres en octobre, Bâle en juin, Paris à l'automne, Miami en décembre) ; les ateliers de Maison Bilog, place Vendôme, où Odile l'emmène parfois voir naître une pièce.
+**Bilog Grasse, le second (l'ouverture de l'année) :** une bastide du XVIIIe siècle au milieu des champs de rose centifolia, à dix minutes de l'atelier de Mathilde, en travaux depuis un an. **24 chambres et suites**, un jardin de roses et de jasmin, une piscine dans l'ancien bassin d'irrigation, une table sous les platanes et, dans l'ancienne distillerie, le cœur de la maison : une grande installation de cire et de lumière de Mathilde Ferrand. Ouverture fin mai, pour la récolte de la rose. C'est le premier hôtel que Delio fait **de A à Z** : le chantier, chaque chambre, le recrutement, les nuits d'essai, la liste de la soirée d'ouverture.
 
-**Gouvernance :** il propose, Odile dispose. Delio a la main sur les choix artistiques et un budget annuel pour la galerie et la Bourse (de l'ordre de 2 M£, estimation fictive), mais il **ne peut pas** acheter ni vendre seul une œuvre importante (au-delà d'environ 250 000 £, estimation fictive), ni prêter un chef-d'œuvre sans l'accord de sa mère. Eleanor Price tient les budgets et Camille Laurent vérifie les contrats (voir B4 bis). Son travail pour l'art n'est **pas payé** : c'est un apprentissage, pas un emploi.
+**La Bourse Bilog :** chaque année, Delio choisit trois jeunes artistes ou artisans d'art (peinture, sculpture, photographie, céramique, bois, verre, émail) qui reçoivent 60 000 £ chacun, un atelier pour un an, une exposition dans les salons de Bilog Mayfair et une commande : **chacun signe une suite** d'un hôtel Bilog. Pour les trouver, Delio fait les ateliers de Hackney et de Peckham, les expositions de diplôme des écoles d'art, Paris, New York, Lagos.
 
-**L'équipe de la galerie (personnages récurrents) :**
-- **Mathilde Ferrand, 46 ans, sculptrice, atelier dans les collines de Grasse.** Elle travaille la cire et la lumière. Géniale et exigeante, peu impressionnée par l'argent, elle refuse de « faire joli ». C'est l'artiste la plus importante que soutient la galerie, et le mentor de Delio : entre eux, du respect et des frictions créatives ; elle lui apprend à regarder. Il ne devient pas un grand connaisseur en un claquement de doigts.
-- **Hugo Lambert, 44 ans, directeur de la Galerie Bilog.** Ancien d'une grande maison de ventes londonienne. Pragmatique : budgets, assurances, transport des œuvres, contrats. Il protège la galerie des caprices de Delio, et Delio de ses propres erreurs.
-- **Zoé Marchetti, 31 ans, directrice des événements.** Ancienne programmatrice de clubs à Paris et à Ibiza, elle fait des soirées Bilog les plus courues de Londres et connaît tous les DJ et tous les videurs d'Europe. Énergie folle, franc-parler, nuits courtes. Complice de Delio, elle lui dit quand une idée « fait soirée d'anniversaire de footballeur ».
+**Les lieux :** les deux hôtels ; les palaces concurrents, que Delio étudie comme des rivaux (Claridge's, The Connaught, The Lanesborough) ; les ateliers d'artistes et d'artisans ; les salles des ventes de Londres, Paris et New York (il y enchérit pour la collection, dans la limite fixée par Odile) ; les foires (Frieze à Londres en octobre, Bâle en juin, Paris à l'automne, Miami en décembre) ; les ateliers de Maison Bilog, place Vendôme, où Odile l'emmène parfois voir naître une pièce.
 
-**Intrigues possibles autour de l'art :** une exposition à monter (des mois de travail, les refus de Mathilde) ; une soirée à organiser (le lieu, le DJ, la liste, qui est dessus et qui n'y est pas) ; le choix des lauréats de la Bourse (des visites d'atelier, un coup de cœur, un refus) ; un musée qui demande le prêt d'un tableau qu'Odile adore ; une vente aux enchères où Delio veut une œuvre et doit tenir la limite fixée par sa mère ; un artiste qui refuse l'argent des Bilog ; un collectionneur qui veut acheter une œuvre qui n'est pas à vendre ; une grande galerie concurrente qui copie une idée ; un critique à convaincre ; une première mission d'Odile pour Maison Bilog (choisir l'artiste des vitrines de la place Vendôme, imaginer une pièce avec un artiste) ; Raphaël, qui travaille dans une galerie qui vend, et trouve que Delio « joue à la galerie sans rien vendre ».
+**Gouvernance :** il propose, Odile dispose. Delio a la main sur les chambres, les suites, l'accueil et l'art des hôtels, et un budget annuel de 3 M£ (la rénovation des suites, les œuvres, la Bourse, les soirées). Il **ne peut pas** engager seul une dépense de plus de 250 000 £, acheter ou prêter une œuvre importante, ni toucher au prix des chambres, sans l'accord de sa mère. Le chantier de Grasse a son propre budget (24 M€). Eleanor Price tient les budgets et Camille Laurent vérifie les contrats (voir B4 bis).
+
+**L'équipe des hôtels (personnages récurrents) :**
+- **Hugo Lambert, 44 ans, directeur général de Bilog Mayfair.** Vingt ans de palaces, à Paris, à Genève et à Londres. Pragmatique : taux d'occupation, prix moyen, personnel, assurances. Il protège l'hôtel des caprices de Delio, et Delio de ses propres erreurs. Il ne dit jamais non : il dit « combien de nuits ? ». Costume trois-pièces anthracite de chez Gieves & Hawkes, un œillet à la boutonnière.
+- **Mrs Doreen Abbott, 61 ans, gouvernante générale.** Quarante ans de métier, un trousseau de passes à la ceinture, inflexible sur les draps et sur les gens. Elle seule a le droit de dire à Delio qu'une chambre est « jolie, mais pas propre ». Elle l'a adopté sans le lui dire. Uniforme gris colombe, chaussures plates impeccables.
+- **Bertrand Lefèvre, 58 ans, chef concierge**, les Clefs d'Or au revers : vingt-cinq ans de palaces parisiens, il obtient tout, partout, à toute heure, et ne s'étonne de rien.
+- **Zoé Marchetti, 31 ans, directrice des événements des Hôtels Bilog.** Ancienne programmatrice de clubs à Paris et à Ibiza, elle fait des soirées Bilog les plus courues de Londres et connaît tous les DJ et tous les videurs d'Europe. Énergie folle, franc-parler, nuits courtes. Complice de Delio, elle lui dit quand une idée « fait soirée d'anniversaire de footballeur ». Cuir noir, corsets vintage, Dr. Martens, des bagues à tous les doigts, l'eye-liner du samedi soir dès le lundi matin.
+- **Mathilde Ferrand, 46 ans, sculptrice, atelier dans les collines de Grasse.** Elle travaille la cire et la lumière. Géniale et exigeante, peu impressionnée par l'argent, elle refuse de « faire joli ». C'est l'artiste la plus proche des Bilog et le mentor de Delio : entre eux, du respect et des frictions créatives ; elle lui apprend à regarder, une chambre comme une sculpture. Une salopette tachée de cire, une chemise d'homme, des sabots, les cheveux tenus par un crayon ; pour les grands soirs, la même salopette, propre. Delio ne devient pas un grand hôtelier en un claquement de doigts.
+- **Margaux Isnard, 38 ans, future directrice de Bilog Grasse.** Grassoise, fille de cultivateurs de rose, quinze ans dans les hôtels de la Côte. Elle connaît chaque champ, chaque artisan et chaque maire du pays grassois, et elle n'aime pas qu'on lui explique Grasse depuis Londres. Lin blanc, espadrilles, les mains qui sentent la rose en mai.
+
+**Intrigues possibles autour des hôtels :** une suite à refaire (l'artiste, le budget, le chantier qui déborde) ; une cliente impossible ou un habitué capricieux ; une célébrité de passage (inventée) qui veut tout l'étage ; une mauvaise critique, ou un critique incognito à repérer ; un soir où l'hôtel est surréservé ; une soirée à organiser (le lieu, le DJ, la liste, qui est dessus et qui n'y est pas) ; le choix des lauréats de la Bourse (des visites d'atelier, un coup de cœur, un refus) ; le chantier de Grasse (un retard, une découverte, l'artisan qui ne répond plus, les nuits d'essai) et sa soirée d'ouverture ; un musée qui demande le prêt du tableau d'une suite ; un palace concurrent qui copie une idée ; un recrutement ; une première mission d'Odile pour Maison Bilog (choisir l'artiste des vitrines de la place Vendôme, imaginer une pièce avec un artiste) ; Raphaël, fils d'hôteliers, qui trouve que Delio « joue à la maison de poupée avec cinquante-deux chambres ».
 
 ### B4 bis. Les affaires de ses parents (hors champ)
 
-Delio **ne s'occupe pas** des affaires de ses parents : KST, la gestion de Maison Bilog, les sociétés familiales et le Family Office ont leurs équipes, et ce n'est pas à lui de régler leurs problèmes. Il en croise deux visages quand l'art l'exige :
-- **Eleanor Price** (39 ans, Chief of Staff du Family Office, pragmatique, qui n'hésite pas à le remettre à sa place) tient les budgets de la collection et de la galerie : c'est elle qui pose les questions qui fâchent, et c'est elle qui signe.
-- **Camille Laurent** (34 ans, juriste conformité, indépendante) vérifie les contrats de prêt, d'assurance et de transport des œuvres.
+Delio **ne s'occupe pas** des affaires de ses parents : KST, la gestion financière de Maison Bilog et de ses hôtels, les sociétés familiales et le Family Office ont leurs équipes, et ce n'est pas à lui de régler leurs problèmes. Il en croise deux visages quand les hôtels l'exigent :
+- **Eleanor Price** (39 ans, Chief of Staff du Family Office, pragmatique, qui n'hésite pas à le remettre à sa place ; robes-fourreaux Roland Mouret, trench Burberry, jamais un bijou de trop) tient les budgets des hôtels (la rénovation des suites, le chantier de Grasse) et de la collection : c'est elle qui pose les questions qui fâchent, et c'est elle qui signe.
+- **Camille Laurent** (34 ans, juriste conformité, indépendante ; tailleurs bleu marine et baskets blanches dans les couloirs) vérifie les contrats : les artisans et les prestataires des hôtels, les prêts, l'assurance et le transport des œuvres.
 - Il lui arrive d'accompagner Alain ou Odile à un gala, une vente ou un dîner de collectionneurs : un moment père-fils ou mère-fils, jamais une mission de gestion.
 
 ### B5. Les dîners privés de Delio
 
-**Le principe :** environ **une fois par mois**, Delio organise un dîner dans son appartement de Mayfair (parfois ailleurs : l'hôtel particulier parisien, la villa d'Antibes l'été, un chalet à Gstaad l'hiver).
+**Le principe :** environ **une fois par mois**, Delio organise un dîner dans son appartement de Mayfair (parfois ailleurs : la Suite Odile de Bilog Mayfair, l'hôtel particulier parisien, la villa d'Antibes l'été, un chalet à Gstaad l'hiver).
 - **8 à 12 invités** maximum, sur invitation manuscrite (carton crème, cachet de cire).
 - **Pas de téléphones** : déposés dans une boîte à l'entrée. **Pas de photos.** **Pas de caméras de l'émission.**
 - Règle de Chatham House : ce qui se dit ici reste ici.
 - **Le mélange est l'art de Delio** : un artiste, une collectionneuse, un fondateur de start-up, une diplomate, un chef étoilé, une créatrice de mode, un scientifique, un héritier venu d'un autre continent… Rarement plus de deux personnes du même milieu.
 - Un chef privé, un menu pensé autour d'un thème, des vins souvent du domaine familial en Bourgogne.
 - **Une œuvre de soirée** : chaque dîner a sa pièce invitée, accrochée pour un soir au-dessus de la table (une œuvre de la Collection Bilog, ou celle d'un jeune artiste que Delio pense soutenir), et sa signature de bougies et de fleurs. Les réactions des invités l'influencent.
-- Budget fictif indicatif : 5 000 à 9 000 £ pour 12 personnes ; davantage pour les éditions exceptionnelles.
-- **Contraste voulu :** les grandes soirées de la Galerie Bilog sont bruyantes, mondaines et semi-publiques ; les dîners de Delio sont feutrés, intimes et secrets. Ce sont les deux faces de sa nuit.
+- Budget indicatif : 5 000 à 9 000 £ pour 12 personnes ; davantage pour les éditions exceptionnelles.
+- **Contraste voulu :** les grandes soirées des Hôtels Bilog sont bruyantes, mondaines et semi-publiques ; les dîners de Delio sont feutrés, intimes et secrets. Ce sont les deux faces de sa nuit.
 
-**Les invités :** des personnages fictifs inventés à chaque dîner (ne jamais faire apparaître de vraies personnalités comme convives). Certains peuvent devenir récurrents. Les amis de Delio ne sont **pas** systématiquement invités : être invité ou non est en soi une dynamique sociale (jalousie, fierté, curiosité).
+**Les invités :** des personnages inventés pour chaque dîner (ne jamais faire apparaître de vraies personnalités comme convives). Certains peuvent devenir récurrents. Les amis de Delio ne sont **pas** systématiquement invités : être invité ou non est en soi une dynamique sociale (jalousie, fierté, curiosité).
 
-**Ce qui se passe aux dîners :** des conversations brillantes, des alliances, des rencontres amoureuses entre invités, des tensions feutrées, une révélation professionnelle, une idée d'exposition, un artiste à découvrir, un invité qui manque à la règle des téléphones, un placement de table catastrophique, un convive arrivé avec un « +1 » non prévu, Inès qui gère une crise en cuisine.
+**Ce qui se passe aux dîners :** des conversations brillantes, des alliances, des rencontres amoureuses entre invités, des tensions feutrées, une révélation professionnelle, une idée de suite, un artiste à découvrir, un futur habitué de l'hôtel, un invité qui manque à la règle des téléphones, un placement de table catastrophique, un convive arrivé avec un « +1 » non prévu, Inès qui gère une crise en cuisine.
 
 **Effet réputation :** dans la haute société internationale, une invitation chez Delio commence à valoir quelque chose. Il le sait. Il en joue. Mais sa réputation tient uniquement à sa **discrétion** : s'il trahit une confidence, tout s'effondre.
 
@@ -472,12 +501,13 @@ Delio **ne s'occupe pas** des affaires de ses parents : KST, la gestion de Maiso
 
 Tous les amis proches de Delio sont **extrêmement riches** et **financièrement indépendants**. Ils voyagent, louent des villas, réservent des yachts, offrent des cadeaux importants, organisent leurs propres événements. **Personne n'est là parce que Delio paie.** Chacun est généreux à sa manière.
 
-Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment qui avance d'épisode en épisode, des victoires et des échecs qui n'ont rien à voir avec Delio. Le lecteur les découvre peu à peu, en scènes (voir C12). Les fortunes sont des estimations fictives.
+Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment qui avance d'épisode en épisode, des victoires et des échecs qui n'ont rien à voir avec Delio. Le lecteur les découvre peu à peu, en scènes (voir C12). Chacun a aussi **son style**, très marqué : on le reconnaît à sa silhouette avant de l'entendre (voir C5).
 
 **Sebastian Ashford, 21 ans, Britannique.** Famille dans la finance, l'immobilier, l'investissement patrimonial. Compétitif, très sociable, drôle, provocateur, fier de son nom, sérieux quand il s'agit de sa famille. Adore organiser des événements grandioses. Il fréquente **Isabelle** et n'est pas doué pour clarifier les choses quand une dispute éclate.
 - *Sa famille :* son père, **Rupert Ashford** (57 ans), préside Ashford & Vane, la banque privée familiale fondée en 1887, et Ashford Estates, qui possède des rues entières de Marylebone et de Belgravia. Sa mère, **Lady Caroline** (54 ans), cavalière émérite, préside chaque printemps le gala d'un grand hôpital pour enfants. Sa sœur aînée, **Harriet** (26 ans), est déjà directrice à la banque et la préférée de leur père, ce que Sebastian vit très mal. Le domaine familial, Ashcombe Park, est dans les Cotswolds. Fortune familiale : environ 2,8 Md £.
 - *Son argent et son train de vie :* une rente du trust familial (environ 1,2 M£ par an) et un salaire chez Ashford Estates. Une maison de ville sur Cheyne Walk, à Chelsea (cadeau de ses 21 ans), une Aston Martin vert anglais qu'il conduit trop vite.
 - *Son projet du moment :* son premier grand projet seul pour Ashford Estates : racheter un immeuble Art déco de Marylebone (environ 140 M£) pour en faire un club privé avec hôtel. Son père lui a donné jusqu'à l'été pour prouver qu'il n'est pas « le petit frère de Harriet ». Et son anniversaire du 14 mars (22 ans), qu'il veut « historique ».
+- *Son style :* l'Anglais de bonne famille qui veut gagner : costumes croisés de Savile Row (Anderson & Sheppard) à rayures craie, vestes de tweed et covert coat pour la campagne, chemises Turnbull & Asser à col cutaway, cravates de régiment, boutons de manchette aux armes des Ashford, la chevalière au petit doigt ; richelieus John Lobb sur mesure, slippers de velours Stubbs & Wootton brodés de ses initiales, bottes d'équitation ; la Rolex Daytona de son grand-père. Le week-end, du velours côtelé moutarde et des pulls de cricket. Jamais de noir hors smoking, jamais rien de « trop parisien ».
 - *Ce qui le fait sortir de ses gonds :* perdre, être comparé à sa sœur, qu'on rie de lui devant Isabelle.
 - *Avec Delio :* une amitié de compétiteurs (la meilleure table, la meilleure fête, le dernier mot). Ils s'adorent.
 - *Sa réplique de générique :* « Je ne suis pas compétitif. Je gagne, c'est tout. »
@@ -487,6 +517,7 @@ Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment q
 - *Sa famille :* son père, **Emeka Okafor** (61 ans), a fondé Okafor Group : centrales électriques, gazoducs et ports en Afrique de l'Ouest. Sa mère, le **Dr Ngozi Okafor** (56 ans), cardiologue, dirige la fondation familiale (des hôpitaux à Lagos et à Abuja). Ses petits frères jumeaux, **Tobi et Kene** (16 ans), sont en pension en Angleterre. Maison familiale à Ikoyi, à Lagos. Fortune familiale : environ 3,5 Md $.
 - *Son argent et son train de vie :* une rente familiale qu'elle utilise le moins possible, et son salaire de stagiaire, dont elle est absurdement fière. Un appartement à Knightsbridge qui l'attend, un loft loué à Tribeca (environ 25 000 $ par mois).
 - *Son projet du moment :* son stage dans un grand fonds d'investissement d'infrastructures, à Manhattan, doit déboucher en mars sur une offre d'emploi. Son père veut qu'elle rentre à Lagos diriger la branche énergies renouvelables du groupe ; elle veut d'abord réussir là où personne ne connaît son nom. En parallèle, elle prépare son propre fonds pour financer des fondatrices africaines.
+- *Son style :* le minimalisme de pouvoir, avec ses racines : tailleurs-pantalons The Row et Khaite, chemises d'homme blanches, manteau Max Mara camel, robes colonnes de Wales Bonner, et des créateurs nigérians (Lisa Folawiyo, Kenneth Ize, Orange Culture) pour les grandes occasions ; bottines pointues Khaite, mocassins The Row, New Balance 990 grises pour traverser Manhattan ; un seul sac, le Kelly noir de sa mère ; une Cartier Tank, et le collier de corail de sa grand-mère les soirs qui comptent. Pas un logo, jamais. Elle s'habille en vingt minutes et le fait savoir.
 - *Ce qui la fait sortir de ses gonds :* qu'on décide sans elle parce qu'elle est loin, l'hypocrisie, qu'on la croie impressionnée.
 - *Avec Delio :* la seule à lui dire non sans prendre de gants. Il l'écoute, parfois une semaine plus tard.
 - *Sa réplique de générique :* « Je ne suis pas impolie. J'ai juste dit tout haut ce que vous pensiez tous. »
@@ -496,8 +527,9 @@ Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment q
 - *Sa famille :* son père, **Henri de Villiers** (62 ans), préside le groupe Villiers : douze hôtels de luxe de Paris à Courchevel, de Biarritz à Marrakech, et deux châteaux à Saint-Émilion. Sa mère, **Béatrice** (58 ans), architecte d'intérieur de tous les hôtels du groupe, est aussi théâtrale que son fils. Son frère aîné, **Gonzague** (29 ans), est l'héritier désigné, parfait en tout et épuisant. Fortune familiale : environ 1,8 Md €.
 - *Son argent et son train de vie :* une rente familiale (environ 1 M€ par an) et un salaire de galerie qu'il dépense en un dîner. Un appartement sur Onslow Square, à South Kensington ; pas de permis, des taxis noirs partout.
 - *Son projet du moment :* il est associé junior chez **Marlowe & Finch**, une galerie de Cork Street qui vend (c'est son *Selling Sunset* : clients, commissions, collègues qui guettent les mêmes acheteurs). Il doit conclure sa première grande vente avant le printemps pour être promu. Et il a repéré le même jeune peintre que Delio : Delio veut lui offrir la Bourse Bilog, Raphaël veut le signer et le vendre.
+- *Son style :* le romantique d'opéra : vestes de velours (Saint Laurent, Dries Van Noten), chemises à jabot et à lavallière, foulards Hermès noués au cou, gilets brodés Bode, pantalons taille haute, cape de soirée ; des couleurs que personne n'ose (prune, safran, vert bouteille) ; des perles et les broches de sa grand-mère ; bottines en daim, mocassins Belgian Shoes à nœud, escarpins vernis le soir. Jamais de beige, jamais de jean. Il a son propre vestiaire, et ne pioche plus dans celui des autres.
 - *Ce qui le fait sortir de ses gonds :* qu'on ne prenne pas ses sentiments au sérieux, qu'on traite son métier de « commerce ».
-- *Avec Delio :* le confident, le complice de mode, et le seul à lui dire qu'il « joue à la galerie sans rien vendre ».
+- *Avec Delio :* le confident, le complice de mode, et le seul à lui dire qu'il « joue à la maison de poupée avec cinquante-deux chambres » : chez les Villiers, on est hôtelier depuis trois générations.
 - *Sa réplique de générique :* « Je ne fais pas de drame. Je fais de l'opéra. »
 *Voix :* théâtral, exclamations, la main sur le cœur.
 
@@ -505,6 +537,7 @@ Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment q
 - *Sa famille :* son père, **Victor Chen** (60 ans), préside Chen Harbour Holdings : des tours de bureaux et des centres commerciaux à Hong Kong, à Singapour et à Shanghai, des hôtels. Sa mère, **Margaret** (56 ans), ancienne banquière, dirige les grands magasins du groupe. Son petit frère, **Ethan** (18 ans), est en première année à Harvard, et Charlotte le surveille comme un dossier. Fortune familiale : environ 6 Md $, la plus grosse du groupe. Elle n'en parle jamais, et c'est la seule à relire les factures.
 - *Son argent et son train de vie :* depuis septembre, elle dirige l'ouverture du bureau londonien de Chen Harbour. Un penthouse à Knightsbridge face à Hyde Park, une Bentley avec chauffeur, un agenda en couleurs.
 - *Son projet du moment :* la première acquisition du groupe à Londres, celle qui prouvera à son père qu'elle peut diriger l'Europe : un immeuble Art déco de Marylebone. Le même que celui que veut Sebastian.
+- *Son style :* l'ordre absolu : des coupes architecturales (Jil Sander, The Row, Toteme), des tailleurs Chanel en tweed portés avec un jean droit, une palette de neutres (noir, crème, anthracite, camel) et un seul accent par tenue ; ballerines Alaïa, escarpins Manolo Blahnik Hangisi, bottes cavalières Hermès ; un Constance ou un Chanel 2.55 vintage ; des perles Mikimoto, une Cartier Panthère et le bracelet de jade de sa grand-mère. Cheveux tirés, rien de froissé, aucun imprimé.
 - *Ce qui la fait sortir de ses gonds :* les gens qui ne tiennent pas leurs engagements, qu'on la réduise à « celle qui organise », les insinuations d'Isabelle.
 - *Avec Delio :* une amitié de gens efficaces. Elle lui dit quand il est insupportable, tableau à l'appui.
 - *Sa réplique de générique :* « J'ai déjà tout réservé. Même vos excuses. »
@@ -514,6 +547,7 @@ Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment q
 - *Sa famille :* son père, **Grant Sinclair** (63 ans), dirige Sinclair Media : des studios à Los Angeles, une plateforme de streaming, des magazines. Sa mère, **Diane** (57 ans), ancienne actrice, produit aujourd'hui des films d'auteur. Sa demi-sœur aînée, **Lily** (30 ans), avocate à New York, est la seule personne qui lui fasse peur. Une maison à Bel Air, un appartement sur Central Park. Fortune familiale : environ 2,4 Md $.
 - *Son argent et son train de vie :* une rente familiale (environ 2 M$ par an), un duplex à Notting Hill, une Porsche 911 de 1973 qu'il conduit mal, des jets réservés à minuit.
 - *Son projet du moment :* produire son premier documentaire sans l'argent ni le nom de son père, pour prouver qu'il n'est pas seulement « le marrant ». Il cherche son sujet et ses financeurs, et il en parle à tout le monde.
+- *Son style :* le chaos californien à quarante mille dollars : des t-shirts de groupes d'époque (de vrais, de 1977, payés 3 000 $ pièce), des chemises hawaïennes vintage, des vestes en jean Kapital, du cuir Celine, des bagues Chrome Hearts à tous les doigts, des casquettes de stations-service ; des Air Jordan 1 Chicago de 1985, des bottes Lucchese en autruche, des Vans à damier ; une Rolex GMT-Master « Pepsi », des solaires Oliver Peoples la nuit, un smoking de velours porté avec des baskets. Il possède une cravate, pour les enterrements et les plaidoiries de Lily.
 - *Ce qui le fait sortir de ses gonds :* qu'on le prenne pour un clown, qu'on lui reproche une indiscrétion qu'il a vraiment commise.
 - *Avec Delio :* l'ami de toujours, celui qui connaît toutes ses histoires et les raconte au pire moment.
 - *Sa réplique de générique :* « Je dis toujours la vérité. Juste pas toujours au bon moment. »
@@ -524,9 +558,9 @@ Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment q
 La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle en est à sa **deuxième saison**.
 - **Le rythme :** tournage de septembre à mars ; diffusion le dimanche soir, de la mi-janvier à la fin avril, avec quatre à six semaines de décalage. En janvier, on découvre donc à l'écran ce qui a été tourné en décembre. Début mai, on tourne **la réunion de fin de saison** : tout le casting sur un plateau, une animatrice, les images qui fâchent, les explications en direct.
 - **La diffusion change tout :** chacun découvre à l'écran ce que les autres ont dit de lui en confessionnal, des scènes qu'il croyait anodines, un montage qui le fait passer pour le méchant. Le lendemain d'une diffusion, le groupe WhatsApp ne dort pas.
-- **La production :** **Gemma Hart**, 38 ans, Irlandaise, productrice exécutive. Chaleureuse, brillante, insatiable : elle veut des scènes, des confrontations, des larmes si possible. Delio négocie avec elle ce qu'on filme. Elle respecte ses limites (les dîners, la galerie hors vernissages, Julian si Julian dit non) et revient quand même à la charge.
+- **La production :** **Gemma Hart**, 38 ans, Irlandaise, productrice exécutive (jean, bottes de motard, blouson de cuir, un casque de régie autour du cou). Chaleureuse, brillante, insatiable : elle veut des scènes, des confrontations, des larmes si possible. Delio négocie avec elle ce qu'on filme. Elle respecte ses limites (les dîners, les étages et les clients des hôtels, Julian si Julian dit non) et revient quand même à la charge.
 - **Les cachets :** chacun est payé par saison, selon sa place à l'écran. Ceux qui montrent davantage gagnent davantage, et tout le monde le sait.
-- **La nouvelle :** **Arabella Wexley**, 23 ans, Britannique, rejoint le casting en janvier. Héritière des distilleries Wexley (gin et whisky ; fortune familiale d'environ 1,1 Md £), trois millions d'abonnés, sa propre ligne de maillots de bain. Elle est tout ce que Delio n'est pas : elle filme tout, vend tout et organise ses propres dîners devant les caméras, téléphones sur la table. Drôle, travailleuse, redoutablement maligne, pas une méchante : un miroir qui agace. Elle s'entend tout de suite avec Isabelle et avec Noah. Sa réplique de générique : « Si personne ne l'a filmé, est-ce que c'est vraiment arrivé ? »
+- **La nouvelle :** **Arabella Wexley**, 23 ans, Britannique, rejoint le casting en janvier. Héritière des distilleries Wexley (gin et whisky ; fortune familiale d'environ 1,1 Md £), trois millions d'abonnés, sa propre ligne de maillots de bain. Elle est tout ce que Delio n'est pas : elle filme tout, vend tout et organise ses propres dîners devant les caméras, téléphones sur la table. Drôle, travailleuse, redoutablement maligne, pas une méchante : un miroir qui agace. Elle s'entend tout de suite avec Isabelle et avec Noah. Son style, c'est ce qui se filme : Jacquemus, Miu Miu, Mugler, Versace, des logos qu'on voit depuis l'hélicoptère, ses propres maillots de bain, des talons Amina Muaddi, des sacs minuscules, et trois tenues par soirée (l'arrivée, le dîner, la story). Sa réplique de générique : « Si personne ne l'a filmé, est-ce que c'est vraiment arrivé ? »
 
 ### B6 ter. Les hauts et les bas : les embrouilles façon *Real Housewives* et *Selling Sunset*
 
@@ -550,14 +584,15 @@ La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle
 **Les tensions qui couvent** (des pistes, pas des obligations ; certaines peuvent ne jamais éclater) :
 - **Sebastian et Charlotte :** ils veulent le même immeuble de Marylebone, et chacun le veut pour prouver quelque chose à son père. Isabelle prend leurs rendez-vous d'affaires pour autre chose.
 - **Charlotte et Isabelle :** l'insinuation sur Sebastian ; deux façons opposées d'occuper une pièce.
-- **Raphaël et Delio :** l'art qui vend contre l'art qui ne vend pas ; le même jeune peintre ; Étienne, qui travaille chez un concurrent.
+- **Raphaël et Delio :** le fils d'hôteliers contre le nouveau venu (« la maison de poupée ») ; le marchand contre le mécène, et le même jeune peintre ; Étienne, qui travaille chez un concurrent.
 - **Raphaël et Étienne :** l'amour, et deux galeries rivales.
 - **Amara et le groupe :** la distance ; les plans décidés sans elle ; sa franchise, qui blesse parfois juste.
 - **Noah et tout le monde :** l'anecdote racontée au pire moment ; Arabella, avec qui il s'entend un peu trop bien.
-- **Sebastian et Delio :** qui organise la soirée de l'année (son anniversaire de mars contre la grande soirée de la galerie).
+- **Sebastian et Delio :** qui organise la soirée de l'année (son anniversaire de mars contre la grande soirée de printemps des Hôtels Bilog).
 - **Delio et Arabella :** la discrétion contre l'exposition ; ses dîners filmés qui ressemblent aux siens ; Isabelle entre les deux.
 - **Julian et Noah :** Noah connaît le passé de Delio et le raconte à Julian.
 - **Zoé et Hugo :** le spectacle contre le budget.
+- **Delio et Margaux :** Grasse vue de Londres contre Grasse vue de Grasse.
 - **Inès et Delio :** quand il oublie qu'elle a une vie (rare, court, et c'est elle qui gagne).
 
 **Les limites :** des disputes sociales, sentimentales ou professionnelles, jamais criminelles. Pas d'enquête pour savoir « qui a parlé », pas de messages anonymes, pas de fuites : on se dispute en face. Pas de cruauté, pas d'humiliation sur ce que les gens sont. Ce qui se dit à un dîner privé de Delio n'est jamais diffusé : si une dispute éclate à sa table, les caméras ne la verront pas, mais le lecteur, si.
@@ -565,39 +600,40 @@ La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle
 ### B7. Les relations sentimentales
 
 **Delio & Julian Reed.** Julian, 21 ans, Américain, étudiant en histoire de l'art à New York, famille fortunée dans les médias et la production. Intelligent, attirant, discret, observateur, cultivé, plus réservé que Delio, concentré sur sa propre carrière. Rencontré grâce à Noah ; premier baiser pendant des vacances en Grèce. **Statut de la relation : pas encore défini.** On veut : des rendez-vous, des messages, des jalousies, des moments tendres, des désaccords, des conversations sur l'avenir, la distance Londres / New York, des différences de caractère. **Julian a sa propre vie et ses propres décisions** : il n'est jamais réduit au « petit ami de Delio ». Leur histoire avance lentement et crédiblement. Delio, fidèle à sa discrétion, ne veut pas exposer Julian : c'est une source de tendresse **et** de friction (Julian peut se demander s'il est caché ou protégé).
-- *Sa famille :* du côté de son père, **Thomas Reed** (56 ans), il y a **Reed Halloran** : les studios de Burbank, des chaînes câblées, la moitié des séries que le cercle regarde le dimanche soir. Du côté de sa mère, **Hélène Reed**, il y a les **Arpin** : son arrière-grand-mère Joséphine, née dans le vieux village de Tignes que le barrage du Chevril a noyé en 1952, est partie avec son mari Pierre fonder une école de ski à Stowe, dans le Vermont ; sa grand-mère Claire l'a vendue en 1999. Sa petite sœur, **Sophie** (17 ans), adore Delio sans l'avoir jamais rencontré. Fortune familiale : l'une des plus grandes du cercle (plusieurs milliards de dollars, estimation fictive), dont Julian ne parle presque jamais.
+- *Sa famille :* du côté de son père, **Thomas Reed** (56 ans), il y a **Reed Halloran** : les studios de Burbank, des chaînes câblées, la moitié des séries que le cercle regarde le dimanche soir. Du côté de sa mère, **Hélène Reed**, il y a les **Arpin** : son arrière-grand-mère Joséphine, née dans le vieux village de Tignes que le barrage du Chevril a noyé en 1952, est partie avec son mari Pierre fonder une école de ski à Stowe, dans le Vermont ; sa grand-mère Claire l'a vendue en 1999. Sa petite sœur, **Sophie** (17 ans), adore Delio sans l'avoir jamais rencontré. Fortune familiale : l'une des plus grandes du cercle (plusieurs milliards de dollars), dont Julian ne parle presque jamais.
 - *Sa vie :* master d'histoire de l'art à Columbia ; un mémoire sur les paysages nocturnes des romantiques anglais (Samuel Palmer, John Martin), et un vrai œil pour la photographie ancienne. Un appartement familial dans le West Village. Son projet du moment : il est candidat à une bourse de conservation très convoitée, réponse au printemps, qui pourrait le garder à New York ou l'envoyer un an à Rome. Il prendra sa décision seul.
+- *Son style :* le savant élégant : The Row, Auralee, Lemaire, des chemises Oxford vintage, des pulls Shetland, une veste de chasse en tweed usée aux coudes ; des Paraboot Michael, des Alden en cordovan ; la Reverso de son grand-père, des lunettes Moscot, un Leica M6 en bandoulière. Rien qui brille.
 - *Sa réplique de générique :* « J'observe. C'est moins fatigant que de parler, et ça sert davantage. »
 
-**Raphaël & Étienne.** **Étienne Marceau**, 24 ans, Lyonnais, travaille chez **Hartwell**, une grande galerie commerciale de Mayfair, rivale de celle de Raphaël. Fils de deux professeurs, il a fait sa place sans nom ni fortune, et il le rappelle volontiers à ceux qui en ont. Hésitations, attirance, rendez-vous, jalousies, complications. Histoire indépendante de celle de Delio.
+**Raphaël & Étienne.** **Étienne Marceau**, 24 ans, Lyonnais, travaille chez **Hartwell**, une grande galerie commerciale de Mayfair, rivale de celle de Raphaël. Fils de deux professeurs, il a fait sa place sans nom ni fortune, et il le rappelle volontiers à ceux qui en ont. Son style aussi : jeans bruts A.P.C., chemises Our Legacy, vestes de travail, Clarks Wallabee, la montre Lip de son père, pas un logo. Hésitations, attirance, rendez-vous, jalousies, complications. Histoire indépendante de celle de Delio.
 
-**Sebastian & Isabelle.** Isabelle est charmante en public, jalouse en privé, maladroite, parfois simplement mal comprise. **Pas une méchante caricaturale.** Elle est une présence récurrente aux événements du groupe et une source de tension avec Charlotte. **Isabelle Marchmont**, 21 ans, est la fille de Lord Marchmont : un titre, un château dans le Wiltshire, des portraits d'ancêtres et beaucoup moins de liquidités que les autres (environ 150 M£, surtout en terres et en tableaux, estimation fictive). Elle le sait et en souffre en silence, d'où sa susceptibilité. Elle travaille aux relations presse d'une maison de couture londonienne et rêve qu'on la prenne au sérieux. Sa réplique de générique : « On me trouve compliquée. Je suis juste la seule à dire ce que je ressens. »
+**Sebastian & Isabelle.** Isabelle est charmante en public, jalouse en privé, maladroite, parfois simplement mal comprise. **Pas une méchante caricaturale.** Elle est une présence récurrente aux événements du groupe et une source de tension avec Charlotte. **Isabelle Marchmont**, 21 ans, est la fille de Lord Marchmont : un titre, un château dans le Wiltshire, des portraits d'ancêtres et beaucoup moins de liquidités que les autres (150 M£, surtout en terres et en tableaux). Elle le sait et en souffre en silence, d'où sa susceptibilité. Elle travaille aux relations presse d'une maison de couture londonienne et rêve qu'on la prenne au sérieux. Son style est celui d'une romantique anglaise, à moitié emprunté : robes The Vampire's Wife, Erdem et Alessandra Rich (pois, dentelle, épaulettes), serre-têtes de velours, les perles de sa grand-mère, bottes d'équitation et Barbour à la campagne ; la moitié de ses robes est prêtée par sa maison de couture et rendue le lundi. Sa réplique de générique : « On me trouve compliquée. Je suis juste la seule à dire ce que je ressens. »
 
 ### B8. La vie de luxe : fêtes, voyages, cadeaux
 
-**Fêtes :** dîners de 20 à 50 personnes (différents des dîners privés de Delio), maisons et clubs privatisés, fleurs sur mesure, DJ, artistes, bars à cocktails, champagne, menus gastronomiques, chauffeurs. Budgets fictifs : anniversaire en club privé 20 000-40 000 £ ; soirée dans une grande propriété 40 000-100 000 £ ; anniversaire exceptionnel 150 000-300 000 £ ; week-end en villa 20 000-60 000 €.
+**Fêtes :** dîners de 20 à 50 personnes (différents des dîners privés de Delio), maisons et clubs privatisés, fleurs sur mesure, DJ, artistes, bars à cocktails, champagne, menus gastronomiques, chauffeurs. Budgets : anniversaire en club privé 20 000-40 000 £ ; soirée dans une grande propriété 40 000-100 000 £ ; anniversaire exceptionnel 150 000-300 000 £ ; week-end en villa 20 000-60 000 €.
 
-**Destinations récurrentes :** Capri, Mykonos, Paros, Saint-Tropez, Monaco, Ibiza, Marrakech, Dubaï, Maldives, New York, Paris, Venise, **Grasse** (l'atelier de Mathilde), Courchevel, Gstaad, Saint-Moritz.
+**Destinations récurrentes :** Capri, Mykonos, Paros, Saint-Tropez, Monaco, Ibiza, Marrakech, Dubaï, Maldives, New York, Paris, Venise, **Grasse** (l'atelier de Mathilde, Bilog Grasse), Courchevel, Gstaad, Saint-Moritz.
 
-**Qui paie :** tout le monde. Sebastian loue une villa, Charlotte organise le séjour, Noah réserve les transports, Amara invite tout le monde à une expérience, Raphaël réserve un dîner, Delio offre des cadeaux ou une œuvre. On ne compte pas chaque euro, mais la logique reste : chacun peut payer et chacun aime faire plaisir.
+**Qui paie :** tout le monde. Sebastian loue une villa, Charlotte organise le séjour, Noah réserve les transports, Amara invite tout le monde à une expérience, Raphaël réserve un dîner, Delio offre des cadeaux, une œuvre ou une nuit dans la Suite Odile. On ne compte pas chaque euro, mais la logique reste : chacun peut payer et chacun aime faire plaisir.
 
-**Cadeaux :** montre vintage (~18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **une œuvre commandée pour une seule personne** à l'un de ses artistes (un portrait, un dessin, une petite sculpture). Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
+**Cadeaux :** montre vintage (18 000 £), sac de créateur, bijou personnalisé, week-end surprise, pièce de collection, et le cadeau signature de Delio : **une œuvre commandée pour une seule personne** à l'un de ses artistes (un portrait, un dessin, une petite sculpture). Le cadeau doit avoir du sens pour la relation ; pas de concours de prix à chaque scène.
 
-**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Fermer une boutique de Bond Street pour un essayage privé au champagne et en ressortir avec 100 000 £ de sacs. Racheter toute une collection capsule parce qu'« elle n'irait à personne d'autre ». Faire venir un joaillier et ses écrins à 1 h du matin. Acheter d'un coup toutes les toiles d'une exposition de diplôme parce qu'« elles ne doivent pas être séparées ». Faire rouvrir un musée après la fermeture pour une visite à deux. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent des estimations fictives plausibles.
+**Les folies de riches (au moins une par épisode) :** des décisions extravagantes prises sur un coup de tête, racontées avec humour et des détails précis. Privatiser un restaurant entier à 23 h parce que la table de six ne plaisait pas. Monter un restaurant éphémère en un après-midi (dans une serre, une galerie vide, sur un toit de Mayfair, sur le pont d'un yacht) avec un chef étoilé qui arrive en jet. Faire rouvrir une pâtisserie fermée à 2 h du matin pour un millefeuille. Un aller-retour en hélicoptère pour déjeuner sur un glacier. Louer un cinéma entier pour quatre. Faire jouer un quatuor à cordes dans une cuisine. Décider à minuit de partir à Paris pour un croissant. Fermer une boutique de Bond Street pour un essayage privé au champagne et en ressortir avec 100 000 £ de sacs. Racheter toute une collection capsule parce qu'« elle n'irait à personne d'autre ». Faire venir un joaillier et ses écrins à 1 h du matin. Acheter d'un coup toutes les toiles d'une exposition de diplôme parce qu'« elles ne doivent pas être séparées ». Faire rouvrir un musée après la fermeture pour une visite à deux. Fermer tout un étage de Bilog Mayfair pour un anniversaire. Faire monter un piano à queue par la façade jusqu'à une suite pour une seule chanson. Chacun peut lancer la folie, pas seulement Delio, et les autres suivent, râlent ou surenchérissent. Les budgets restent plausibles.
 
 ### B9. Les lieux
 
-**Londres (centre de la série) :** Mayfair (appartement de Delio), Mount Street (la Galerie Bilog et le salon londonien de Maison Bilog), Berkeley Square, Claridge's, Annabel's, The Lanesborough, The Connaught, Bond Street, la LSE, les galeries de Mayfair, les salles des ventes de King Street et de New Bond Street, les ateliers d'artistes de Hackney et de Peckham.
+**Londres (centre de la série) :** Mayfair (appartement de Delio), Mount Street (Bilog Mayfair, l'hôtel de Maison Bilog, et son salon de joaillerie), Berkeley Square, Claridge's, The Connaught et The Lanesborough (les palaces rivaux), Annabel's, Bond Street, la LSE, les galeries de Mayfair, les salles des ventes de King Street et de New Bond Street, les ateliers d'artistes de Hackney et de Peckham.
 **Paris :** Odile, Maison Bilog, la place Vendôme et ses ateliers, l'hôtel particulier familial, Drouot, les défilés, les dîners.
-**Grasse :** l'atelier de Mathilde dans les collines, entre les champs de fleurs (rose centifolia en mai, jasmin en août-septembre).
+**Grasse :** les champs de fleurs (rose centifolia en mai, jasmin en août-septembre), l'atelier de Mathilde dans les collines, et la bastide de Bilog Grasse au milieu des roses.
 **Ibiza :** Can Lluna, la villa de Delio, au nord de l'île ; les nuits de l'été.
 **Méditerranée :** villas, yachts, beach clubs. **Montagne l'hiver :** chalets, réveillons.
 
 ### B10. Le calendrier mondain (pour rythmer les saisons)
 
 - **Janvier-février :** retour à Londres, Paris (couture), Gstaad / Saint-Moritz ; mi-janvier, début de la diffusion de *Heirs & Graces* et arrivée d'Arabella au casting ; l'anniversaire de Julian (11 février).
-- **Mars-avril :** la grande soirée de printemps de la Galerie Bilog, Paris Fashion Week, l'anniversaire de Sebastian (14 mars), la fin du tournage puis de la diffusion de l'émission.
-- **Mai :** les grandes ventes de New York, Grasse et la récolte de la rose, fin de semestre, le tournage de la réunion de fin de saison de l'émission.
+- **Mars-avril :** la grande soirée de printemps des Hôtels Bilog, Paris Fashion Week, l'anniversaire de Sebastian (14 mars), la fin du tournage puis de la diffusion de l'émission.
+- **Mai :** les grandes ventes de New York, Grasse, la récolte de la rose et l'ouverture de Bilog Grasse (fin mai), fin de semestre, le tournage de la réunion de fin de saison de l'émission.
 - **Juin :** Londres, anniversaires (Charlotte, le 9 juin), Serpentine Summer Party, les expositions de diplôme (la chasse aux talents pour la Bourse), Bâle, préparatifs de vacances.
 - **Juillet :** Méditerranée (Capri, Saint-Tropez, Mykonos), l'ouverture de Can Lluna à Ibiza, l'anniversaire de Raphaël (21 juillet).
 - **Août :** Ibiza (Can Lluna), Maldives, Marrakech, histoires sentimentales, l'anniversaire d'Amara (18 août).
@@ -612,26 +648,28 @@ La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle
 - Anciennes intrigues **supprimées définitivement** : l'affaire des papiers, les anciens associés mystérieux d'Alain, Victor Sloane et Northbridge, l'enquête autour de la mère de Delio, l'affaire Harrington, les fuites d'informations autour de KST, l'ancienne marque de chaussures, **la marque de parfum DEXY**, **le projet de podcast**.
 - Rendre les amis financièrement dépendants de Delio.
 - Faire de Delio le propriétaire personnel de la fortune familiale, ou lui faire prendre seul des décisions à plusieurs millions.
+- Faire de Delio le directeur général d'un hôtel, le patron du personnel ou le comptable des Hôtels Bilog : il supervise les chambres, les suites et l'accueil ; Hugo dirige.
 - Faire d'Alain un père omniprésent ; faire d'Odile une simple mère riche.
 - Faire de Julian un personnage sans vie propre.
 - Une embrouille à chaque épisode, ou toujours entre les mêmes (Delio et Julian, Delio et ses parents) ; un personnage qui devient le méchant de service ; une dispute qui tourne à l'enquête (« qui a parlé ? ») au lieu de se régler en face.
 - Transformer chaque soirée en scandale ; résoudre les intrigues trop vite ; mettre des cliffhangers artificiels à chaque scène ; passer dix épisodes sur une seule intrigue professionnelle.
 - Montrer les dîners privés filmés par l'émission.
-- Donner à Delio une marque ou un produit (parfum, mode, cosmétique, produits dérivés) : il ne vend ni produit ni image. Son domaine, c'est l'art.
-- Faire des affaires de ses parents (KST, gestion de Maison Bilog, Family Office) un sujet : Delio ne règle pas leurs problèmes.
+- Donner à Delio une marque ou un produit (parfum, mode, cosmétique, produits dérivés) : il ne vend ni produit ni image. Son domaine, ce sont les Hôtels Bilog. Il n'y a pas de Galerie Bilog.
+- Des tenues qui se répètent : la même pièce, la même marque de chaussures ou le même running gag vestimentaire d'un épisode à l'autre (voir C5).
+- Faire des affaires de ses parents (KST, gestion financière de Maison Bilog, Family Office) un sujet : Delio ne règle pas leurs problèmes.
 - Utiliser de vraies personnes (célébrités, personnalités) comme personnages qui parlent ou agissent. Les marques, hôtels et lieux réels sont autorisés comme décor.
 
 ### B12. ÉTAT DE CONTINUITÉ INITIAL
 *(sert de point de départ au fichier de continuité)*
 
 - **Date :** lundi 14 décembre, Londres. Fin du semestre à la LSE, saison des fêtes qui commence.
-- **Delio :** à Londres. La Galerie Bilog prépare sa grande soirée de printemps (nom de code « Midnight Wax », autour d'une installation de cire de Mathilde Ferrand) ; Mathilde a détruit ses deux premières maquettes et Zoé cherche le lieu de la soirée. Les lauréats de la Bourse Bilog de l'année sont à choisir en janvier. Le prochain dîner privé est en préparation (invités pas encore choisis).
+- **Delio :** à Londres. Les Hôtels Bilog préparent leur grande soirée de printemps (nom de code « Midnight Wax », autour d'une installation de cire de Mathilde Ferrand, qui ira ensuite au cœur de Bilog Grasse) ; Mathilde a détruit ses deux premières maquettes et Zoé cherche le lieu de la soirée. Le chantier de Bilog Grasse avance (ouverture fin mai) ; à Bilog Mayfair, Delio refait les suites une à une. Les lauréats de la Bourse Bilog de l'année sont à choisir en janvier. Le prochain dîner privé est en préparation (invités pas encore choisis).
 - **Julian :** à New York pour ses études, relation toujours non définie, échanges réguliers, il pourrait venir pour les fêtes, rien n'est fixé.
 - **Amara :** en stage à New York depuis septembre ; présente à distance.
 - **Raphaël & Étienne :** rapprochement en cours, rien d'officiel.
 - **Sebastian & Isabelle :** ensemble ; tension Isabelle / Charlotte non résolue.
 - **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel ; elle veut trancher avant le 20 décembre).
-- **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient s'intéresser à la Galerie Bilog.
+- **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient s'intéresser à Bilog Mayfair.
 - **Les projets des autres :** Sebastian prépare son offre pour un immeuble Art déco de Marylebone (son premier grand projet pour Ashford Estates) ; Charlotte vise le même immeuble pour Chen Harbour, sans que ni l'un ni l'autre le sache encore ; Raphaël doit conclure sa première grande vente chez Marlowe & Finch ; Amara attend une offre d'emploi en mars ; Noah cherche le sujet de son premier documentaire ; Julian a déposé sa candidature à une bourse de conservation (réponse au printemps).
 - **L'émission :** *Heirs & Graces*, saison 2, en tournage ; la diffusion commence le dimanche 17 janvier ; Arabella Wexley rejoint le casting en janvier.
 - **Odile :** préparation d'un événement Maison Bilog à Paris pendant les fêtes.
@@ -652,7 +690,7 @@ La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle
   `> « … »`
 - Messages du groupe : `**THE USUAL SUSPECTS** — Sebastian : …`.
 - Images de décor : balise `[[decor: … | …]]` seule sur sa ligne, au début d'une scène qui change de lieu (voir A4 bis) : 2 ou 3 par épisode, jamais plus de 3, pour des lieux seulement (jamais de personnes). Si la demande donne une liste de décors disponibles, la partie avant la barre est une clé de cette liste ; après la barre vient la légende en petites capitales (ex. `[[decor: palace | CLARIDGE'S — LONDRES]]`). L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
-- **L'addition** : après la dernière scène, chaque épisode se termine par une citation Markdown qui récapitule ses dépenses marquantes, comme un générique de fin : 3 à 6 lignes (quoi, où, qui a payé, combien) et un total, en estimations fictives, avec une pointe d'humour.
+- **L'addition** : après la dernière scène, chaque épisode se termine par une citation Markdown qui récapitule ses dépenses marquantes, comme un générique de fin : 3 à 6 lignes (quoi, où, qui a payé, combien) et un total, avec une pointe d'humour. Les montants s'écrivent tels quels.
   `> **L'ADDITION**`
   `> - Essayage privé fermé au public, Bond Street (Delio) : 64 000 £`
   `> - Millefeuille de 2 h du matin, pâtisserie rouverte (Noah) : 4 200 £`
@@ -662,20 +700,20 @@ La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle
 ### C2. La structure d'un épisode (souple, pas une checklist)
 
 1. Une ouverture forte (voir C10) : le quotidien d'un ou plusieurs personnages, ou directement l'action.
-2. Un moment dans l'art (la galerie, un atelier d'artiste, une vente, un musée, un moment avec Odile) ou à la LSE, si pertinent.
+2. Un moment aux Hôtels Bilog (le tour des chambres, une arrivée importante, un client impossible, une suite qu'on refait, le chantier de Grasse, une soirée au Cabinet), dans l'art (un atelier, une vente, un musée), avec Odile, ou à la LSE, si pertinent.
 3. Des scènes en petit comité (deux ou trois personnages).
 4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation, un fil de la vie d'un ami (C12) et la dose de drame que donne la demande (C11).
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
 
-Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une conversation nocturne au téléphone. C'est voulu.
+Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une nuit calme à l'hôtel, une conversation nocturne au téléphone. C'est voulu.
 
 ### C3. Les dîners privés à l'écrit
 
 Quand un épisode montre un dîner :
 - préparer en amont (Inès, la liste d'invités, le placement, le menu, l'œuvre de la soirée) ;
-- présenter chaque invité fictif en une ou deux lignes vivantes (nom, origine, métier, un détail marquant) ;
+- présenter chaque invité en une ou deux lignes vivantes (nom, origine, métier, un détail marquant) ;
 - faire vivre la conversation : des idées, de l'esprit, des débats élégants ;
 - rappeler subtilement que **les caméras sont restées dehors** (un confessionnal *après coup* où Delio refuse d'en dire plus fonctionne très bien) ;
 - toujours une petite chose qui déraille, gérée avec élégance.
@@ -688,13 +726,20 @@ Naturels, vivants, souvent très drôles. Delio peut être cinglant :
 > **NOAH :** « Tu vas à un dîner, pas au Met Gala. »
 > **DELIO :** « Et pourtant, vous êtes tous habillés comme pour une réunion de copropriété. »
 
-Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
+Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Mrs Abbott (la gouvernante) sèche et maternelle, Bertrand (le concierge) imperturbable, Margaux (Grasse) fière et directe, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
 
 ### C5. Les détails matériels
 
-On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, l'estimation), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
+On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, chambres et suites, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, la valeur), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. **Les prix s'écrivent tels quels**, comme des faits : « 32 000 £ », « 1 150 £ la nuit ». Jamais « estimation fictive », ni « fictif », ni aucune précaution entre parenthèses après un montant. Ils restent plausibles.
 
 **Le luxe se vit à chaque scène.** Delio et ses amis ne vivent jamais une journée ordinaire : pas de balade anodine, pas de métro, pas de café à emporter comme tout le monde. Même un mardi tranquille passe par une voiture avec chauffeur, un essayage privé, une table impossible à obtenir, un achat à cinq ou six chiffres (voir le train de vie, B2). On voit l'argent circuler concrètement : ce qu'on achète, où, pour combien, ce qu'on offre, ce qu'on réserve sur un coup de tête. Ce n'est jamais de la vantardise : c'est leur normalité, racontée avec humour.
+
+**Les tenues.** La mode fait partie du plaisir de la série, à condition de ne jamais se répéter.
+- Chacun s'habille selon **son style** (bible : B2 pour Delio ; B3, B4, B6, B6 bis et B7 pour les autres) : on reconnaît un personnage à sa silhouette.
+- Une tenue se décrit en deux ou trois pièces précises (la maison, la matière, la couleur, la chaussure, un bijou), pas en liste de catalogue ; une ou deux tenues marquantes par scène suffisent.
+- **Jamais deux fois la même tenue**, ni la même pièce signature ou la même marque de chaussures d'un épisode à l'autre pour un même personnage. La demande rappelle les tenues des derniers épisodes : en changer.
+- Delio change de registre d'un épisode à l'autre (le tailleur, la couture, le noir et le cuir, les archives, le week-end) et puise dans tout son vestiaire, pas toujours dans les trois mêmes maisons.
+- Un running gag vestimentaire s'use vite : deux fois, pas plus. Celui de Raphaël qui porte les pulls de Delio est terminé.
 
 ### C6. Le rythme
 
@@ -722,7 +767,7 @@ Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne j
 - **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
 - La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
 - **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
-- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et la grande soirée de la galerie, et ainsi de suite.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps, la grande soirée des Hôtels Bilog et l'ouverture de Bilog Grasse, et ainsi de suite.
 
 ### C10. Des épisodes qui ne se ressemblent pas
 
@@ -767,12 +812,13 @@ const REGLES = $('#regles').textContent.trim();
    fois dans la page sous forme de <symbol>, puis réutilisées par <use>. */
 const DECORS = [
   // Ordre = priorité quand on cherche un décor à partir de mots (le plus précis d'abord).
-  { cle: 'bilog', nom: 'La Galerie Bilog, Mount Street', mots: ['galerie bilog', 'bilog gallery', 'mount street', 'salon bilog', 'bilog london', 'bilog londres', 'dexy'] },
+  { cle: 'bilog', nom: 'Bilog Mayfair, Mount Street', mots: ['bilog mayfair', 'hotel bilog', 'hotels bilog', 'mount street', 'salon bilog', 'bilog london', 'bilog londres', 'le cabinet', 'galerie bilog', 'dexy'] },
+  { cle: 'suite', nom: 'Une suite la nuit', mots: ['suite odile', 'hotel suite', 'hotel room', "chambre d'hotel", 'tour des chambres', 'housekeeping', 'gouvernante', 'suite royale', 'suite presidentielle', 'room service'] },
   { cle: 'encheres', nom: 'Une salle des ventes', mots: ['auction', 'encheres', 'christie', 'sotheby', 'phillips', 'bonhams', 'drouot', 'salle des ventes', 'saleroom', 'sale room', 'king street', 'commissaire-priseur', 'vente du soir', 'evening sale'] },
   { cle: 'musee', nom: 'Un musée la nuit', mots: ['museum', 'musee', 'tate', 'louvre', 'orsay', 'metropolitan', ' the met', 'moma', 'national gallery', 'royal academy', 'british museum', 'guggenheim', 'frick', 'pompidou', 'v&a', 'pret d', 'retrospective'] },
   { cle: 'newyork', nom: 'Manhattan la nuit', mots: ['new york', 'manhattan', 'nyc', 'brooklyn', 'tribeca', 'soho new', 'upper east'] },
   { cle: 'paris', nom: 'Les toits de Paris', mots: ['paris', 'vendome', 'eiffel', 'seine', 'saint-germain', 'saint germain', 'marais', 'montaigne', 'ritz paris', 'crillon', 'maison bilog'] },
-  { cle: 'grasse', nom: "L'atelier de Mathilde, Grasse", mots: ['grasse', 'provence', 'rose field', 'jasmine', 'jasmin', 'champs de fleurs', 'flower field', 'lavender', 'atelier de mathilde', 'mathilde', 'luberon'] },
+  { cle: 'grasse', nom: 'Grasse, les champs de rose', mots: ['grasse', 'bastide', 'centifolia', 'provence', 'rose field', 'jasmine', 'jasmin', 'champs de fleurs', 'flower field', 'lavender', 'atelier de mathilde', 'mathilde', 'luberon'] },
   { cle: 'ibiza', nom: "Can Lluna, la villa d'Ibiza", mots: ['ibiza', 'can lluna', 'formentera', 'baleares', 'balearic', 'sant joan', 'es vedra'] },
   { cle: 'atelier', nom: "Un atelier d'artiste", mots: ['atelier', 'studio', 'hackney', 'peckham', 'artist', 'artiste', 'workshop', 'warehouse', 'entrepot', 'degree show', 'diplome', 'bourse bilog', 'loft'] },
   { cle: 'montagne', nom: 'Un chalet sous la neige', mots: ['gstaad', 'courchevel', 'moritz', 'chalet', 'ski', 'snow', 'neige', 'alps', 'alpes', 'mountain', 'montagne', 'glacier', 'verbier', 'zermatt', 'megeve'] },
@@ -785,7 +831,7 @@ const DECORS = [
   { cle: 'ephemere', nom: 'Un restaurant éphémère', mots: ['greenhouse', 'serre', 'pop-up', 'popup', 'ephemeral', 'ephemere', 'rooftop', 'toit', 'terrace', 'terrasse', 'garden', 'jardin', 'orangerie'] },
   { cle: 'galerie', nom: "Une galerie d'art", mots: ['gallery', 'galerie', 'art ', 'exhibition', 'exposition', 'vernissage', 'serpentine', 'frieze', 'accrochage', 'collection'] },
   { cle: 'boutique', nom: 'Les vitrines de Bond Street', mots: ['bond street', 'shopping', 'harrods', 'sloane', 'boutique', 'store', 'shop', 'fashion', 'hermes', 'dior', 'chanel', 'saint laurent', 'jeweller', 'bijout', 'selfridges', 'dover street', 'fitting', 'essayage'] },
-  { cle: 'palace', nom: 'Un palace la nuit', mots: ['claridge', 'connaught', 'lanesborough', 'ritz', 'savoy', 'dorchester', 'hotel', 'palace', 'lobby', 'suite', 'mandarin', 'four seasons', 'rosewood', 'bulgari'] },
+  { cle: 'palace', nom: 'Un palace la nuit', mots: ['claridge', 'connaught', 'lanesborough', 'ritz', 'savoy', 'dorchester', 'hotel', 'palace', 'lobby', 'mandarin', 'four seasons', 'rosewood', 'bulgari'] },
   { cle: 'diner', nom: 'Une table de dîner privé', mots: ['dinner', 'diner', 'table', 'restaurant', 'chef', 'banquet', 'salle a manger', 'dining', 'supper', 'souper', 'brunch', 'dejeuner', 'lunch'] },
   { cle: 'noel', nom: 'Mayfair à Noël', mots: ['christmas', 'noel', 'xmas', 'reveillon', 'new year', 'nouvel an', 'decembre'] },
   { cle: 'appartement', nom: 'L\'appartement de Mayfair', mots: ['apartment', 'appartement', 'salon', 'living room', 'flat', 'penthouse', 'bedroom', 'chambre', 'home', 'maison de delio', 'dressing'] },
@@ -914,22 +960,27 @@ const VIGNETTES = (() => {
       return s;
     },
     bilog() {
-      // Mount Street la nuit : terre cuite victorienne, le salon Maison Bilog en bas, la galerie aux étages.
+      // Mount Street la nuit : l'hôtel Bilog Mayfair dans sa terre cuite victorienne, le salon Maison Bilog en bas.
       let s = ciel('vg-nuit') + etoiles(30, 61, 34);
       s += R(0, 40, 134, 166, '#1a1015') + fenetres(16, 54, 3, 4, 24, 18, 14, 16, .45, 63);
       s += R(666, 34, 134, 172, '#1a1015') + fenetres(682, 48, 3, 4, 24, 18, 14, 16, .45, 67);
       for (const gx of [196, 400, 604]) s += P(`M${gx - 52} 28 L${gx - 52} 18 L${gx - 26} 18 L${gx} 4 L${gx + 26} 18 L${gx + 52} 18 L${gx + 52} 28 Z`, '#4a2620') + C(gx, 16, 4, '#2a1410');
-      s += R(134, 26, 532, 180, 'url(#vg-terre)') + R(130, 24, 540, 5, '#5e3226') + R(134, 128, 532, 3, '#c9a45c', ' opacity=".5"');
-      const cols = [156, 238, 320, 424, 506, 588];
-      [40, 84].forEach((y, j) => cols.forEach((x, i) => {
-        s += R(x - 5, y - 5, 66, 44, '#c9ab86', ' opacity=".85"') + R(x, y, 56, 34, 'url(#vg-mur-lumiere)');
-        const k = (i + j * 2) % 3;
-        if (k === 0) s += R(x + 15, y + 8, 26, 18, '#c9a45c') + R(x + 17, y + 10, 22, 14, ['#1d2a44', '#8e1f2c', '#2a3a2a'][i % 3]) + C(x + 30, y + 15, 3, '#e9c27a', ' opacity=".8"');
-        else if (k === 1) s += R(x + 8, y + 7, 15, 20, '#c9a45c') + R(x + 9.5, y + 8.5, 12, 17, '#e7d3a8') + R(x + 32, y + 9, 17, 13, '#c9a45c') + R(x + 33.5, y + 10.5, 14, 10, '#5a1a24');
-        else s += R(x + 22, y + 22, 12, 12, '#d9cbb2') + P(`M${x + 24} ${y + 22} Q${x + 22} ${y + 10} ${x + 28} ${y + 6} Q${x + 34} ${y + 12} ${x + 32} ${y + 22} Z`, '#2a1a12');
-        s += R(x + 27.5, y, 1, 34, '#b89a74', ' opacity=".5"');
+      for (const fx of [142, 658]) s += R(fx - 1, 2, 2, 26, '#2a1410') + P(`M${fx + 1} 3 L${fx + 22} 6 L${fx + 20} 14 L${fx + 1} 12 Z`, '#8e1f2c');
+      s += R(134, 26, 532, 180, 'url(#vg-terre)') + R(130, 24, 540, 5, '#5e3226');
+      const cols = [156, 238, 320, 424, 506, 588], a = alea(71);
+      [34, 66, 98].forEach((y, j) => cols.forEach((x, i) => {
+        const on = a() < .72, k = (i * 2 + j) % 4;
+        s += R(x - 4, y - 4, 64, 31, '#c9ab86', ' opacity=".85"') + R(x, y, 56, 23, on ? 'url(#vg-mur-lumiere)' : '#2a1a20');
+        if (on) {
+          if (k === 0) s += halo(x + 28, y + 10, 13, 'vg-halo', .9) + P(`M${x + 22} ${y + 13} L${x + 34} ${y + 13} L${x + 31} ${y + 6} L${x + 25} ${y + 6} Z`, '#f6d79a') + R(x + 27.5, y + 13, 1, 8, '#5a3a22');
+          else if (k === 1) s += R(x + 24, y + 15, 8, 7, '#2a1a12') + C(x + 25, y + 12, 3, '#b3293a') + C(x + 30, y + 11, 3, '#f1e6d0') + C(x + 28, y + 8, 2.6, '#b3293a');
+          else if (k === 2) s += R(x + 18, y + 5, 20, 13, '#c9a45c') + R(x + 19.5, y + 6.5, 17, 10, ['#1d2a44', '#5a1a24', '#2a3a2a'][i % 3]);
+        }
+        s += P(`M${x} ${y} L${x + 13} ${y} Q${x + 7} ${y + 12} ${x + 10} ${y + 23} L${x} ${y + 23} Z`, '#7a1a2c') + P(`M${x + 56} ${y} L${x + 43} ${y} Q${x + 49} ${y + 12} ${x + 46} ${y + 23} L${x + 56} ${y + 23} Z`, '#7a1a2c');
+        s += R(x - 6, y + 23, 68, 3, '#5e3226');
       }));
-      s += R(134, 134, 532, 14, '#120709') + `<text x="400" y="145" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="11" letter-spacing="7" fill="url(#g-or)">GALERIE BILOG</text>`;
+      s += R(134, 128, 532, 3, '#c9a45c', ' opacity=".5"');
+      s += R(134, 134, 532, 14, '#120709') + `<text x="400" y="145" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="11" letter-spacing="7" fill="url(#g-or)">BILOG · MAYFAIR</text>`;
       for (const x of [162, 478]) {
         const w = 160;
         s += P(`M${x} 206 L${x} 170 Q${x + w / 2} 148 ${x + w} 170 L${x + w} 206 Z`, '#c9ab86');
@@ -940,10 +991,36 @@ const VIGNETTES = (() => {
         }
         s += R(x, 202, w, 4, '#1a0f0c');
       }
-      s += R(372, 158, 56, 48, '#0c0608') + P('M368 160 Q400 140 432 160 Z', '#c9ab86') + R(377, 164, 21, 42, '#1d100b') + R(402, 164, 21, 42, '#1d100b') + C(395, 186, 1.5, '#f3d995') + C(405, 186, 1.5, '#f3d995');
-      for (const lx of [352, 448]) s += halo(lx, 170, 24, 'vg-halo', .9) + R(lx - 4, 162, 8, 14, '#ffd98c') + R(lx - 5, 159, 10, 3, '#2a1a12') + R(lx - 1, 176, 2, 8, '#2a1a12');
-      s += R(0, 206, 800, 34, 'url(#vg-sol)') + R(172, 208, 140, 32, 'url(#vg-reflet)', ' opacity=".3"') + R(488, 208, 140, 32, 'url(#vg-reflet)', ' opacity=".3"');
+      s += R(372, 160, 56, 46, '#0c0608') + R(377, 166, 21, 40, '#1d100b') + R(402, 166, 21, 40, '#1d100b') + C(395, 186, 1.5, '#f3d995') + C(405, 186, 1.5, '#f3d995');
+      s += halo(400, 172, 44, 'vg-halo', .8) + P('M352 152 L448 152 L458 162 L342 162 Z', '#0d0709') + R(342, 160, 116, 2, '#c9a45c');
+      for (let x = 350; x <= 450; x += 10) s += C(x, 165, 1.5, '#ffe2a0');
+      for (const lx of [352, 448]) s += halo(lx, 178, 22, 'vg-halo', .9) + R(lx - 4, 170, 8, 13, '#ffd98c') + R(lx - 5, 167, 10, 3, '#2a1a12') + R(lx - 1, 183, 2, 8, '#2a1a12');
+      for (const tx of [334, 466]) s += R(tx - 6, 192, 12, 14, '#2a1a12') + C(tx, 184, 9, '#0f1d12');
+      s += R(0, 206, 800, 34, 'url(#vg-sol)') + R(172, 208, 140, 32, 'url(#vg-reflet)', ' opacity=".3"') + R(488, 208, 140, 32, 'url(#vg-reflet)', ' opacity=".3"') + R(360, 208, 80, 32, 'url(#vg-reflet)', ' opacity=".4"');
       return s + lampadaire(88, 206) + lampadaire(712, 206);
+    },
+    suite() {
+      // Une suite la nuit : le grand lit capitonné, le tableau au-dessus, les lampes de chevet, les toits par la fenêtre.
+      let s = R(0, 0, 800, 240, '#2a1418');
+      for (let x = 14; x < 800; x += 112) s += R(x, 18, 92, 152, 'none', ' stroke="#3d2026" stroke-width="2"');
+      const wx = 596, a = alea(93);
+      s += R(wx, 20, 160, 170, 'url(#vg-vitre-nuit)') + etoiles(12, 91, 72, wx, wx + 160);
+      s += P(`M${wx} 190 L${wx} 152 L${wx + 22} 152 L${wx + 22} 140 L${wx + 48} 140 L${wx + 48} 156 L${wx + 74} 156 L${wx + 74} 132 L${wx + 84} 126 L${wx + 94} 132 L${wx + 94} 150 L${wx + 120} 150 L${wx + 120} 144 L${wx + 160} 144 L${wx + 160} 190 Z`, '#0d0c20');
+      for (let i = 0; i < 34; i++) s += R(wx + 4 + a() * 150, 146 + a() * 38, 2.2, 3, a() < .85 ? '#f2c46d' : '#e05a6a', ` opacity="${r1(.45 + a() * .55)}"`);
+      s += R(wx + 78, 20, 4, 170, '#c9a45c', ' opacity=".5"') + R(wx, 96, 160, 3, '#c9a45c', ' opacity=".5"') + R(wx - 4, 16, 168, 6, '#c9a45c', ' opacity=".7"');
+      s += P(`M${wx - 34} 8 L${wx + 14} 8 Q${wx} 110 ${wx + 22} 214 L${wx - 34} 214 Z`, 'url(#vg-velours)') + P(`M${wx + 194} 8 L${wx + 146} 8 Q${wx + 160} 110 ${wx + 138} 214 L${wx + 194} 214 Z`, 'url(#vg-velours)');
+      s += halo(340, 70, 120, 'vg-halo', .45);
+      s += R(258, 30, 164, 96, 'url(#g-or)') + R(266, 38, 148, 80, '#1d2a44') + C(372, 62, 9, '#f3e7c9') + halo(372, 62, 30, 'vg-halo-lune') + P('M266 118 L266 96 Q300 82 330 98 T414 92 L414 118 Z', '#0f1730') + P('M266 118 L266 106 Q320 98 360 108 T414 104 L414 118 Z', '#4a1a26', ' opacity=".8"');
+      s += P('M224 200 L224 122 Q224 104 242 104 L438 104 Q456 104 456 122 L456 200 Z', '#6e1628');
+      for (let y = 116; y < 164; y += 14) for (let x = 240; x < 446; x += 20) s += C(x + ((y - 116) / 14 % 2) * 10, y, 1.6, '#3e0b16');
+      s += R(208, 160, 264, 46, '#efe4d0', ' rx="6"') + R(232, 144, 96, 26, '#f6eedf', ' rx="11"') + R(352, 144, 96, 26, '#f6eedf', ' rx="11"') + R(300, 154, 80, 16, '#8e1f2c', ' rx="7"');
+      s += P('M208 184 L472 184 L472 206 Q340 214 208 206 Z', '#8e1f2c') + R(208, 183, 264, 3, '#c9a45c', ' opacity=".8"');
+      for (const lx of [168, 512]) s += R(lx - 26, 170, 52, 36, '#3a2418') + R(lx - 26, 170, 52, 3, '#5a3a22') + halo(lx, 140, 44, 'vg-halo', .85) + P(`M${lx - 17} 152 L${lx + 17} 152 L${lx + 12} 130 L${lx - 12} 130 Z`, '#f6d79a') + R(lx - 1.5, 152, 3, 18, '#c9a45c');
+      s += R(130, 156, 12, 14, '#c9a45c', ' opacity=".9"') + C(132, 150, 5, '#f1e6d0') + C(139, 148, 5, '#b3293a') + C(135, 143, 4, '#f1e6d0');
+      s += R(0, 206, 800, 34, '#140709') + P('M110 240 Q340 210 570 240 Z', '#3b1420', ' opacity=".7"');
+      s += R(262, 212, 156, 11, '#c9a45c', ' opacity=".85"') + R(268, 223, 6, 17, '#3a2a18') + R(406, 223, 6, 17, '#3a2a18');
+      s += R(40, 176, 56, 4, '#c9a45c') + R(66, 180, 4, 32, '#2a1a12') + R(52, 210, 32, 3, '#2a1a12') + P('M56 176 L60 156 L76 156 L80 176 Z', '#b9bcc4', ' opacity=".9"') + R(64, 138, 5, 22, '#173a24') + R(65, 134, 3, 5, '#c9a45c');
+      return s;
     },
     atelier() {
       // Un atelier d'artiste la nuit : verrière d'usine, toiles, chevalet, lampe de travail.
@@ -1173,7 +1250,7 @@ const VIGNETTES = (() => {
       s += P('M0 128 Q120 104 260 120 T540 112 T800 124 L800 240 L0 240 Z', '#8a5a6e', ' opacity=".8"');
       s += P('M0 146 Q160 122 330 140 T640 134 T800 144 L800 240 L0 240 Z', '#5f3a4e');
       s += P('M0 160 Q200 150 400 156 T800 158 L800 240 L0 240 Z', '#3b2a22');
-      s += R(206, 128, 70, 26, '#c9a27a') + P('M200 130 L241 112 L282 130 Z', '#8a4a33') + R(220, 136, 9, 11, '#ffcf70') + R(252, 136, 9, 11, '#ffcf70') + halo(240, 140, 34, 'vg-halo', .6);
+      s += halo(250, 138, 62, 'vg-halo', .55) + R(186, 112, 128, 44, '#c9a27a') + P('M180 114 L250 98 L320 114 Z', '#8a4a33') + R(186, 112, 128, 3, '#a8754e'); for (const fx of [198, 222, 246, 270, 294]) s += R(fx, 120, 10, 11, '#ffcf70', ' opacity=".9"') + R(fx, 138, 10, 13, fx === 246 ? '#ffd98c' : '#ffcf70', ' opacity=".85"') + R(fx - 2, 131, 14, 1.6, '#7a5236'); for (const tx of [166, 336]) s += R(tx - 2, 128, 4, 28, '#2a1f18') + C(tx, 118, 17, '#24301f') + C(tx + 8, 124, 12, '#2c3a25');
       const a = alea(17);
       for (let k = -14; k <= 14; k++) {
         const xb = 400 + k * 62;
@@ -1346,15 +1423,16 @@ document.body.insertAdjacentHTML('afterbegin', VIGNETTES.sprite());
 
 /* ---------- Réglages (repris de src/config.ts) ---------- */
 const NB_RESUMES = 5, MAX_DECORS = 3, MOTS_MIN = 220;
-// Version de l'univers : 2 = l'art chez les Bilog a remplacé la maison de parfum DEXY.
-const UNIVERS = 2;
-const avantArt = e => !(e.univers >= UNIVERS);
-const TYPES = ['Dîner privé', 'Art & galerie', 'Fête / anniversaire', 'Voyage / vacances', 'Romance', 'Famille', 'Journée calme', 'Surprise'];
+// Version de l'univers : 2 = l'art a remplacé la maison de parfum DEXY ;
+// 3 = les Hôtels Bilog ont remplacé la Galerie Bilog.
+const UNIVERS = 3;
+const avantHotels = e => !(e.univers >= UNIVERS);
+const TYPES = ['Dîner privé', "L'hôtel", 'Fête / anniversaire', 'Voyage / vacances', 'Romance', 'Famille', 'Journée calme', 'Surprise'];
 const PERSOS = ['Delio', 'Julian', 'Sebastian', 'Amara', 'Raphaël', 'Charlotte', 'Noah', 'Odile', 'Alain', 'Inès', 'Isabelle', 'Étienne', 'Mathilde', 'Hugo', 'Zoé'];
 const PERSOS_OPT = PERSOS.slice(0, 10);
-const PERSOS_RECONNUS = [...PERSOS, 'Eleanor', 'Camille', 'Marcus', 'Arabella', 'Gemma'];
-// Ancien nom du type « Art & galerie » (avant que la maison de parfum ne disparaisse de la série).
-const typeDe = t => t === 'Maison de parfum' ? 'Art & galerie' : t;
+const PERSOS_RECONNUS = [...PERSOS, 'Eleanor', 'Camille', 'Marcus', 'Arabella', 'Gemma', 'Doreen', 'Bertrand', 'Margaux'];
+// Anciens noms du type « L'hôtel » (la maison de parfum, puis l'art et la galerie).
+const typeDe = t => t === 'Maison de parfum' || t === 'Art & galerie' ? "L'hôtel" : t;
 const LIEUX = ['Londres', 'Paris', 'Grasse', 'Capri', 'Saint-Tropez', 'Gstaad', 'Courchevel', 'New York', 'Ibiza', "Cap d'Antibes"];
 const HUMEURS = ['drôle', 'romantique', 'tendu', 'glamour', 'doux / cocooning'];
 const LONGUEURS = { courte: { label: 'Courte', mots: 1500 }, normale: { label: 'Normale', mots: 2500 }, longue: { label: 'Longue', mots: 4000 } };
@@ -1378,20 +1456,20 @@ function fenetre(d, saut, premier) {
    Comme dans une vraie série, chaque épisode a sa couleur. La page tire un format
    qui n'a pas servi récemment (ou prend celui choisi dans les options). */
 const FORMATS = [
-  { id: 'choral', label: 'Choral', poids: 2, desc: "Plusieurs intrigues en parallèle, en montage alterné rapide entre trois ou quatre fils (amours, l'art, le groupe, la famille), 5 à 7 scènes courtes qui se répondent." },
+  { id: 'choral', label: 'Choral', poids: 2, desc: "Plusieurs intrigues en parallèle, en montage alterné rapide entre trois ou quatre fils (amours, les hôtels, le groupe, la famille), 5 à 7 scènes courtes qui se répondent." },
   { id: 'nuit', label: 'Une seule nuit', poids: 2, desc: "Tout l'épisode tient en une soirée et une nuit, des préparatifs jusqu'à l'aube, presque en temps réel : chaque scène donne l'heure exacte, la tension monte d'heure en heure." },
   { id: 'fastlife', label: '24 h de fast life', poids: 2, desc: "Une journée folle, chronométrée heure par heure : shopping privé, déjeuner improvisé à l'autre bout de l'Europe, achats à cinq ou six chiffres, réservations impossibles obtenues d'un coup de fil, et une folie de riche spectaculaire. L'argent coule à chaque scène." },
   { id: 'voyage', label: 'Le voyage', poids: 1.5, desc: "On part : un départ sur un coup de tête ou un voyage prévu, le jet, l'arrivée, la découverte d'un lieu sublime raconté dans ses détails (hôtel, villa, chalet, yacht), et ce que le changement de décor fait aux relations." },
   { id: 'pov', label: "Le point de vue d'un ami", poids: 1.5, desc: "L'épisode suit surtout {PERSO} : sa vie, ses enjeux, ses confessionnaux, et Delio vu de l'extérieur, avec ses travers et son charme. Delio reste présent, mais ce n'est pas lui qui mène." },
   { id: 'huisclos', label: 'Huis clos', poids: 1, desc: "Un seul lieu presque tout l'épisode (un dîner, un chalet coupé du monde par la neige, un yacht, une suite, l'appartement de Mayfair) : la pression monte, les confidences sortent, quelqu'un finit par dire ce qu'il pense." },
-  { id: 'grandsoir', label: 'Le grand soir', poids: 1.5, desc: "Un grand événement de A à Z : les préparatifs, les coulisses, ce qui déraille à la dernière minute, la soirée elle-même, et le lendemain (grande soirée de la galerie, vernissage, gala, vente du soir, anniversaire, réveillon)." },
+  { id: 'grandsoir', label: 'Le grand soir', poids: 1.5, desc: "Un grand événement de A à Z : les préparatifs, les coulisses, ce qui déraille à la dernière minute, la soirée elle-même, et le lendemain (grande soirée des Hôtels Bilog, ouverture d'un hôtel, vernissage, gala, vente du soir, anniversaire, réveillon)." },
   { id: 'distance', label: 'Londres – New York', poids: 1, desc: "Un montage entre deux villes et deux fuseaux horaires : FaceTime, messages, décalage, ce qui se joue des deux côtés de l'Atlantique (Julian, Amara), jusqu'à une décision." },
   { id: 'versions', label: 'Chacun sa version', poids: .7, desc: "Un même événement raconté par morceaux, à travers les confessionnaux de plusieurs personnages qui ne racontent pas tout à fait la même chose ; la vérité se recompose à la fin, avec humour." },
   { id: 'doux', label: 'Épisode doux', poids: 1, desc: "Un rythme lent, du cocooning de luxe : un dimanche, une conversation nocturne, une visite d'atelier, de la tendresse. Le décor reste somptueux, mais le cœur passe avant l'action." }
 ];
 const FMT = Object.fromEntries(FORMATS.map(f => [f.id, f]));
 const TYPE_FORMATS = {
-  'Dîner privé': ['huisclos', 'nuit', 'versions'], 'Art & galerie': ['choral', 'grandsoir', 'pov'],
+  'Dîner privé': ['huisclos', 'nuit', 'versions'], "L'hôtel": ['nuit', 'choral', 'grandsoir'],
   'Fête / anniversaire': ['grandsoir', 'nuit', 'versions'], 'Voyage / vacances': ['voyage', 'fastlife', 'huisclos'],
   'Romance': ['nuit', 'distance', 'doux'], 'Famille': ['huisclos', 'choral', 'doux'], 'Journée calme': ['doux']
 };
@@ -1483,15 +1561,15 @@ function sectionDrame(drame, precedents) {
 
 /* ---------- Les décors (illustrations et photos) ---------- */
 const POUR = {
-  bilog: "la Galerie Bilog et le salon Maison Bilog de Mount Street", encheres: 'une vente aux enchères, une salle des ventes (Londres, Paris, New York)',
+  bilog: "Bilog Mayfair, l'hôtel de Maison Bilog sur Mount Street (la façade, le hall, le bar Le Cabinet)", suite: "une suite ou une chambre d'hôtel (Bilog Mayfair, Bilog Grasse, un palace), le tour des chambres", encheres: 'une vente aux enchères, une salle des ventes (Londres, Paris, New York)',
   musee: "un musée (un prêt d'œuvre, une exposition, une visite après la fermeture)", newyork: 'New York, Manhattan', paris: "Paris, la place Vendôme, Maison Bilog, l'hôtel particulier",
-  grasse: "Grasse, l'atelier de Mathilde dans les collines en fleurs", ibiza: "Ibiza, Can Lluna, la villa de Delio", atelier: "un atelier d'artiste (Hackney, Peckham, Paris, New York)",
+  grasse: "Grasse : les champs de rose, la bastide de Bilog Grasse, l'atelier de Mathilde dans les collines", ibiza: "Ibiza, Can Lluna, la villa de Delio", atelier: "un atelier d'artiste (Hackney, Peckham, Paris, New York)",
   montagne: 'Gstaad, Courchevel, Saint-Moritz, un chalet, la neige', iles: 'Mykonos, Paros, les îles grecques',
   riviera: "Capri, Saint-Tropez, Monaco, le Cap d'Antibes, un yacht, une villa sur la mer", manoir: 'les Cotswolds, un manoir, la campagne, le domaine en Bourgogne',
   jet: 'un jet privé, un aéroport, un hélicoptère', voiture: 'la Rolls avec Marcus, un trajet de nuit en voiture', club: "un club, Annabel's, une grande soirée, une fête",
   ephemere: 'un restaurant éphémère, une serre, un toit, une terrasse, un jardin', galerie: "une galerie d'art, un vernissage, une exposition",
-  boutique: 'le shopping : Bond Street, Harrods, une boutique de luxe, un essayage privé', palace: "Claridge's, The Connaught, The Lanesborough, le Ritz, tout grand hôtel",
-  diner: 'un dîner privé, un restaurant, une grande table', noel: 'Londres à Noël, les fêtes de fin d\u2019année', appartement: "l'appartement de Delio à Mayfair, un salon, une suite",
+  boutique: 'le shopping : Bond Street, Harrods, une boutique de luxe, un essayage privé', palace: "Claridge's, The Connaught, The Lanesborough, le Ritz, un palace concurrent",
+  diner: 'un dîner privé, un restaurant, une grande table', noel: 'Londres à Noël, les fêtes de fin d\u2019année', appartement: "l'appartement de Delio à Mayfair, un salon, un dressing",
   mayfair: 'une rue de Mayfair ou de Londres la nuit'
 };
 const DECOR = Object.fromEntries(DECORS.map(d => [d.cle, d]));
@@ -1576,7 +1654,8 @@ const minutes = t => Math.max(1, Math.round(compterMots(t) / MOTS_MIN));
 function ligneOption(lib, v) { return `- ${lib} : ${v && String(v).trim() ? String(v).trim() : 'libre (à toi de choisir)'}`; }
 // Ce qui a déjà été raconté récemment, pour ne pas se répéter.
 function recapRecents(precedents) {
-  return precedents.slice(-6).map(e => {
+  const liste = precedents.slice(-6);
+  return liste.map((e, i) => {
     const scenes = (e.texte.match(/^###\s+.*$/gm) || []).map(x => x.replace(/^###\s+/, '').replace(/^Sc[èe]ne\s+\d+\s*[—–:-]\s*/i, '').trim()).slice(0, 8);
     const p = [`- Épisode ${e.numero} — « ${e.titre} »`];
     if (FMT[e.format]) p.push(`format : ${FMT[e.format].label}${e.pov ? ` (${e.pov})` : ''}`);
@@ -1585,6 +1664,7 @@ function recapRecents(precedents) {
     if (e.folie) p.push(`folie : ${e.folie}`);
     if (DRM[e.drame]) p.push(`drame : ${DRM[e.drame].label}${e.embrouille ? ` (${e.embrouille})` : ''}`);
     if (e.projecteur) p.push(`fil secondaire : ${e.projecteur}`);
+    if (e.tenues && i >= liste.length - 3) p.push(`tenues : ${e.tenues}`);
     return p.join(' · ');
   }).join('\n');
 }
@@ -1616,17 +1696,17 @@ function promptEpisode({ numero, continuite, precedents, options, f, premier, fo
     options.idee ? `- Idée du lecteur (à suivre en priorité, même si elle bouscule la continuité) : « ${options.idee} »` : '- Idée du lecteur : aucune'
   ];
   const sections = [];
-  if (precedents.slice(-6).some(avantArt) || /\bDEXY\b/i.test(continuite)) sections.push(["Un changement dans l'univers (à lire avant la suite)", [
-    "La série a changé un détail de son univers : **Delio n'a pas de marque de parfum, il n'en a jamais eu.** Son domaine, c'est l'art (bible, B4) : la Galerie Bilog de Mount Street, la Collection Bilog de sa mère, la Bourse Bilog.",
-    "Les résumés et l'extrait plus bas ont pu être écrits avant ce changement : tout ce qui y parle de DEXY, de parfums, de flacons, de mouillettes, de la boutique ou de stocks se lit désormais comme son équivalent dans l'art, tel que l'état de continuité le décrit (si l'état en parle encore, transpose de la même façon : la maison devient la Galerie Bilog, un parfum en préparation devient l'œuvre ou l'exposition en préparation, la boutique devient la galerie, les stocks disparaissent).",
-    "Tout le reste de l'histoire est inchangé. N'écris jamais « DEXY », ni parfum de marque, ni flacon, et n'explique pas le changement : pour les personnages, il en a toujours été ainsi."
+  if (precedents.slice(-6).some(avantHotels) || /\bDEXY\b|Galerie Bilog/i.test(continuite)) sections.push(["Un changement dans l'univers (à lire avant la suite)", [
+    "La série a changé un détail de son univers : **le domaine de Delio, ce sont les Hôtels Bilog** (bible, B4). Il supervise les chambres, les suites et l'accueil de Bilog Mayfair, l'hôtel de Maison Bilog sur Mount Street, et prépare l'ouverture de Bilog Grasse, fin mai. **Il n'y a pas de Galerie Bilog**, et il n'y a jamais eu de marque de parfum.",
+    "Les résumés et l'extrait plus bas ont pu être écrits avant ce changement : tout ce que Delio y fait pour « la Galerie Bilog » (ou pour une maison de parfum), il l'a fait pour les Hôtels Bilog. La grande soirée Midnight Wax est celle des Hôtels Bilog, et l'installation de Mathilde ira ensuite au cœur de Bilog Grasse ; les expositions ont eu lieu dans les salons de Bilog Mayfair ; la Bourse Bilog, la Collection Bilog et les prêts aux musées sont les mêmes (l'art est la signature des hôtels) ; Hugo Lambert est le directeur général de Bilog Mayfair. Tout le reste est inchangé : les amis et leurs métiers, les embrouilles, les dates.",
+    "N'écris jamais « Galerie Bilog » ni « DEXY », et n'explique pas le changement : pour les personnages, il en a toujours été ainsi."
   ].join('\n\n')]);
   sections.push(
     ['État de continuité actuel', continuite.trim()],
     ['Résumés des derniers épisodes (du plus ancien au plus récent)', resumes]
   );
   if (precedents.length) {
-    sections.push(["Ce qui a déjà été raconté récemment (à ne pas refaire)", recapRecents(precedents) + "\n\nChange d'ouverture, de lieux, d'événement central et de folie de riche par rapport à ces épisodes (règle C10)."]);
+    sections.push(["Ce qui a déjà été raconté récemment (à ne pas refaire)", recapRecents(precedents) + "\n\nChange d'ouverture, de lieux, d'événement central et de folie de riche par rapport à ces épisodes (règle C10). Et change de tenues : personne ne remet une pièce, une marque de chaussures ou un accessoire signature cités ci-dessus (règle C5)."]);
     sections.push(["La fin de l'épisode précédent", "Pour que la suite s'y raccroche naturellement (sans la répéter) :\n\n<fin_episode_precedent>\n" + finPrecedente(precedents[precedents.length - 1]) + '\n</fin_episode_precedent>']);
   }
   sections.push(['Où en est le calendrier', [
@@ -1644,6 +1724,8 @@ function promptEpisode({ numero, continuite, precedents, options, f, premier, fo
   sections.push(['Consigne', [
     `Écris l'épisode suivant. C'est l'épisode ${numero}.`,
     "- Le train de vie (B2, C5) se sent dans chaque scène : rien d'ordinaire, l'argent circule, avec des marques, des lieux et des montants précis.",
+    "- Les prix s'écrivent tels quels : jamais « estimation fictive », ni « fictif », ni de précaution entre parenthèses après un montant.",
+    "- Les tenues (C5) : chacun s'habille selon son style (bible), sans reprendre les tenues des derniers épisodes.",
     '- Au moins une folie de riche (B8), différente des précédentes.',
     "- La dose de drame et le fil secondaire de ce soir (plus haut) : les respecter (C11, C12).",
     "- Un récit animé, des scènes jouées et des dialogues qui fusent (C6).",
@@ -1657,7 +1739,7 @@ function promptEpisode({ numero, continuite, precedents, options, f, premier, fo
   ].join('\n').trim();
 }
 const SUITE = "Ta réponse précédente a été coupée par la limite de longueur. Continue l'épisode exactement là où il s'arrête (au milieu de la phrase si nécessaire), sans rien répéter, sans titre et sans commentaire.";
-const CONSIGNE_CONT = `Tu es le gardien de la continuité d'une série de fiction en français, « Les Soirs de Mayfair » (Delio Kwedi Bilog, qui s'occupe du côté artistique de la fortune de sa mère, ses dîners privés, son cercle d'amis filmé pour une télé-réalité).
+const CONSIGNE_CONT = `Tu es le gardien de la continuité d'une série de fiction en français, « Les Soirs de Mayfair » (Delio Kwedi Bilog, qui supervise les chambres et les suites des Hôtels Bilog, les hôtels de la maison de joaillerie de sa mère, ses dîners privés, son cercle d'amis filmé pour une télé-réalité).
 On te donne l'état de continuité tel qu'il était avant un épisode, puis le texte complet de cet épisode.
 Tu réponds en JSON avec ces champs :
 - "resume" : le résumé de l'épisode, 5 lignes maximum, en français, factuel (ce qui s'est passé, ce qui a changé).
@@ -1665,11 +1747,13 @@ Tu réponds en JSON avec ces champs :
 - "dateFin" : la date du dernier jour raconté dans l'épisode, au format AAAA-MM-JJ.
 - "folie" : la principale folie de riche de l'épisode, en une phrase courte (chaîne vide s'il n'y en a pas).
 - "embrouille" : s'il y a eu une pique ou une dispute dans l'épisode, qui contre qui et pourquoi, en une phrase courte (ex. « Charlotte / Isabelle : la répartition des chambres ») ; chaîne vide sinon.
+- "tenues" : les tenues marquantes de l'épisode, une courte ligne par personnage, séparées par « ; » (ex. « Delio : cape Valentino rouge, Tabi Margiela ; Charlotte : tailleur Chanel noir, ballerines Alaïa »), 450 caractères au plus ; chaîne vide s'il n'y en a pas.
 
 Pour la continuité :
 - Garde tout ce qui reste vrai de l'ancien état, mets à jour ce que l'épisode a changé, retire ce qui est clos depuis longtemps et n'a plus d'utilité.
-- Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en est l'art (la Galerie Bilog, ses expositions et ses soirées, les artistes soutenus, la Bourse Bilog, les acquisitions et les prêts de la collection, les décisions) ; les projets du moment de chaque ami (Sebastian, Amara, Raphaël, Charlotte, Noah, Julian : où en est chacun, ce qui a avancé) ; une section « Température du groupe » (les embrouilles ouvertes : qui, pourquoi, où on en est (froid, camps, tentative de réconciliation) ; les piques qui ont laissé une trace ; les alliances ; les embrouilles réglées) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités fictifs devenus récurrents.
-- La série n'a pas de marque de parfum : si l'ancien état parle encore de DEXY, de parfums, de flacons, de boutique ou de stocks, transpose dans l'art (la maison devient la Galerie Bilog, un parfum en préparation devient l'œuvre ou l'exposition en préparation, la boutique devient la galerie) ou retire ce qui n'a pas d'équivalent (stocks, ventes de produits). Le mot « DEXY » ne doit plus apparaître.
+- Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en sont les Hôtels Bilog (Bilog Mayfair : les suites refaites, les clients, la réputation ; le chantier et l'ouverture de Bilog Grasse ; les grandes soirées ; la Bourse Bilog, la Collection Bilog, ses acquisitions et ses prêts ; les décisions) ; les projets du moment de chaque ami (Sebastian, Amara, Raphaël, Charlotte, Noah, Julian : où en est chacun, ce qui a avancé) ; une section « Température du groupe » (les embrouilles ouvertes : qui, pourquoi, où on en est (froid, camps, tentative de réconciliation) ; les piques qui ont laissé une trace ; les alliances ; les embrouilles réglées) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités des dîners devenus récurrents.
+- Delio n'a ni marque de parfum ni galerie : si l'ancien état parle encore de DEXY ou de la Galerie Bilog, transpose dans les Hôtels Bilog (la Galerie Bilog devient Bilog Mayfair et ses salons, sa grande soirée devient celle des Hôtels Bilog, son directeur Hugo Lambert devient le directeur général de Bilog Mayfair ; un parfum, une boutique ou des stocks deviennent leur équivalent à l'hôtel, ou disparaissent). Les mots « DEXY » et « Galerie Bilog » ne doivent plus apparaître.
+- Les prix s'écrivent tels quels, sans « estimation fictive » ni précaution entre parenthèses.
 - Commence par « # État de continuité », puis des sections courtes en listes à puces. Reste concis : c'est un aide-mémoire pour l'auteur, pas un récit.
 - Juste après le titre, une ligne « - **Date :** … » avec le dernier jour raconté (jour de la semaine, jour, mois).
 - Une section « Calendrier à venir » : les événements prévus, chacun avec sa date (exacte, ou approximative si l'histoire ne l'a pas fixée : choisis alors une date plausible, cohérente avec la saison). Retire ceux qui ont eu lieu. Un événement dont la date est passée sans avoir été raconté reçoit une nouvelle date, ou disparaît s'il a été annulé.
@@ -1678,7 +1762,7 @@ function promptContinuite(avant, texte, f) {
   return [CONSIGNE_CONT, '', '<continuite_avant_episode>', avant.trim(), '</continuite_avant_episode>', '', '<episode>', texte.trim(), '</episode>', '',
     `L'épisode commençait entre le ${dateLongue(f.a)} (${f.a}) et le ${dateLongue(f.b)} (${f.b}).`,
     "Produis le résumé de cet épisode, l'état de continuité mis à jour et la date du dernier jour raconté.",
-    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…", "dateFin": "AAAA-MM-JJ", "folie": "…", "embrouille": "…"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
+    'Réponds uniquement avec un objet JSON de la forme {"resume": "…", "continuite": "…", "dateFin": "AAAA-MM-JJ", "folie": "…", "embrouille": "…", "tenues": "…"}, la continuité étant une chaîne Markdown (retours à la ligne écrits \\n).'].join('\n');
 }
 
 /* ---------- Mise en page du récit (repris de src/lib/segments.ts) ---------- */
@@ -2061,7 +2145,8 @@ async function majContinuite(id) {
     const cur = S.episodes.find(e => e.id === id) || ep;
     const folie = typeof r?.folie === 'string' ? r.folie.trim().slice(0, 300) : '';
     const embrouille = typeof r?.embrouille === 'string' ? r.embrouille.trim().slice(0, 200) : '';
-    await tenter(() => ecrireEpisode({ ...cur, resume, dateFin, folie, embrouille, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
+    const tenues = typeof r?.tenues === 'string' ? r.tenues.trim().slice(0, 500) : '';
+    await tenter(() => ecrireEpisode({ ...cur, resume, dateFin, folie, embrouille, tenues, statutContinuite: 'ok', erreurContinuite: null }), 'Le résumé');
     if (dernier()?.id === id) await tenter(() => ecrireContinuite(cont + '\n', dateFin), 'La continuité');
   } catch (e) {
     if (e?.code === 'not_granted') S.refus = true;
@@ -2099,7 +2184,7 @@ function majCeSoir() {
   const d = dernier();
   const reprendre = $('#cs-reprendre');
   if (!d) {
-    reprendre.innerHTML = `<div class="carte"><span class="k sc">Avant de commencer</span><h3>L'histoire démarre le lundi 14 décembre, à Londres</h3><p>La Galerie Bilog prépare sa grande soirée « Midnight Wax », Julian hésite à venir pour les fêtes et Charlotte organise le réveillon. Tout est dans l'onglet Univers.</p></div>`;
+    reprendre.innerHTML = `<div class="carte"><span class="k sc">Avant de commencer</span><h3>L'histoire démarre le lundi 14 décembre, à Londres</h3><p>Bilog Mayfair prépare sa grande soirée de printemps « Midnight Wax », Julian hésite à venir pour les fêtes et Charlotte organise le réveillon. Tout est dans l'onglet Univers.</p></div>`;
     return;
   }
   const sec = S.episodes.length > 1 ? S.episodes[S.episodes.length - 2] : null;
@@ -2226,7 +2311,7 @@ const sauverOptions = () => pref.set('options', S.opt);
 
 function construireUnivers() {
   $('#uni-som').innerHTML = SECTIONS.map((s, i) => `<button data-act="section" data-i="${i}">${esc(s.titre.split(/[—(:]/)[0].trim() || s.code)}</button>`).join('');
-  $('#uni-livret').innerHTML = SECTIONS.map((s, i) => `<section id="sec-${i}"><h2><small>${esc(s.code)}</small>${inline(s.titre)}</h2>${s.code === 'B4' ? '<div class="mini"><svg viewBox="0 0 240 370" role="img" aria-label="Un tableau de la Collection Bilog dans son cadre doré"><use href="#tableau"/></svg></div>' : ''}${md(s.contenu)}</section>`).join('');
+  $('#uni-livret').innerHTML = SECTIONS.map((s, i) => `<section id="sec-${i}"><h2><small>${esc(s.code)}</small>${inline(s.titre)}</h2>${s.code === 'B4' ? '<div class="mini"><svg viewBox="0 0 240 370" role="img" aria-label="La clé d\'une suite de Bilog Mayfair"><use href="#cle"/></svg></div>' : ''}${md(s.contenu)}</section>`).join('');
 }
 
 function construireFiltres() {

@@ -11,7 +11,7 @@
   `> « … »`
 - Messages du groupe : `**THE USUAL SUSPECTS** — Sebastian : …`.
 - Images de décor : balise `[[decor: … | …]]` seule sur sa ligne, au début d'une scène qui change de lieu (voir A4 bis) : 2 ou 3 par épisode, jamais plus de 3, pour des lieux seulement (jamais de personnes). Si la demande donne une liste de décors disponibles, la partie avant la barre est une clé de cette liste ; après la barre vient la légende en petites capitales (ex. `[[decor: palace | CLARIDGE'S — LONDRES]]`). L'histoire doit rester parfaitement compréhensible sans elles : c'est le texte qui fait voir les lieux.
-- **L'addition** : après la dernière scène, chaque épisode se termine par une citation Markdown qui récapitule ses dépenses marquantes, comme un générique de fin : 3 à 6 lignes (quoi, où, qui a payé, combien) et un total, en estimations fictives, avec une pointe d'humour.
+- **L'addition** : après la dernière scène, chaque épisode se termine par une citation Markdown qui récapitule ses dépenses marquantes, comme un générique de fin : 3 à 6 lignes (quoi, où, qui a payé, combien) et un total, avec une pointe d'humour. Les montants s'écrivent tels quels.
   `> **L'ADDITION**`
   `> - Essayage privé fermé au public, Bond Street (Delio) : 64 000 £`
   `> - Millefeuille de 2 h du matin, pâtisserie rouverte (Noah) : 4 200 £`
@@ -21,20 +21,20 @@
 ### C2. La structure d'un épisode (souple, pas une checklist)
 
 1. Une ouverture forte (voir C10) : le quotidien d'un ou plusieurs personnages, ou directement l'action.
-2. Un moment dans l'art (la galerie, un atelier d'artiste, une vente, un musée, un moment avec Odile) ou à la LSE, si pertinent.
+2. Un moment aux Hôtels Bilog (le tour des chambres, une arrivée importante, un client impossible, une suite qu'on refait, le chantier de Grasse, une soirée au Cabinet), dans l'art (un atelier, une vente, un musée), avec Odile, ou à la LSE, si pertinent.
 3. Des scènes en petit comité (deux ou trois personnages).
 4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation, un fil de la vie d'un ami (C12) et la dose de drame que donne la demande (C11).
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
 
-Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une conversation nocturne au téléphone. C'est voulu.
+Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une nuit calme à l'hôtel, une conversation nocturne au téléphone. C'est voulu.
 
 ### C3. Les dîners privés à l'écrit
 
 Quand un épisode montre un dîner :
 - préparer en amont (Inès, la liste d'invités, le placement, le menu, l'œuvre de la soirée) ;
-- présenter chaque invité fictif en une ou deux lignes vivantes (nom, origine, métier, un détail marquant) ;
+- présenter chaque invité en une ou deux lignes vivantes (nom, origine, métier, un détail marquant) ;
 - faire vivre la conversation : des idées, de l'esprit, des débats élégants ;
 - rappeler subtilement que **les caméras sont restées dehors** (un confessionnal *après coup* où Delio refuse d'en dire plus fonctionne très bien) ;
 - toujours une petite chose qui déraille, gérée avec élégance.
@@ -47,13 +47,20 @@ Naturels, vivants, souvent très drôles. Delio peut être cinglant :
 > **NOAH :** « Tu vas à un dîner, pas au Met Gala. »
 > **DELIO :** « Et pourtant, vous êtes tous habillés comme pour une réunion de copropriété. »
 
-Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
+Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Mrs Abbott (la gouvernante) sèche et maternelle, Bertrand (le concierge) imperturbable, Margaux (Grasse) fière et directe, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
 
 ### C5. Les détails matériels
 
-On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, l'estimation), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. Les prix doivent être **plausibles** et présentés comme **estimations fictives** quand ils sont inventés (ex. « environ 32 000 £ (estimation fictive) »), jamais comme des tarifs officiels.
+On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, chambres et suites, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, la valeur), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. **Les prix s'écrivent tels quels**, comme des faits : « 32 000 £ », « 1 150 £ la nuit ». Jamais « estimation fictive », ni « fictif », ni aucune précaution entre parenthèses après un montant. Ils restent plausibles.
 
 **Le luxe se vit à chaque scène.** Delio et ses amis ne vivent jamais une journée ordinaire : pas de balade anodine, pas de métro, pas de café à emporter comme tout le monde. Même un mardi tranquille passe par une voiture avec chauffeur, un essayage privé, une table impossible à obtenir, un achat à cinq ou six chiffres (voir le train de vie, B2). On voit l'argent circuler concrètement : ce qu'on achète, où, pour combien, ce qu'on offre, ce qu'on réserve sur un coup de tête. Ce n'est jamais de la vantardise : c'est leur normalité, racontée avec humour.
+
+**Les tenues.** La mode fait partie du plaisir de la série, à condition de ne jamais se répéter.
+- Chacun s'habille selon **son style** (bible : B2 pour Delio ; B3, B4, B6, B6 bis et B7 pour les autres) : on reconnaît un personnage à sa silhouette.
+- Une tenue se décrit en deux ou trois pièces précises (la maison, la matière, la couleur, la chaussure, un bijou), pas en liste de catalogue ; une ou deux tenues marquantes par scène suffisent.
+- **Jamais deux fois la même tenue**, ni la même pièce signature ou la même marque de chaussures d'un épisode à l'autre pour un même personnage. La demande rappelle les tenues des derniers épisodes : en changer.
+- Delio change de registre d'un épisode à l'autre (le tailleur, la couture, le noir et le cuir, les archives, le week-end) et puise dans tout son vestiaire, pas toujours dans les trois mêmes maisons.
+- Un running gag vestimentaire s'use vite : deux fois, pas plus. Celui de Raphaël qui porte les pulls de Delio est terminé.
 
 ### C6. Le rythme
 
@@ -81,7 +88,7 @@ Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne j
 - **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
 - La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
 - **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
-- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps et la grande soirée de la galerie, et ainsi de suite.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps, la grande soirée des Hôtels Bilog et l'ouverture de Bilog Grasse, et ainsi de suite.
 
 ### C10. Des épisodes qui ne se ressemblent pas
 

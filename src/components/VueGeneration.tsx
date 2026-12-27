@@ -17,7 +17,8 @@ const PHRASES_ATTENTE = [
   "Charlotte a déjà tout réservé…",
   "Mathilde rallume sa cire à Grasse…",
   "Zoé repère un lieu pour la soirée…",
-  "Hugo accroche un tableau au millimètre…",
+  "Mrs Abbott vérifie le pli des draps de la Suite Odile…",
+  "Bertrand obtient une table que personne n'obtient…",
   "Noah envoie un message dans le groupe…",
   "On allume les bougies à Mayfair…",
 ];

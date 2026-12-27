@@ -5,7 +5,7 @@
  *  - Message utilisateur = continuité + 5 derniers résumés + options + « Écris l'épisode suivant. »
  */
 import "server-only";
-import { CONFIG, LONGUEURS } from "@/config";
+import { CONFIG, DRAMAS, LONGUEURS } from "@/config";
 import { lireBible, lireRegles } from "./contenu";
 import type { Episode, OptionsEpisode } from "./types";
 
@@ -43,6 +43,8 @@ export function construireMessageEpisode(params: {
     ),
     ligneOption("Lieu", options.lieu),
     ligneOption("Humeur", options.humeur),
+    `- Dose de drame : ${options.drama ? DRAMAS[options.drama] : "à toi de la doser (règle C11) : pas une embrouille à chaque épisode, jamais deux vraies embrouilles d'affilée, et pas toujours entre les mêmes"}`,
+    "- Fil secondaire : la vie d'un ami (règle C12), en choisissant un ami qui n'a pas été au centre récemment",
     `- Longueur visée : environ ${longueur.mots.toLocaleString("fr-FR")} mots (≈ ${minutes} minutes de lecture)`,
     options.idee?.trim()
       ? `- Idée du lecteur (à suivre en priorité, même si elle bouscule la continuité) : « ${options.idee.trim()} »`
@@ -81,7 +83,7 @@ Tu réponds en JSON avec deux champs :
 
 Pour la continuité :
 - Garde tout ce qui reste vrai de l'ancien état, mets à jour ce que l'épisode a changé, retire ce qui est clos depuis longtemps et n'a plus d'utilité.
-- Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en est l'art (la Galerie Bilog, ses expositions et ses soirées, les artistes soutenus, la Bourse Bilog, les acquisitions et les prêts de la collection, les décisions) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités fictifs devenus récurrents.
+- Couvre au minimum : la période et le lieu actuels ; où se trouve chaque personnage ; qui est en couple, qui se rapproche, qui est fâché avec qui ; où en est l'art (la Galerie Bilog, ses expositions et ses soirées, les artistes soutenus, la Bourse Bilog, les acquisitions et les prêts de la collection, les décisions) ; les projets du moment de chaque ami (Sebastian, Amara, Raphaël, Charlotte, Noah, Julian : où en est chacun) ; une section « Température du groupe » (les embrouilles ouvertes : qui, pourquoi, où on en est ; les piques qui ont laissé une trace ; les alliances ; les embrouilles réglées) ; le prochain dîner privé ; les cadeaux offerts ; les promesses faites ; les intrigues ouvertes et celles qui viennent de se fermer ; les invités fictifs devenus récurrents.
 - La série n'a pas de marque de parfum : si l'ancien état parle encore de DEXY, de parfums ou de stocks, transpose dans l'art (la Galerie Bilog, l'œuvre ou l'exposition en préparation) ou retire ce qui n'a pas d'équivalent. Le mot « DEXY » ne doit plus apparaître.
 - Commence par « # État de continuité », puis des sections courtes en listes à puces. Reste concis : c'est un aide-mémoire pour l'auteur, pas un récit.
 - N'invente rien qui ne soit pas dans l'ancien état ou dans l'épisode.`;

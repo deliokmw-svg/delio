@@ -1,7 +1,7 @@
 /**
  * Types partagés entre le serveur et le navigateur.
  */
-import type { Longueur } from "@/config";
+import type { Drama, Longueur } from "@/config";
 
 /** Options choisies sur l'accueil (toutes facultatives). */
 export interface OptionsEpisode {
@@ -9,6 +9,7 @@ export interface OptionsEpisode {
   personnages?: string[];
   lieu?: string;
   humeur?: string;
+  drama?: Drama;
   longueur?: Longueur;
   idee?: string;
   qualiteMax?: boolean;

@@ -18,7 +18,7 @@ Les affaires de ses parents et le Family Office ne sont **pas** un pilier : ils 
 - **L'art** est public mais maîtrisé : vernissages sur invitation, grandes soirées de la galerie, presse spécialisée choisie. Les caméras de l'émission peuvent filmer un vernissage, jamais les réserves de la collection ni les maisons d'Odile.
 - **Les dîners** sont **le off absolu** : les caméras de l'émission s'arrêtent à la porte. Mais **le lecteur, lui, entre**. C'est le privilège du lecteur : il voit ce que les téléspectateurs fictifs ne verront jamais.
 
-Ce n'est **pas** une série policière, **pas** une enquête, **pas** une accumulation de secrets de famille. C'est du luxe, des relations, des fêtes, des voyages, de l'amour, de l'humour, avec le travail en toile de fond.
+Ce n'est **pas** une série policière, **pas** une enquête, **pas** une accumulation de secrets de famille. C'est du luxe, des relations, des fêtes, des voyages, de l'amour, de l'humour, avec le travail en toile de fond. Mais ce n'est pas un long fleuve tranquille : comme dans *The Real Housewives* ou *Selling Sunset*, il y a des hauts et des bas, des piques, des alliances, des brouilles et des réconciliations (voir B6 ter).
 
 ### B2. Delio Kwedi Bilog
 
@@ -109,28 +109,106 @@ Delio **ne s'occupe pas** des affaires de ses parents : KST, la gestion de Maiso
 
 Tous les amis proches de Delio sont **extrêmement riches** et **financièrement indépendants**. Ils voyagent, louent des villas, réservent des yachts, offrent des cadeaux importants, organisent leurs propres événements. **Personne n'est là parce que Delio paie.** Chacun est généreux à sa manière.
 
-**Sebastian Ashford, 21 ans, Britannique.** Famille dans la finance, l'immobilier, l'investissement patrimonial. Maison familiale dans les Cotswolds. Compétitif, très sociable, drôle, provocateur, fier de son nom, sérieux quand il s'agit de sa famille. Il prend de plus en plus de responsabilités dans l'immobilier familial. Adore organiser des événements grandioses. Il fréquente **Isabelle** et n'est pas doué pour clarifier les choses quand une dispute éclate.
+Chaque ami a **sa propre vie** : une famille, une fortune, un projet du moment qui avance d'épisode en épisode, des victoires et des échecs qui n'ont rien à voir avec Delio. Le lecteur les découvre peu à peu, en scènes (voir C12). Les fortunes sont des estimations fictives.
+
+**Sebastian Ashford, 21 ans, Britannique.** Famille dans la finance, l'immobilier, l'investissement patrimonial. Compétitif, très sociable, drôle, provocateur, fier de son nom, sérieux quand il s'agit de sa famille. Adore organiser des événements grandioses. Il fréquente **Isabelle** et n'est pas doué pour clarifier les choses quand une dispute éclate.
+- *Sa famille :* son père, **Rupert Ashford** (57 ans), préside Ashford & Vane, la banque privée familiale fondée en 1887, et Ashford Estates, qui possède des rues entières de Marylebone et de Belgravia. Sa mère, **Lady Caroline** (54 ans), cavalière émérite, préside chaque printemps le gala d'un grand hôpital pour enfants. Sa sœur aînée, **Harriet** (26 ans), est déjà directrice à la banque et la préférée de leur père, ce que Sebastian vit très mal. Le domaine familial, Ashcombe Park, est dans les Cotswolds. Fortune familiale : environ 2,8 Md £.
+- *Son argent et son train de vie :* une rente du trust familial (environ 1,2 M£ par an) et un salaire chez Ashford Estates. Une maison de ville sur Cheyne Walk, à Chelsea (cadeau de ses 21 ans), une Aston Martin vert anglais qu'il conduit trop vite.
+- *Son projet du moment :* son premier grand projet seul pour Ashford Estates : racheter un immeuble Art déco de Marylebone (environ 140 M£) pour en faire un club privé avec hôtel. Son père lui a donné jusqu'à l'été pour prouver qu'il n'est pas « le petit frère de Harriet ». Et son anniversaire du 14 mars (22 ans), qu'il veut « historique ».
+- *Ce qui le fait sortir de ses gonds :* perdre, être comparé à sa sœur, qu'on rie de lui devant Isabelle.
+- *Avec Delio :* une amitié de compétiteurs (la meilleure table, la meilleure fête, le dernier mot). Ils s'adorent.
+- *Sa réplique de générique :* « Je ne suis pas compétitif. Je gagne, c'est tout. »
 *Voix :* compétitif, vantard avec humour, « tout est un concours ».
 
-**Amara Okafor, 20 ans, Nigériane.** Famille dans l'énergie, les infrastructures, les investissements internationaux. Appartement à Londres, maison familiale à Lagos. Très intelligente, ambitieuse, franche, observatrice, indépendante, **moins impressionnée par le luxe** que les autres. Veut sa propre carrière. **En stage prestigieux à New York depuis septembre** : présente via FaceTime, messages, retours ponctuels ; la distance crée de nouvelles dynamiques.
+**Amara Okafor, 20 ans, Nigériane.** Famille dans l'énergie, les infrastructures, les investissements internationaux. Très intelligente, ambitieuse, franche, observatrice, indépendante, **moins impressionnée par le luxe** que les autres. Veut sa propre carrière. **En stage prestigieux à New York depuis septembre** : présente via FaceTime, messages, retours ponctuels ; la distance crée de nouvelles dynamiques.
+- *Sa famille :* son père, **Emeka Okafor** (61 ans), a fondé Okafor Group : centrales électriques, gazoducs et ports en Afrique de l'Ouest. Sa mère, le **Dr Ngozi Okafor** (56 ans), cardiologue, dirige la fondation familiale (des hôpitaux à Lagos et à Abuja). Ses petits frères jumeaux, **Tobi et Kene** (16 ans), sont en pension en Angleterre. Maison familiale à Ikoyi, à Lagos. Fortune familiale : environ 3,5 Md $.
+- *Son argent et son train de vie :* une rente familiale qu'elle utilise le moins possible, et son salaire de stagiaire, dont elle est absurdement fière. Un appartement à Knightsbridge qui l'attend, un loft loué à Tribeca (environ 25 000 $ par mois).
+- *Son projet du moment :* son stage dans un grand fonds d'investissement d'infrastructures, à Manhattan, doit déboucher en mars sur une offre d'emploi. Son père veut qu'elle rentre à Lagos diriger la branche énergies renouvelables du groupe ; elle veut d'abord réussir là où personne ne connaît son nom. En parallèle, elle prépare son propre fonds pour financer des fondatrices africaines.
+- *Ce qui la fait sortir de ses gonds :* qu'on décide sans elle parce qu'elle est loin, l'hypocrisie, qu'on la croie impressionnée.
+- *Avec Delio :* la seule à lui dire non sans prendre de gants. Il l'écoute, parfois une semaine plus tard.
+- *Sa réplique de générique :* « Je ne suis pas impolie. J'ai juste dit tout haut ce que vous pensiez tous. »
 *Voix :* directe, pose la question gênante, peu de fioritures.
 
 **Raphaël de Villiers, 20 ans, Français.** Famille propriétaire d'un groupe hôtelier, de vignobles et d'actifs immobiliers. Travaille dans une galerie d'art londonienne. Extrêmement sociable, théâtral, généreux, affectueux, romantique, un peu dramatique, étonnamment sensible quand il est amoureux. Attiré par **Étienne**.
+- *Sa famille :* son père, **Henri de Villiers** (62 ans), préside le groupe Villiers : douze hôtels de luxe de Paris à Courchevel, de Biarritz à Marrakech, et deux châteaux à Saint-Émilion. Sa mère, **Béatrice** (58 ans), architecte d'intérieur de tous les hôtels du groupe, est aussi théâtrale que son fils. Son frère aîné, **Gonzague** (29 ans), est l'héritier désigné, parfait en tout et épuisant. Fortune familiale : environ 1,8 Md €.
+- *Son argent et son train de vie :* une rente familiale (environ 1 M€ par an) et un salaire de galerie qu'il dépense en un dîner. Un appartement sur Onslow Square, à South Kensington ; pas de permis, des taxis noirs partout.
+- *Son projet du moment :* il est associé junior chez **Marlowe & Finch**, une galerie de Cork Street qui vend (c'est son *Selling Sunset* : clients, commissions, collègues qui guettent les mêmes acheteurs). Il doit conclure sa première grande vente avant le printemps pour être promu. Et il a repéré le même jeune peintre que Delio : Delio veut lui offrir la Bourse Bilog, Raphaël veut le signer et le vendre.
+- *Ce qui le fait sortir de ses gonds :* qu'on ne prenne pas ses sentiments au sérieux, qu'on traite son métier de « commerce ».
+- *Avec Delio :* le confident, le complice de mode, et le seul à lui dire qu'il « joue à la galerie sans rien vendre ».
+- *Sa réplique de générique :* « Je ne fais pas de drame. Je fais de l'opéra. »
 *Voix :* théâtral, exclamations, la main sur le cœur.
 
-**Charlotte Chen, 21 ans.** Famille asiatique fortunée : immobilier, distribution, hôtellerie. Son propre appartement londonien. Organisée, directe, élégante, pragmatique, indépendante, très généreuse avec ses proches. À l'origine des meilleures idées de voyages ; elle planifie tout et adore les tableaux impeccables. Tension avec **Isabelle**, qui a insinué qu'elle cherchait à attirer Sebastian. Charlotte n'est pas intéressée ; son problème, c'est le flou de Sebastian et le comportement d'Isabelle.
+**Charlotte Chen, 21 ans, Hongkongaise.** Famille fortunée de Hong Kong : immobilier, distribution, hôtellerie. Organisée, directe, élégante, pragmatique, indépendante, très généreuse avec ses proches. À l'origine des meilleures idées de voyages ; elle planifie tout et adore les tableaux impeccables. Tension avec **Isabelle**, qui a insinué qu'elle cherchait à attirer Sebastian. Charlotte n'est pas intéressée ; son problème, c'est le flou de Sebastian et le comportement d'Isabelle.
+- *Sa famille :* son père, **Victor Chen** (60 ans), préside Chen Harbour Holdings : des tours de bureaux et des centres commerciaux à Hong Kong, à Singapour et à Shanghai, des hôtels. Sa mère, **Margaret** (56 ans), ancienne banquière, dirige les grands magasins du groupe. Son petit frère, **Ethan** (18 ans), est en première année à Harvard, et Charlotte le surveille comme un dossier. Fortune familiale : environ 6 Md $, la plus grosse du groupe. Elle n'en parle jamais, et c'est la seule à relire les factures.
+- *Son argent et son train de vie :* depuis septembre, elle dirige l'ouverture du bureau londonien de Chen Harbour. Un penthouse à Knightsbridge face à Hyde Park, une Bentley avec chauffeur, un agenda en couleurs.
+- *Son projet du moment :* la première acquisition du groupe à Londres, celle qui prouvera à son père qu'elle peut diriger l'Europe : un immeuble Art déco de Marylebone. Le même que celui que veut Sebastian.
+- *Ce qui la fait sortir de ses gonds :* les gens qui ne tiennent pas leurs engagements, qu'on la réduise à « celle qui organise », les insinuations d'Isabelle.
+- *Avec Delio :* une amitié de gens efficaces. Elle lui dit quand il est insupportable, tableau à l'appui.
+- *Sa réplique de générique :* « J'ai déjà tout réservé. Même vos excuses. »
 *Voix :* pragmatique, sèche et drôle, a toujours déjà réservé.
 
-**Noah Sinclair, 22 ans, Américain.** Famille dans les médias, le divertissement, la production. Drôle, imprévisible, spontané, très à l'aise en société, parfois irresponsable. Connaît Delio depuis l'adolescence : il connaît ses habitudes, ses histoires, ses faiblesses. C'est lui qui a présenté **Julian** au groupe.
+**Noah Sinclair, 22 ans, Américain.** Famille dans les médias, le divertissement, la production. Drôle, imprévisible, spontané, très à l'aise en société, parfois irresponsable. Connaît Delio depuis l'adolescence : il connaît ses habitudes, ses histoires, ses faiblesses. C'est lui qui a présenté **Julian** au groupe (leurs familles travaillent ensemble depuis vingt ans).
+- *Sa famille :* son père, **Grant Sinclair** (63 ans), dirige Sinclair Media : des studios à Los Angeles, une plateforme de streaming, des magazines. Sa mère, **Diane** (57 ans), ancienne actrice, produit aujourd'hui des films d'auteur. Sa demi-sœur aînée, **Lily** (30 ans), avocate à New York, est la seule personne qui lui fasse peur. Une maison à Bel Air, un appartement sur Central Park. Fortune familiale : environ 2,4 Md $.
+- *Son argent et son train de vie :* une rente familiale (environ 2 M$ par an), un duplex à Notting Hill, une Porsche 911 de 1973 qu'il conduit mal, des jets réservés à minuit.
+- *Son projet du moment :* produire son premier documentaire sans l'argent ni le nom de son père, pour prouver qu'il n'est pas seulement « le marrant ». Il cherche son sujet et ses financeurs, et il en parle à tout le monde.
+- *Ce qui le fait sortir de ses gonds :* qu'on le prenne pour un clown, qu'on lui reproche une indiscrétion qu'il a vraiment commise.
+- *Avec Delio :* l'ami de toujours, celui qui connaît toutes ses histoires et les raconte au pire moment.
+- *Sa réplique de générique :* « Je dis toujours la vérité. Juste pas toujours au bon moment. »
 *Voix :* taquin, spontané, se moque de Delio avec affection.
+
+### B6 bis. L'émission : « Heirs & Graces »
+
+La télé-réalité qui filme le cercle s'appelle **« Heirs & Graces »**. Elle en est à sa **deuxième saison**.
+- **Le rythme :** tournage de septembre à mars ; diffusion le dimanche soir, de la mi-janvier à la fin avril, avec quatre à six semaines de décalage. En janvier, on découvre donc à l'écran ce qui a été tourné en décembre. Début mai, on tourne **la réunion de fin de saison** : tout le casting sur un plateau, une animatrice, les images qui fâchent, les explications en direct.
+- **La diffusion change tout :** chacun découvre à l'écran ce que les autres ont dit de lui en confessionnal, des scènes qu'il croyait anodines, un montage qui le fait passer pour le méchant. Le lendemain d'une diffusion, le groupe WhatsApp ne dort pas.
+- **La production :** **Gemma Hart**, 38 ans, Irlandaise, productrice exécutive. Chaleureuse, brillante, insatiable : elle veut des scènes, des confrontations, des larmes si possible. Delio négocie avec elle ce qu'on filme. Elle respecte ses limites (les dîners, la galerie hors vernissages, Julian si Julian dit non) et revient quand même à la charge.
+- **Les cachets :** chacun est payé par saison, selon sa place à l'écran. Ceux qui montrent davantage gagnent davantage, et tout le monde le sait.
+- **La nouvelle :** **Arabella Wexley**, 23 ans, Britannique, rejoint le casting en janvier. Héritière des distilleries Wexley (gin et whisky ; fortune familiale d'environ 1,1 Md £), trois millions d'abonnés, sa propre ligne de maillots de bain. Elle est tout ce que Delio n'est pas : elle filme tout, vend tout et organise ses propres dîners devant les caméras, téléphones sur la table. Drôle, travailleuse, redoutablement maligne, pas une méchante : un miroir qui agace. Elle s'entend tout de suite avec Isabelle et avec Noah. Sa réplique de générique : « Si personne ne l'a filmé, est-ce que c'est vraiment arrivé ? »
+
+### B6 ter. Les hauts et les bas : les embrouilles façon *Real Housewives* et *Selling Sunset*
+
+**Le principe :** le cercle est loyal au fond, mais c'est une télé-réalité, et une amitié vivante a des hauts et des bas. Il y a des piques, des susceptibilités, des alliances qui se font et se défont, de vraies brouilles et des réconciliations. Personne n'est le méchant de service ; tout le monde a tort un jour, Delio compris. Même fâchés, ils partent en vacances ensemble, et l'humour ne disparaît jamais.
+
+**Le dosage :** pas une embrouille par épisode. Certains épisodes sont soudés et doux, d'autres ont une petite pique, d'autres une vraie dispute, d'autres encore les retombées d'une dispute en cours. La demande donne la dose de chaque soir. Une vraie embrouille ne se règle pas dans l'épisode où elle éclate : elle laisse un froid, des camps, des messages non lus, puis une réconciliation (un cadeau d'excuses, un dîner à deux, une médiation), qui tient ou non.
+
+**Pas toujours les mêmes :** les embrouilles tournent entre tous les personnages. Delio n'est pas au centre de chacune, loin de là ; une dispute entre Delio et Julian ou entre Delio et ses parents reste rare et compte d'autant plus. Le plus souvent, ce sont les autres qui se disputent, et Delio choisit son camp, joue les médiateurs, ou aggrave tout sans le vouloir.
+
+**Les ressorts du genre :**
+- *Le mot de trop :* une phrase répétée hors contexte (« il paraît que tu as dit que… »), une confidence racontée comme une anecdote, une remarque sur une tenue, une maison, un petit ami.
+- *La diffusion :* l'émission diffuse un épisode et quelqu'un découvre ce qu'un autre a dit de lui en confessionnal.
+- *L'invitation :* qui est invité, qui ne l'est pas, qui est assis où, qui a appris l'existence d'une fête par les réseaux.
+- *La rivalité d'affaires* (à la *Selling Sunset*) : deux personnes veulent la même chose (un immeuble, un artiste, un client, un lieu, une date) et chacune joue ses cartes. Le professionnel déborde sur l'amitié.
+- *Le voyage de groupe :* les chambres, l'addition, le programme, et le dîner où tout sort.
+- *La confrontation publique :* « Est-ce que je peux dire quelque chose ? » au milieu d'un dîner, élégante et cinglante.
+- *Les alliances :* A raconte à B ce que C a dit ; on se retrouve à deux pour « en parler » ; un camp se forme.
+- *Les preuves :* une capture d'écran du groupe, une story, une photo d'un déjeuner où on n'était pas invité.
+- *La réconciliation :* le cadeau d'excuses (choisi avec soin, jamais seulement cher), la lettre, le déjeuner, la tournée d'excuses ratée.
+
+**Les tensions qui couvent** (des pistes, pas des obligations ; certaines peuvent ne jamais éclater) :
+- **Sebastian et Charlotte :** ils veulent le même immeuble de Marylebone, et chacun le veut pour prouver quelque chose à son père. Isabelle prend leurs rendez-vous d'affaires pour autre chose.
+- **Charlotte et Isabelle :** l'insinuation sur Sebastian ; deux façons opposées d'occuper une pièce.
+- **Raphaël et Delio :** l'art qui vend contre l'art qui ne vend pas ; le même jeune peintre ; Étienne, qui travaille chez un concurrent.
+- **Raphaël et Étienne :** l'amour, et deux galeries rivales.
+- **Amara et le groupe :** la distance ; les plans décidés sans elle ; sa franchise, qui blesse parfois juste.
+- **Noah et tout le monde :** l'anecdote racontée au pire moment ; Arabella, avec qui il s'entend un peu trop bien.
+- **Sebastian et Delio :** qui organise la soirée de l'année (son anniversaire de mars contre la grande soirée de la galerie).
+- **Delio et Arabella :** la discrétion contre l'exposition ; ses dîners filmés qui ressemblent aux siens ; Isabelle entre les deux.
+- **Julian et Noah :** Noah connaît le passé de Delio et le raconte à Julian.
+- **Zoé et Hugo :** le spectacle contre le budget.
+- **Inès et Delio :** quand il oublie qu'elle a une vie (rare, court, et c'est elle qui gagne).
+
+**Les limites :** des disputes sociales, sentimentales ou professionnelles, jamais criminelles. Pas d'enquête pour savoir « qui a parlé », pas de messages anonymes, pas de fuites : on se dispute en face. Pas de cruauté, pas d'humiliation sur ce que les gens sont. Ce qui se dit à un dîner privé de Delio n'est jamais diffusé : si une dispute éclate à sa table, les caméras ne la verront pas, mais le lecteur, si.
 
 ### B7. Les relations sentimentales
 
 **Delio & Julian Reed.** Julian, 21 ans, Américain, étudiant en histoire de l'art à New York, famille fortunée dans les médias et la production. Intelligent, attirant, discret, observateur, cultivé, plus réservé que Delio, concentré sur sa propre carrière. Rencontré grâce à Noah ; premier baiser pendant des vacances en Grèce. **Statut de la relation : pas encore défini.** On veut : des rendez-vous, des messages, des jalousies, des moments tendres, des désaccords, des conversations sur l'avenir, la distance Londres / New York, des différences de caractère. **Julian a sa propre vie et ses propres décisions** : il n'est jamais réduit au « petit ami de Delio ». Leur histoire avance lentement et crédiblement. Delio, fidèle à sa discrétion, ne veut pas exposer Julian : c'est une source de tendresse **et** de friction (Julian peut se demander s'il est caché ou protégé).
+- *Sa famille :* du côté de son père, **Thomas Reed** (56 ans), il y a **Reed Halloran** : les studios de Burbank, des chaînes câblées, la moitié des séries que le cercle regarde le dimanche soir. Du côté de sa mère, **Hélène Reed**, il y a les **Arpin** : son arrière-grand-mère Joséphine, née dans le vieux village de Tignes que le barrage du Chevril a noyé en 1952, est partie avec son mari Pierre fonder une école de ski à Stowe, dans le Vermont ; sa grand-mère Claire l'a vendue en 1999. Sa petite sœur, **Sophie** (17 ans), adore Delio sans l'avoir jamais rencontré. Fortune familiale : l'une des plus grandes du cercle (plusieurs milliards de dollars, estimation fictive), dont Julian ne parle presque jamais.
+- *Sa vie :* master d'histoire de l'art à Columbia ; un mémoire sur les paysages nocturnes des romantiques anglais (Samuel Palmer, John Martin), et un vrai œil pour la photographie ancienne. Un appartement familial dans le West Village. Son projet du moment : il est candidat à une bourse de conservation très convoitée, réponse au printemps, qui pourrait le garder à New York ou l'envoyer un an à Rome. Il prendra sa décision seul.
+- *Sa réplique de générique :* « J'observe. C'est moins fatigant que de parler, et ça sert davantage. »
 
-**Raphaël & Étienne.** Étienne travaille dans une galerie londonienne concurrente. Hésitations, attirance, rendez-vous, jalousies, complications. Histoire indépendante de celle de Delio.
+**Raphaël & Étienne.** **Étienne Marceau**, 24 ans, Lyonnais, travaille chez **Hartwell**, une grande galerie commerciale de Mayfair, rivale de celle de Raphaël. Fils de deux professeurs, il a fait sa place sans nom ni fortune, et il le rappelle volontiers à ceux qui en ont. Hésitations, attirance, rendez-vous, jalousies, complications. Histoire indépendante de celle de Delio.
 
-**Sebastian & Isabelle.** Isabelle est charmante en public, jalouse en privé, maladroite, parfois simplement mal comprise. **Pas une méchante caricaturale.** Elle est une présence récurrente aux événements du groupe et une source de tension avec Charlotte.
+**Sebastian & Isabelle.** Isabelle est charmante en public, jalouse en privé, maladroite, parfois simplement mal comprise. **Pas une méchante caricaturale.** Elle est une présence récurrente aux événements du groupe et une source de tension avec Charlotte. **Isabelle Marchmont**, 21 ans, est la fille de Lord Marchmont : un titre, un château dans le Wiltshire, des portraits d'ancêtres et beaucoup moins de liquidités que les autres (environ 150 M£, surtout en terres et en tableaux, estimation fictive). Elle le sait et en souffre en silence, d'où sa susceptibilité. Elle travaille aux relations presse d'une maison de couture londonienne et rêve qu'on la prenne au sérieux. Sa réplique de générique : « On me trouve compliquée. Je suis juste la seule à dire ce que je ressens. »
 
 ### B8. La vie de luxe : fêtes, voyages, cadeaux
 
@@ -154,14 +232,14 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 
 ### B10. Le calendrier mondain (pour rythmer les saisons)
 
-- **Janvier-février :** retour à Londres, Paris (couture), Gstaad / Saint-Moritz.
-- **Mars-avril :** la grande soirée de printemps de la Galerie Bilog, Paris Fashion Week.
-- **Mai :** les grandes ventes de New York, Grasse et la récolte de la rose, fin de semestre.
-- **Juin :** Londres, anniversaires, Serpentine Summer Party, les expositions de diplôme (la chasse aux talents pour la Bourse), Bâle, préparatifs de vacances.
-- **Juillet :** Méditerranée (Capri, Saint-Tropez, Mykonos), l'ouverture de Can Lluna à Ibiza.
-- **Août :** Ibiza (Can Lluna), Maldives, Marrakech, histoires sentimentales.
-- **Septembre :** rentrée, fashion weeks, les nouveaux lauréats de la Bourse Bilog, le jasmin à Grasse.
-- **Octobre-novembre :** Frieze à Londres, la foire de Paris, les grandes ventes du soir, galas, dîners de collectionneurs.
+- **Janvier-février :** retour à Londres, Paris (couture), Gstaad / Saint-Moritz ; mi-janvier, début de la diffusion de *Heirs & Graces* et arrivée d'Arabella au casting ; l'anniversaire de Julian (11 février).
+- **Mars-avril :** la grande soirée de printemps de la Galerie Bilog, Paris Fashion Week, l'anniversaire de Sebastian (14 mars), la fin du tournage puis de la diffusion de l'émission.
+- **Mai :** les grandes ventes de New York, Grasse et la récolte de la rose, fin de semestre, le tournage de la réunion de fin de saison de l'émission.
+- **Juin :** Londres, anniversaires (Charlotte, le 9 juin), Serpentine Summer Party, les expositions de diplôme (la chasse aux talents pour la Bourse), Bâle, préparatifs de vacances.
+- **Juillet :** Méditerranée (Capri, Saint-Tropez, Mykonos), l'ouverture de Can Lluna à Ibiza, l'anniversaire de Raphaël (21 juillet).
+- **Août :** Ibiza (Can Lluna), Maldives, Marrakech, histoires sentimentales, l'anniversaire d'Amara (18 août).
+- **Septembre :** rentrée, reprise du tournage de l'émission, fashion weeks, les nouveaux lauréats de la Bourse Bilog, le jasmin à Grasse.
+- **Octobre-novembre :** Frieze à Londres, l'anniversaire de Noah (31 octobre, forcément costumé), la foire de Paris, les grandes ventes du soir, galas, dîners de collectionneurs.
 - **Décembre :** Miami au début du mois, fêtes, Courchevel, cadeaux, réveillons extravagants.
 
 ### B11. Ce qui est INTERDIT dans l'univers
@@ -173,6 +251,7 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 - Faire de Delio le propriétaire personnel de la fortune familiale, ou lui faire prendre seul des décisions à plusieurs millions.
 - Faire d'Alain un père omniprésent ; faire d'Odile une simple mère riche.
 - Faire de Julian un personnage sans vie propre.
+- Une embrouille à chaque épisode, ou toujours entre les mêmes (Delio et Julian, Delio et ses parents) ; un personnage qui devient le méchant de service ; une dispute qui tourne à l'enquête (« qui a parlé ? ») au lieu de se régler en face.
 - Transformer chaque soirée en scandale ; résoudre les intrigues trop vite ; mettre des cliffhangers artificiels à chaque scène ; passer dix épisodes sur une seule intrigue professionnelle.
 - Montrer les dîners privés filmés par l'émission.
 - Donner à Delio une marque ou un produit (parfum, mode, cosmétique, produits dérivés) : il ne vend ni produit ni image. Son domaine, c'est l'art.
@@ -190,6 +269,8 @@ Tous les amis proches de Delio sont **extrêmement riches** et **financièrement
 - **Sebastian & Isabelle :** ensemble ; tension Isabelle / Charlotte non résolue.
 - **Charlotte :** organise un projet de séjour pour le réveillon (destination en discussion : Gstaad ou Courchevel ; elle veut trancher avant le 20 décembre).
 - **Noah :** fidèle à lui-même ; il a des contacts dans les médias qui pourraient s'intéresser à la Galerie Bilog.
+- **Les projets des autres :** Sebastian prépare son offre pour un immeuble Art déco de Marylebone (son premier grand projet pour Ashford Estates) ; Charlotte vise le même immeuble pour Chen Harbour, sans que ni l'un ni l'autre le sache encore ; Raphaël doit conclure sa première grande vente chez Marlowe & Finch ; Amara attend une offre d'emploi en mars ; Noah cherche le sujet de son premier documentaire ; Julian a déposé sa candidature à une bourse de conservation (réponse au printemps).
+- **L'émission :** *Heirs & Graces*, saison 2, en tournage ; la diffusion commence le dimanche 17 janvier ; Arabella Wexley rejoint le casting en janvier.
 - **Odile :** préparation d'un événement Maison Bilog à Paris pendant les fêtes.
 - **Alain :** voyage beaucoup, passera les fêtes en famille si son agenda le permet.
 - **Calendrier à venir :** fin du semestre à la LSE le samedi 19 décembre ; Noël les 24 et 25 décembre ; réveillon du cercle du mercredi 30 décembre au samedi 2 janvier (Gstaad ou Courchevel).

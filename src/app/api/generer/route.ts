@@ -2,7 +2,7 @@
  * POST /api/generer
  *
  * Écrit un épisode en streaming. Le corps de la requête est soit :
- *   { "options": { type, personnages, lieu, humeur, longueur, idee, qualiteMax } }  → épisode suivant
+ *   { "options": { type, personnages, lieu, humeur, drama, longueur, idee, qualiteMax } }  → épisode suivant
  *   { "regenerer": "<id>" }                                                         → réécrit le dernier épisode
  *
  * La réponse est un flux NDJSON : un événement JSON par ligne (voir EvenementGeneration).
@@ -10,7 +10,7 @@
  * et l'épisode est quand même enregistré dans la bibliothèque.
  */
 import { z } from "zod";
-import { CONFIG, LONGUEURS } from "@/config";
+import { CONFIG, DRAMAS, LONGUEURS } from "@/config";
 import { creerClient, erreurLisible, ErreurRefus } from "@/lib/anthropic";
 import { mettreAJourContinuite, streamerEpisode } from "@/lib/moteur";
 import { construireMessageEpisode } from "@/lib/prompt";
@@ -41,6 +41,7 @@ const SchemaCorps = z.object({
       personnages: z.array(z.string().trim().max(40)).max(20).optional(),
       lieu: texteCourt(120),
       humeur: texteCourt(60),
+      drama: z.enum(Object.keys(DRAMAS) as [keyof typeof DRAMAS]).optional(),
       longueur: z.enum(Object.keys(LONGUEURS) as [keyof typeof LONGUEURS]).optional(),
       idee: texteCourt(2000),
       qualiteMax: z.boolean().optional(),

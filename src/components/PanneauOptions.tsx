@@ -4,7 +4,7 @@
  * Panneau d'options repliable de l'accueil : type de soirée, personnages, lieu, humeur,
  * longueur, idée libre et « qualité max ».
  */
-import { HUMEURS, LIEUX, LONGUEURS, PERSONNAGES_OPTIONS, TYPES_SOIREE, type Longueur } from "@/config";
+import { DRAMAS, HUMEURS, LIEUX, LONGUEURS, PERSONNAGES_OPTIONS, TYPES_SOIREE, type Longueur } from "@/config";
 import type { OptionsEpisode } from "@/lib/types";
 
 function Puce({
@@ -110,6 +110,19 @@ export function PanneauOptions({
           {HUMEURS.map((h) => (
             <Puce key={h} actif={options.humeur === h} onClick={() => maj({ humeur: basculer(options.humeur, h) })}>
               {h}
+            </Puce>
+          ))}
+        </div>
+      </Rubrique>
+
+      <Rubrique titre="Drama">
+        <div className="flex flex-wrap gap-2" role="radiogroup">
+          <Puce actif={!options.drama} onClick={() => maj({ drama: undefined })}>
+            au hasard (dosé)
+          </Puce>
+          {(Object.keys(DRAMAS) as (keyof typeof DRAMAS)[]).map((cle) => (
+            <Puce key={cle} actif={options.drama === cle} onClick={() => maj({ drama: cle })}>
+              {DRAMAS[cle].split(" :")[0].toLowerCase()}
             </Puce>
           ))}
         </div>

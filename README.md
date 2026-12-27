@@ -68,7 +68,7 @@ Si le téléphone se met en veille pendant l'écriture, pas de panique : l'épis
 
 | Page | Rôle |
 |---|---|
-| **Ce soir** | Le bouton « Raconte-moi la suite » et des options facultatives : type de soirée, personnages, lieu, humeur, longueur, ton idée, « qualité max ». |
+| **Ce soir** | Le bouton « Raconte-moi la suite » et des options facultatives : type de soirée, personnages, lieu, humeur, dose de drame, longueur, ton idée, « qualité max ». |
 | **Lecteur** | Lecture du soir : fond bordeaux très sombre ou sépia, taille du texte réglable (bouton **Aa**), scènes, confessionnaux, dialogues, bulles du groupe WhatsApp. Boutons « Épisode suivant », « Régénérer », « Supprimer ». |
 | **Bibliothèque** | Tous les épisodes, avec recherche et filtres par personnage et par type de soirée. |
 | **Univers** | La bible présentée comme un livret. |

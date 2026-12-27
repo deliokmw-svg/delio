@@ -84,6 +84,14 @@ export const LIEUX = [
 
 export const HUMEURS = ["drôle", "romantique", "tendu", "glamour", "doux / cocooning"] as const;
 
+/** Dose de drame souhaitée (bible B6 ter, règle C11). Sans choix, l'auteur la dose lui-même. */
+export const DRAMAS = {
+  aucun: "Aucun : une soirée soudée, sans embrouille",
+  pique: "Une pique : une petite friction qui laisse une trace légère",
+  explosif: "Explosif : une vraie embrouille, qui ne se règle pas ce soir",
+} as const;
+export type Drama = keyof typeof DRAMAS;
+
 export const LONGUEURS = {
   courte: { label: "Courte", mots: 1500 },
   normale: { label: "Normale", mots: 2500 },

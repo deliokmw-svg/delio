@@ -48,7 +48,7 @@ export function sectionsBible(): SectionBible[] {
   };
 
   for (const ligne of lignes) {
-    const m = ligne.match(/^###\s+(B\d+(?:\s+bis)?)\.\s*(.*)$/i);
+    const m = ligne.match(/^###\s+(B\d+(?:\s+(?:bis|ter))?)\.\s*(.*)$/i);
     if (m) {
       fermer();
       const code = m[1].replace(/\s+/g, " ");

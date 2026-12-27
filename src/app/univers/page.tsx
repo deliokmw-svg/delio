@@ -17,6 +17,8 @@ const SOMMAIRE: Record<string, string> = {
   "B4 bis": "Les affaires de ses parents",
   B5: "Les dîners privés",
   B6: "The Usual Suspects",
+  "B6 bis": "L'émission",
+  "B6 ter": "Les hauts et les bas",
   B7: "Les histoires d'amour",
   B8: "Fêtes, voyages, cadeaux",
   B9: "Les lieux",

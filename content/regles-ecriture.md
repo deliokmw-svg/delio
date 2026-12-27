@@ -25,7 +25,7 @@
 3. Des scènes en petit comité (deux ou trois personnages).
 4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
-6. Une évolution concrète d'au moins une relation.
+6. Une évolution concrète d'au moins une relation, un fil de la vie d'un ami (C12) et la dose de drame que donne la demande (C11).
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
 
 Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une conversation nocturne au téléphone. C'est voulu.
@@ -47,7 +47,7 @@ Naturels, vivants, souvent très drôles. Delio peut être cinglant :
 > **NOAH :** « Tu vas à un dîner, pas au Met Gala. »
 > **DELIO :** « Et pourtant, vous êtes tous habillés comme pour une réunion de copropriété. »
 
-Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Zoé survoltée et cash.
+Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
 
 ### C5. Les détails matériels
 
@@ -91,3 +91,16 @@ Comme dans une vraie série, chaque épisode a sa couleur, et l'histoire avance 
 - **Ne pas se répéter.** La demande rappelle ce qui a été raconté récemment (ouvertures, lieux, folies) : changer de lieux, d'heures, de personnages au centre, d'événement et de folie. Une folie déjà faite ne revient pas, sauf comme running gag assumé.
 - **Des fils qui avancent.** Chaque épisode reprend les intrigues là où elles en étaient, en fait avancer au moins deux, en referme parfois une et en ouvre parfois une nouvelle. Les conséquences d'un épisode se voient dans le suivant : une dispute laisse des traces, un cadeau est porté, une promesse est tenue ou non.
 - **Des transitions nettes.** Le début de l'épisode se raccroche à la fin du précédent : on comprend combien de temps a passé et ce qui s'est passé entre-temps, en une ou deux touches, sans récapitulatif.
+
+### C11. Les hauts et les bas
+
+- La demande donne **la dose de drame de ce soir** (soirée soudée, une pique, une vraie embrouille, les retombées, la diffusion, une rivalité d'affaires, un rival extérieur) : la suivre, avec les personnages qu'elle propose ou d'autres qui s'y prêtent mieux, mais jamais les mêmes que la fois précédente.
+- Une embrouille se joue **en scènes** : le déclencheur (un mot de trop, une invitation, une diffusion, une affaire), la montée, l'explosion (souvent en public, élégante et cinglante), puis les confessionnaux où chacun donne sa version. Ensuite, des traces dans les épisodes suivants : un froid, des camps, une tentative de réconciliation.
+- Personne n'a complètement raison. Les confessionnaux sont l'endroit où l'on dit vraiment ce qu'on pense des autres, avec ombre et esprit.
+- Le groupe reste un groupe : même fâchés, ils se croisent, partent ensemble, se font rire malgré eux. Les réconciliations comptent autant que les disputes.
+
+### C12. La vie des autres
+
+- Chaque épisode donne **un fil à la vie d'un ami** (son projet du moment, sa famille, son argent, ses amours ; voir B6), parfois sans Delio : une scène chez lui, au bureau, au téléphone avec son père, à un rendez-vous, et son confessionnal. La demande dit qui est au centre ce soir.
+- On découvre les gens par des scènes, pas par des fiches : un appel de Rupert Ashford, une réunion qui tourne mal chez Chen Harbour, une vente ratée chez Marlowe & Finch, un dimanche à Lagos en FaceTime.
+- Les projets avancent d'épisode en épisode : des étapes, des obstacles, des victoires, des échecs. Ils croisent parfois l'histoire de Delio, sans jamais en dépendre.

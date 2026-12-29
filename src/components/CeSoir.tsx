@@ -93,7 +93,7 @@ export function CeSoir({ cleManquante, prochainNumero, dernier, generationServeu
             </p>
           ) : (
             <p className="mx-auto mt-4 max-w-md text-texte-doux">
-              Mi-décembre à Londres. Delio, les Hôtels Bilog, les dîners du off et The Usual Suspects.
+              Mi-décembre à Londres. Delio, son club Nulle Part, les dîners du off et The Usual Suspects.
             </p>
           )}
 

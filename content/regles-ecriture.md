@@ -21,14 +21,14 @@
 ### C2. La structure d'un épisode (souple, pas une checklist)
 
 1. Une ouverture forte (voir C10) : le quotidien d'un ou plusieurs personnages, ou directement l'action.
-2. Un moment aux Hôtels Bilog (le tour des chambres, une arrivée importante, un client impossible, une suite qu'on refait, le chantier de Grasse, une soirée au Cabinet), dans l'art (un atelier, une vente, un musée), avec Odile, ou à la LSE, si pertinent.
+2. Un moment à Nulle Part (un entretien d'admission au Bureau, un repérage avec Saskia, la préparation d'une Nuit, une lettre noire, la Nuit elle-même), dans l'art (Mathilde, un atelier, une vente, un musée), avec Odile, ou à la LSE, si pertinent.
 3. Des scènes en petit comité (deux ou trois personnages).
-4. Un événement central : dîner privé, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
+4. Un événement central : dîner privé, Nuit de Nulle Part, lancement, fête, voyage, anniversaire… et au moins une **folie de riche** (voir B8).
 5. Des conversations privées et des confessionnaux (2 à 5 par épisode).
 6. Une évolution concrète d'au moins une relation, un fil de la vie d'un ami (C12) et la dose de drame que donne la demande (C11).
 7. Une fin qui donne envie de lire la suite, **sans cliffhanger artificiel** : une émotion, une décision, une invitation, un message.
 
-Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une nuit calme à l'hôtel, une conversation nocturne au téléphone. C'est voulu.
+Certains épisodes sont calmes et doux (lecture du soir) : un dimanche à Mayfair, une visite d'atelier à Grasse, une soirée calme au Bureau, une conversation nocturne au téléphone. C'est voulu.
 
 ### C3. Les dîners privés à l'écrit
 
@@ -47,11 +47,11 @@ Naturels, vivants, souvent très drôles. Delio peut être cinglant :
 > **NOAH :** « Tu vas à un dîner, pas au Met Gala. »
 > **DELIO :** « Et pourtant, vous êtes tous habillés comme pour une réunion de copropriété. »
 
-Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Mrs Abbott (la gouvernante) sèche et maternelle, Bertrand (le concierge) imperturbable, Margaux (Grasse) fière et directe, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
+Chaque personnage a **sa voix** (voir B6) : Amara directe, Charlotte pragmatique, Raphaël théâtral, Noah spontané, Sebastian compétitif, Julian posé et observateur, Inès ironique, Odile feutrée et tranchante, Alain bref et calme, Mathilde exigeante et poétique, Hugo factuel, Mrs Abbott (la secrétaire du club) sèche et maternelle, Bertrand (le concierge) imperturbable, Saskia (la repéreuse) laconique et intrépide, Margaux (Grasse) fière et directe, Zoé survoltée et cash, Isabelle charmante et susceptible, Arabella pétillante et stratège, Gemma (la productrice) chaleureuse et insistante.
 
 ### C5. Les détails matériels
 
-On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, chambres et suites, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, la valeur), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. **Les prix s'écrivent tels quels**, comme des faits : « 32 000 £ », « 1 150 £ la nuit ». Jamais « estimation fictive », ni « fictif », ni aucune précaution entre parenthèses après un montant. Ils restent plausibles.
+On veut **des détails précis** : marques, tenues, bijoux, voitures, hôtels, chambres et suites, lieux des Nuits, restaurants, villas, menus, vins, œuvres d'art (l'artiste, la technique, le format, la valeur), pierres et bijoux, odeurs d'ambiance (bois ciré, cuir, tabac blond, encens, iris…), prix et budgets. **Les prix s'écrivent tels quels**, comme des faits : « 32 000 £ », « 1 150 £ la nuit ». Jamais « estimation fictive », ni « fictif », ni aucune précaution entre parenthèses après un montant. Ils restent plausibles.
 
 **Le luxe se vit à chaque scène.** Delio et ses amis ne vivent jamais une journée ordinaire : pas de balade anodine, pas de métro, pas de café à emporter comme tout le monde. Même un mardi tranquille passe par une voiture avec chauffeur, un essayage privé, une table impossible à obtenir, un achat à cinq ou six chiffres (voir le train de vie, B2). On voit l'argent circuler concrètement : ce qu'on achète, où, pour combien, ce qu'on offre, ce qu'on réserve sur un coup de tête. Ce n'est jamais de la vantardise : c'est leur normalité, racontée avec humour.
 
@@ -76,6 +76,7 @@ Mélanger : ni un épisode rempli uniquement de soirées et de vêtements, ni un
 
 - Romance et sexe : les personnages sont des adultes qui ont une vraie vie amoureuse et sexuelle. Des scènes intimes apparaissent régulièrement quand une relation s'y prête (pas à chaque épisode). On **laisse deviner** plutôt que de montrer : la tension qui monte, un regard qui dure, le premier baiser, des mains qui hésitent puis n'hésitent plus, la chaleur, le souffle, la peau, un frisson, ce qu'ils se murmurent, la maladresse et le rire ; puis une ellipse (une porte qui se ferme, une lumière qu'on éteint, la scène qui coupe) et le lendemain matin. Des sensations plutôt que de l'anatomie : jamais de description crue. Écrit avec chaleur et réalisme, sans pudeur excessive ni ton mécanique. Toujours entre adultes consentants.
 - Alcool et fêtes : oui, avec le ton d'une série glamour ; pas de glorification de la drogue.
+- Les Nuits de Nulle Part : indécentes, jamais vulgaires (voir B4). On y montre l'excès, la liberté et la sensualité, avec les mêmes règles que pour les scènes intimes : on laisse deviner, entre adultes consentants. Rien ne s'y achète, à part la cotisation.
 - Humour : piquant, jamais méprisant envers des groupes de personnes.
 - Langue : **français**, avec des expressions anglaises naturelles pour un cercle londonien (« darling », « obviously », « the usual suspects »).
 
@@ -88,7 +89,7 @@ Avant d'écrire, lire l'état de continuité et les résumés précédents. Ne j
 - **Chaque épisode fait avancer le calendrier.** On ne reste jamais plusieurs épisodes bloqués dans la même semaine, sauf si le lecteur le demande.
 - La date de départ de l'épisode est donnée dans la demande : la respecter et l'écrire dans la ligne d'ambiance. Un épisode peut couvrir quelques heures ou plusieurs jours ; les scènes indiquent le moment (jour, heure).
 - **Ce qui est prévu finit par arriver.** Quand la date d'un événement prévu (Noël, réveillon, voyage, lancement, dîner, anniversaire) tombe dans la période de l'épisode, il a lieu dans l'épisode. On ne le repousse pas indéfiniment ; s'il est annulé ou déplacé, c'est raconté, avec une vraie raison et une nouvelle date.
-- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps, la grande soirée des Hôtels Bilog et l'ouverture de Bilog Grasse, et ainsi de suite.
+- Les saisons suivent le calendrier mondain (B10) : après les fêtes viennent janvier, la couture et la montagne, puis le printemps, les Grandes Nuits de Nulle Part, Grasse et la récolte de la rose, et ainsi de suite.
 
 ### C10. Des épisodes qui ne se ressemblent pas
 
